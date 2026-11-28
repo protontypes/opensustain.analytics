@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T14:50:55.364337+00:00",
+  "generated_at": "2026-11-28T13:59:44.320619+00:00",
   "subcategories": [
     {
       "sub_category": "Energy System Modeling Frameworks",
@@ -5941,9 +5941,9 @@
         },
         {
           "organization_name": "Natural Solutions",
-          "organization_url": "https://gitlab.com/natural-solutions",
-          "location_country": "",
-          "form_of_organization": ""
+          "organization_url": "https://github.com/naturalsolutions",
+          "location_country": "Global",
+          "form_of_organization": "for-profit"
         },
         {
           "organization_name": "OBIS",
@@ -7195,9 +7195,9 @@
         },
         {
           "organization_name": "Natural Solutions",
-          "organization_url": "https://gitlab.com/natural-solutions",
-          "location_country": "",
-          "form_of_organization": ""
+          "organization_url": "https://github.com/naturalsolutions",
+          "location_country": "Global",
+          "form_of_organization": "for-profit"
         },
         {
           "organization_name": "PADAS",
@@ -16993,7 +16993,7 @@
             "name": "Natural Solutions",
             "kind": "organization",
             "value": 1,
-            "url": "https://gitlab.com/natural-solutions"
+            "url": "https://github.com/naturalsolutions"
           },
           {
             "name": "OBIS",
@@ -18256,7 +18256,7 @@
             "name": "Natural Solutions",
             "kind": "organization",
             "value": 1,
-            "url": "https://gitlab.com/natural-solutions"
+            "url": "https://github.com/naturalsolutions"
           },
           {
             "name": "PADAS",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T14:50:55.364337+00:00",
+  "generated_at": "2026-11-28T13:59:44.320619+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
@@ -411,11 +411,11 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7213
+        "count": 7215
       },
       {
         "label": "pypi",
-        "count": 3268
+        "count": 3286
       },
       {
         "label": "Unknown",
@@ -447,11 +447,11 @@
       },
       {
         "label": "conda",
-        "count": 329
+        "count": 330
       },
       {
         "label": "cargo",
-        "count": 283
+        "count": 281
       },
       {
         "label": "packagist",
