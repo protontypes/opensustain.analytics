@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:01:48.292567+00:00",
+  "generated_at": "2026-11-29T18:48:01.524896+00:00",
   "default_metric": "total_score_combined",
   "metric_labels": {
     "score": "Ecosyste.ms Score",
@@ -1144,10 +1144,10 @@
                   "total_commits": 534.0,
                   "total_number_of_dependencies": 0.0,
                   "stars": 10.0,
-                  "score": 10.29336513730258,
+                  "score": 10.242812858139748,
                   "dds": 0.393258426966292,
-                  "downloads_last_month": 139,
-                  "total_score_combined": 0.7580074468745569
+                  "downloads_last_month": 132,
+                  "total_score_combined": 0.7564507023646965
                 }
               },
               {
@@ -1823,10 +1823,10 @@
                   "total_commits": 5117.0,
                   "total_number_of_dependencies": 99.0,
                   "stars": 1458.0,
-                  "score": 26.49269168958601,
+                  "score": 26.49606929530241,
                   "dds": 0.524330662497557,
-                  "downloads_last_month": 308827,
-                  "total_score_combined": 1.6574715264224709
+                  "downloads_last_month": 314651,
+                  "total_score_combined": 1.6580282102441823
                 }
               },
               {
@@ -1868,11 +1868,11 @@
                   "citations": 0,
                   "total_commits": 55.0,
                   "total_number_of_dependencies": 21.0,
-                  "stars": 7764.0,
+                  "stars": 7765.0,
                   "score": 0.0,
                   "dds": 0.745454545454545,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.450518344007261
+                  "total_score_combined": 1.4506006011430677
                 }
               },
               {
@@ -1938,10 +1938,10 @@
                   "total_commits": 444.0,
                   "total_number_of_dependencies": 16.0,
                   "stars": 363.0,
-                  "score": 20.197747755697016,
+                  "score": 20.16059155408012,
                   "dds": 0.574324324324324,
-                  "downloads_last_month": 49493,
-                  "total_score_combined": 1.3003822490297845
+                  "downloads_last_month": 47445,
+                  "total_score_combined": 1.299079239326676
                 }
               },
               {
@@ -2129,29 +2129,6 @@
                 }
               },
               {
-                "name": "eeweather",
-                "kind": "project",
-                "value": 1,
-                "url": "https://github.com/opendsm/eeweather",
-                "homepage": "http://eeweather.openee.io/",
-                "description": "Fetch NCDC ISD, TMY3, or CZ2010 weather data that corresponds to ZIP Code Tabulation Areas or Latitude/Longitude.",
-                "category": "Atmosphere",
-                "sub_category": "Meteorological Observation and Forecast",
-                "is_active_last_365d": true,
-                "latest_commit_activity": "2026-11-01T01:37:47+00:00",
-                "metrics": {
-                  "contributors": 15.0,
-                  "citations": 0,
-                  "total_commits": 275.0,
-                  "total_number_of_dependencies": 18.0,
-                  "stars": 52.0,
-                  "score": 12.372328334637334,
-                  "dds": 0.57090909090909,
-                  "downloads_last_month": 234,
-                  "total_score_combined": 1.0127782884454037
-                }
-              },
-              {
                 "name": "Herbie",
                 "kind": "project",
                 "value": 1,
@@ -2221,6 +2198,29 @@
                 }
               },
               {
+                "name": "eeweather",
+                "kind": "project",
+                "value": 1,
+                "url": "https://github.com/opendsm/eeweather",
+                "homepage": "http://eeweather.openee.io/",
+                "description": "Fetch NCDC ISD, TMY3, or CZ2010 weather data that corresponds to ZIP Code Tabulation Areas or Latitude/Longitude.",
+                "category": "Atmosphere",
+                "sub_category": "Meteorological Observation and Forecast",
+                "is_active_last_365d": true,
+                "latest_commit_activity": "2026-11-01T01:37:47+00:00",
+                "metrics": {
+                  "contributors": 15.0,
+                  "citations": 0,
+                  "total_commits": 275.0,
+                  "total_number_of_dependencies": 18.0,
+                  "stars": 52.0,
+                  "score": 11.331583428289774,
+                  "dds": 0.57090909090909,
+                  "downloads_last_month": 82,
+                  "total_score_combined": 0.9807282020802308
+                }
+              },
+              {
                 "name": "climate",
                 "kind": "project",
                 "value": 1,
@@ -2260,10 +2260,10 @@
                   "total_commits": 3475.0,
                   "total_number_of_dependencies": 1763.0,
                   "stars": 457.0,
-                  "score": 19.82274844922821,
+                  "score": 19.810553176134395,
                   "dds": 0.1807194244604316,
                   "downloads_last_month": 25646,
-                  "total_score_combined": 0.8999207599955401
+                  "total_score_combined": 0.8995453409430305
                 }
               },
               {
@@ -2398,10 +2398,10 @@
                   "total_commits": 270.0,
                   "total_number_of_dependencies": 21.0,
                   "stars": 20.0,
-                  "score": 13.755008678614676,
+                  "score": 13.61236079214494,
                   "dds": 0.3814814814814815,
-                  "downloads_last_month": 2375,
-                  "total_score_combined": 0.8469494727010335
+                  "downloads_last_month": 2059,
+                  "total_score_combined": 0.8425336397835168
                 }
               },
               {
@@ -4096,10 +4096,10 @@
                   "total_commits": 2913.0,
                   "total_number_of_dependencies": 55.0,
                   "stars": 31.0,
-                  "score": 14.463246060836797,
+                  "score": 14.47001046092534,
                   "dds": 0.567112941984208,
-                  "downloads_last_month": 883,
-                  "total_score_combined": 1.0982995817560037
+                  "downloads_last_month": 889,
+                  "total_score_combined": 1.0985082833067068
                 }
               },
               {
@@ -6052,10 +6052,10 @@
                   "total_commits": 2183.0,
                   "total_number_of_dependencies": 40.0,
                   "stars": 304.0,
-                  "score": 21.925155054612468,
+                  "score": 21.924596388595194,
                   "dds": 0.215758131012368,
-                  "downloads_last_month": 5263,
-                  "total_score_combined": 0.9923575920013326
+                  "downloads_last_month": 5148,
+                  "total_score_combined": 0.9923314549264216
                 }
               },
               {
@@ -6144,10 +6144,10 @@
                   "total_commits": 121.0,
                   "total_number_of_dependencies": 22.0,
                   "stars": 68.0,
-                  "score": 14.990375303448596,
+                  "score": 14.99568163524344,
                   "dds": 0.396694214876033,
-                  "downloads_last_month": 4133,
-                  "total_score_combined": 0.9011866286975003
+                  "downloads_last_month": 4155,
+                  "total_score_combined": 0.9013516888042724
                 }
               },
               {
@@ -7289,10 +7289,10 @@
                   "total_commits": 641.0,
                   "total_number_of_dependencies": 39.0,
                   "stars": 40.0,
-                  "score": 13.501994989028187,
+                  "score": 13.513599735261758,
                   "dds": 0.594383775351014,
-                  "downloads_last_month": 265,
-                  "total_score_combined": 1.0784281129200586
+                  "downloads_last_month": 272,
+                  "total_score_combined": 1.0787858973248519
                 }
               },
               {
@@ -9665,10 +9665,10 @@
                   "total_commits": 345.0,
                   "total_number_of_dependencies": 10.0,
                   "stars": 84.0,
-                  "score": 10.905368652244466,
+                  "score": 10.91188333326566,
                   "dds": 0.4,
-                  "downloads_last_month": 151,
-                  "total_score_combined": 0.776371611403154
+                  "downloads_last_month": 152,
+                  "total_score_combined": 0.7765722369498889
                 }
               },
               {
@@ -10308,17 +10308,17 @@
                 "category": "Biosphere",
                 "sub_category": "Marine Life and Fishery",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-11-28T14:23:48+00:00",
+                "latest_commit_activity": "2026-11-29T03:08:30+00:00",
                 "metrics": {
                   "contributors": 49.0,
                   "citations": 0,
                   "total_commits": 504.0,
                   "total_number_of_dependencies": 444.0,
                   "stars": 62.0,
-                  "score": 8.819073983267831,
+                  "score": 8.826294231241318,
                   "dds": 0.7420634920634921,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.124302261170598
+                  "total_score_combined": 1.1245245291454302
                 }
               },
               {
@@ -10361,10 +10361,10 @@
                   "total_commits": 1485.0,
                   "total_number_of_dependencies": 210.0,
                   "stars": 94.0,
-                  "score": 8.481358738407021,
+                  "score": 8.485083137498004,
                   "dds": 0.7636363636363631,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.1143896233626425
+                  "total_score_combined": 1.114504275192671
                 }
               },
               {
@@ -10519,13 +10519,13 @@
                 "metrics": {
                   "contributors": 31.0,
                   "citations": 0,
-                  "total_commits": 3386.0,
+                  "total_commits": 3387.0,
                   "total_number_of_dependencies": 14.0,
                   "stars": 28.0,
                   "score": 6.98933526597456,
-                  "dds": 0.6187241582988771,
+                  "dds": 0.6185414821375841,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.9347898224204719
+                  "total_score_combined": 0.934601319087011
                 }
               },
               {
@@ -11908,10 +11908,10 @@
                   "total_commits": 7407.0,
                   "total_number_of_dependencies": 48.0,
                   "stars": 846.0,
-                  "score": 22.085533445541905,
+                  "score": 22.087182018982254,
                   "dds": 0.6816524908869981,
-                  "downloads_last_month": 3797,
-                  "total_score_combined": 1.6105201441294223
+                  "downloads_last_month": 3761,
+                  "total_score_combined": 1.6105680954521302
                 }
               },
               {
@@ -12627,10 +12627,10 @@
                   "total_commits": 3215.0,
                   "total_number_of_dependencies": 50.0,
                   "stars": 155.0,
-                  "score": 16.047020613267044,
+                  "score": 16.049851070860093,
                   "dds": 0.4892690513219284,
-                  "downloads_last_month": 1746,
-                  "total_score_combined": 1.0771566996573387
+                  "downloads_last_month": 1751,
+                  "total_score_combined": 1.0772442210664765
                 }
               },
               {
@@ -12788,10 +12788,10 @@
                   "total_commits": 3113.0,
                   "total_number_of_dependencies": 64.0,
                   "stars": 259.0,
-                  "score": 17.059253497269683,
+                  "score": 17.07039826086894,
                   "dds": 0.1426276903308705,
-                  "downloads_last_month": 4279,
-                  "total_score_combined": 0.7431994643321188
+                  "downloads_last_month": 4327,
+                  "total_score_combined": 0.7435462756277292
                 }
               },
               {
@@ -12972,10 +12972,10 @@
                   "total_commits": 257.0,
                   "total_number_of_dependencies": 18.0,
                   "stars": 77.0,
-                  "score": 13.32441402937928,
+                  "score": 13.308403013566696,
                   "dds": 0.050583657587548,
-                  "downloads_last_month": 1509,
-                  "total_score_combined": 0.47673992733595605
+                  "downloads_last_month": 1485,
+                  "total_score_combined": 0.47624517897934143
                 }
               },
               {
@@ -13185,10 +13185,10 @@
                   "total_commits": 3209.0,
                   "total_number_of_dependencies": 11.0,
                   "stars": 1092.0,
-                  "score": 11.339571578158534,
+                  "score": 11.340486910030222,
                   "dds": 0.573698971642256,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.1545001370714565
+                  "total_score_combined": 1.1545283146302006
                 }
               },
               {
@@ -13766,10 +13766,10 @@
                   "total_commits": 850.0,
                   "total_number_of_dependencies": 26.0,
                   "stars": 112.0,
-                  "score": 15.349793796797613,
+                  "score": 15.084709147207915,
                   "dds": 0.5952941176470581,
-                  "downloads_last_month": 1545,
-                  "total_score_combined": 1.1500046389445455
+                  "downloads_last_month": 1185,
+                  "total_score_combined": 1.1418162948829627
                 }
               },
               {
@@ -14377,10 +14377,10 @@
                   "total_commits": 680.0,
                   "total_number_of_dependencies": 19.0,
                   "stars": 26.0,
-                  "score": 15.371160487915096,
+                  "score": 15.384372695563563,
                   "dds": 0.7279411764705881,
-                  "downloads_last_month": 3980,
-                  "total_score_combined": 1.288725715115352
+                  "downloads_last_month": 4033,
+                  "total_score_combined": 1.2891365592258328
                 }
               },
               {
@@ -14469,10 +14469,10 @@
                   "total_commits": 477.0,
                   "total_number_of_dependencies": 18.0,
                   "stars": 65.0,
-                  "score": 18.7370818243696,
+                  "score": 18.73652416207542,
                   "dds": 0.40880503144654,
-                  "downloads_last_month": 1063,
-                  "total_score_combined": 1.040849961421404
+                  "downloads_last_month": 1013,
+                  "total_score_combined": 1.0408289077860704
                 }
               },
               {
@@ -14676,10 +14676,10 @@
                   "total_commits": 346.0,
                   "total_number_of_dependencies": 72.0,
                   "stars": 667.0,
-                  "score": 20.68032322049605,
+                  "score": 20.673156304793693,
                   "dds": 0.060693641618497,
-                  "downloads_last_month": 283093,
-                  "total_score_combined": 0.7850537490131593
+                  "downloads_last_month": 281069,
+                  "total_score_combined": 0.7846757944648017
                 }
               },
               {
@@ -15510,10 +15510,10 @@
                   "total_commits": 9342.0,
                   "total_number_of_dependencies": 208.0,
                   "stars": 411.0,
-                  "score": 23.335309321118626,
+                  "score": 23.335385914652303,
                   "dds": 0.617533718689788,
-                  "downloads_last_month": 64937,
-                  "total_score_combined": 1.5474059600843526
+                  "downloads_last_month": 64974,
+                  "total_score_combined": 1.5474111940000128
                 }
               },
               {
@@ -15671,10 +15671,10 @@
                   "total_commits": 358.0,
                   "total_number_of_dependencies": 14.0,
                   "stars": 60.0,
-                  "score": 17.118320389571764,
+                  "score": 17.119593332822454,
                   "dds": 0.7625698324022341,
-                  "downloads_last_month": 17739,
-                  "total_score_combined": 1.3645786554668322
+                  "downloads_last_month": 17776,
+                  "total_score_combined": 1.3646207177891854
                 }
               },
               {
@@ -15694,10 +15694,10 @@
                   "total_commits": 1883.0,
                   "total_number_of_dependencies": 182.0,
                   "stars": 93.0,
-                  "score": 18.58560541533117,
+                  "score": 18.588642135349804,
                   "dds": 0.680297397769516,
-                  "downloads_last_month": 12159,
-                  "total_score_combined": 1.3440430673807682
+                  "downloads_last_month": 12296,
+                  "total_score_combined": 1.3441471989132208
                 }
               },
               {
@@ -16361,10 +16361,10 @@
                   "total_commits": 355.0,
                   "total_number_of_dependencies": 44.0,
                   "stars": 33.0,
-                  "score": 11.518907536647776,
+                  "score": 11.52879881412652,
                   "dds": 0.329577464788732,
-                  "downloads_last_month": 502,
-                  "total_score_combined": 0.7168122538686809
+                  "downloads_last_month": 507,
+                  "total_score_combined": 0.7171171354214609
                 }
               },
               {
@@ -16683,10 +16683,10 @@
                   "total_commits": 1411.0,
                   "total_number_of_dependencies": 52.0,
                   "stars": 42.0,
-                  "score": 12.41555936539677,
+                  "score": 12.418984026278135,
                   "dds": 0.1169383416017009,
-                  "downloads_last_month": 582,
-                  "total_score_combined": 0.5291270974702706
+                  "downloads_last_month": 584,
+                  "total_score_combined": 0.5292326776278152
                 }
               },
               {
@@ -17264,10 +17264,10 @@
                   "total_commits": 8610.0,
                   "total_number_of_dependencies": 18.0,
                   "stars": 608.0,
-                  "score": 25.1099763225444,
+                  "score": 25.10996365279617,
                   "dds": 0.7588850174216021,
-                  "downloads_last_month": 4233,
-                  "total_score_combined": 1.8260681491861688
+                  "downloads_last_month": 4224,
+                  "total_score_combined": 1.8260670595782849
                 }
               },
               {
@@ -17425,10 +17425,10 @@
                   "total_commits": 534.0,
                   "total_number_of_dependencies": 163.0,
                   "stars": 186.0,
-                  "score": 22.33938635852696,
+                  "score": 22.288744512608023,
                   "dds": 0.4250936329588015,
-                  "downloads_last_month": 438445,
-                  "total_score_combined": 1.2353174801567142
+                  "downloads_last_month": 416693,
+                  "total_score_combined": 1.232067709137558
                 }
               },
               {
@@ -18035,10 +18035,10 @@
                   "total_commits": 2566.0,
                   "total_number_of_dependencies": 19.0,
                   "stars": 121.0,
-                  "score": 11.712227041798869,
+                  "score": 11.716437574335211,
                   "dds": 0.8795791114575211,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.4359796985596116
+                  "total_score_combined": 1.436109315512278
                 }
               },
               {
@@ -18541,10 +18541,10 @@
                   "total_commits": 495.0,
                   "total_number_of_dependencies": 9.0,
                   "stars": 69.0,
-                  "score": 18.487730328479717,
+                  "score": 18.48779429061415,
                   "dds": 0.2565656565656565,
-                  "downloads_last_month": 209,
-                  "total_score_combined": 0.8705929195355225
+                  "downloads_last_month": 213,
+                  "total_score_combined": 0.8705951994702386
                 }
               },
               {
@@ -18955,10 +18955,10 @@
                   "total_commits": 8301.0,
                   "total_number_of_dependencies": 248.0,
                   "stars": 34.0,
-                  "score": 8.438149984075784,
+                  "score": 8.334471554600944,
                   "dds": 0.2096132996024575,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.5807324896717636
+                  "total_score_combined": 0.5775408548916569
                 }
               },
               {
@@ -19139,10 +19139,10 @@
                   "total_commits": 172.0,
                   "total_number_of_dependencies": 0.0,
                   "stars": 27.0,
-                  "score": 10.200327562772674,
+                  "score": 10.19166950002956,
                   "dds": 0.0465116279069767,
-                  "downloads_last_month": 115,
-                  "total_score_combined": 0.3745006628374356
+                  "downloads_last_month": 114,
+                  "total_score_combined": 0.3742340554689721
                 }
               },
               {
@@ -19536,10 +19536,10 @@
                   "total_commits": 1890.0,
                   "total_number_of_dependencies": 85.0,
                   "stars": 151.0,
-                  "score": 20.451540299167288,
+                  "score": 20.447512651565383,
                   "dds": 0.473544973544973,
-                  "downloads_last_month": 1470,
-                  "total_score_combined": 1.1924459600045192
+                  "downloads_last_month": 1414,
+                  "total_score_combined": 1.1923176200197723
                 }
               },
               {
@@ -19582,10 +19582,10 @@
                   "total_commits": 717.0,
                   "total_number_of_dependencies": 376.0,
                   "stars": 293.0,
-                  "score": 21.274438885042034,
+                  "score": 21.276929546354488,
                   "dds": 0.3333333333333333,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.076167026294495
+                  "total_score_combined": 1.0762436987644635
                 }
               },
               {
@@ -20163,10 +20163,10 @@
                   "total_commits": 141855.0,
                   "total_number_of_dependencies": 90.0,
                   "stars": 472.0,
-                  "score": 22.089318261407893,
+                  "score": 22.098971896322976,
                   "dds": 0.4027281378872792,
-                  "downloads_last_month": 41299,
-                  "total_score_combined": 2.3367586669981155
+                  "downloads_last_month": 41544,
+                  "total_score_combined": 2.3370748885027286
                 }
               },
               {
@@ -24092,10 +24092,10 @@
                   "total_commits": 5056.0,
                   "total_number_of_dependencies": 14.0,
                   "stars": 441.0,
-                  "score": 20.1913639815945,
+                  "score": 20.24117958593017,
                   "dds": 0.093947784810126,
-                  "downloads_last_month": 26482,
-                  "total_score_combined": 0.8407223302541093
+                  "downloads_last_month": 27780,
+                  "total_score_combined": 0.8423567482173532
                 }
               },
               {
@@ -27991,10 +27991,10 @@
                   "total_commits": 6260.0,
                   "total_number_of_dependencies": 733.0,
                   "stars": 308.0,
-                  "score": 9.585689856179725,
+                  "score": 9.582868979838082,
                   "dds": 0.1627795527156549,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.5802979236225804
+                  "total_score_combined": 0.5802110858195005
                 }
               },
               {
@@ -28999,10 +28999,10 @@
                   "total_commits": 864.0,
                   "total_number_of_dependencies": 21.0,
                   "stars": 9.0,
-                  "score": 15.895624373617316,
+                  "score": 15.896055240959928,
                   "dds": 0.6585648148148141,
-                  "downloads_last_month": 152,
-                  "total_score_combined": 1.2156825333650594
+                  "downloads_last_month": 162,
+                  "total_score_combined": 1.2156965744910502
                 }
               },
               {
@@ -29022,10 +29022,10 @@
                   "total_commits": 896.0,
                   "total_number_of_dependencies": 38.0,
                   "stars": 21.0,
-                  "score": 12.613535756301012,
+                  "score": 12.646904897475627,
                   "dds": 0.694196428571428,
-                  "downloads_last_month": 500,
-                  "total_score_combined": 1.1488430206660771
+                  "downloads_last_month": 517,
+                  "total_score_combined": 1.1498715771003905
                 }
               },
               {
@@ -29045,10 +29045,10 @@
                   "total_commits": 1498.0,
                   "total_number_of_dependencies": 42.0,
                   "stars": 270.0,
-                  "score": 18.87763378350506,
+                  "score": 18.888046497060053,
                   "dds": 0.415887850467289,
-                  "downloads_last_month": 6394,
-                  "total_score_combined": 1.1083537099679688
+                  "downloads_last_month": 6461,
+                  "total_score_combined": 1.1086794627456829
                 }
               },
               {
@@ -30276,10 +30276,10 @@
                   "total_commits": 1865.0,
                   "total_number_of_dependencies": 41.0,
                   "stars": 9.0,
-                  "score": 9.70381635740706,
+                  "score": 9.689427619954962,
                   "dds": 0.6777479892761391,
-                  "downloads_last_month": 68,
-                  "total_score_combined": 1.064070168190734
+                  "downloads_last_month": 67,
+                  "total_score_combined": 1.0636271478421808
                 }
               },
               {
@@ -30368,10 +30368,10 @@
                   "total_commits": 1130.0,
                   "total_number_of_dependencies": 31.0,
                   "stars": 70.0,
-                  "score": 13.807349345683567,
+                  "score": 13.703970991229731,
                   "dds": 0.2176991150442477,
-                  "downloads_last_month": 669,
-                  "total_score_combined": 0.6895003793271558
+                  "downloads_last_month": 603,
+                  "total_score_combined": 0.6863128517783429
                 }
               },
               {
@@ -31491,10 +31491,10 @@
                   "total_commits": 890.0,
                   "total_number_of_dependencies": 70.0,
                   "stars": 10.0,
-                  "score": 14.127174746761296,
+                  "score": 14.131173489330465,
                   "dds": 0.068539325842696,
-                  "downloads_last_month": 14209,
-                  "total_score_combined": 0.521649047791947
+                  "downloads_last_month": 14266,
+                  "total_score_combined": 0.5217765756961216
                 }
               },
               {
@@ -32032,10 +32032,10 @@
                   "total_commits": 5912.0,
                   "total_number_of_dependencies": 42.0,
                   "stars": 45.0,
-                  "score": 15.954181631127348,
+                  "score": 15.720653770507422,
                   "dds": 0.640899864682002,
-                  "downloads_last_month": 1208,
-                  "total_score_combined": 1.2455027571706319
+                  "downloads_last_month": 956,
+                  "total_score_combined": 1.2382942516853033
                 }
               },
               {
@@ -32453,29 +32453,6 @@
                 }
               },
               {
-                "name": "Emiproc",
-                "kind": "project",
-                "value": 1,
-                "url": "https://github.com/c2sm-rcm/emiproc",
-                "homepage": "",
-                "description": "A Python package for generating emission input files from diverse inventories and grids, adaptable to various atmospheric transport models, including COSMO-ART and ICON-ART.",
-                "category": "Emissions",
-                "sub_category": "Emission Observation and Modeling",
-                "is_active_last_365d": true,
-                "latest_commit_activity": "2026-10-21T13:45:41+00:00",
-                "metrics": {
-                  "contributors": 18.0,
-                  "citations": 0,
-                  "total_commits": 908.0,
-                  "total_number_of_dependencies": 20.0,
-                  "stars": 13.0,
-                  "score": 11.117212648304744,
-                  "dds": 0.343612334801762,
-                  "downloads_last_month": 169,
-                  "total_score_combined": 0.735183454167027
-                }
-              },
-              {
                 "name": "SINDBAD",
                 "kind": "project",
                 "value": 1,
@@ -32496,6 +32473,29 @@
                   "dds": 0.3109048723897911,
                   "downloads_last_month": 268,
                   "total_score_combined": 0.7351505115411955
+                }
+              },
+              {
+                "name": "Emiproc",
+                "kind": "project",
+                "value": 1,
+                "url": "https://github.com/c2sm-rcm/emiproc",
+                "homepage": "",
+                "description": "A Python package for generating emission input files from diverse inventories and grids, adaptable to various atmospheric transport models, including COSMO-ART and ICON-ART.",
+                "category": "Emissions",
+                "sub_category": "Emission Observation and Modeling",
+                "is_active_last_365d": true,
+                "latest_commit_activity": "2026-10-21T13:45:41+00:00",
+                "metrics": {
+                  "contributors": 18.0,
+                  "citations": 0,
+                  "total_commits": 908.0,
+                  "total_number_of_dependencies": 20.0,
+                  "stars": 13.0,
+                  "score": 11.069010546486863,
+                  "dds": 0.343612334801762,
+                  "downloads_last_month": 161,
+                  "total_score_combined": 0.7336989797399801
                 }
               },
               {
@@ -33609,10 +33609,10 @@
                   "total_commits": 1774.0,
                   "total_number_of_dependencies": 26.0,
                   "stars": 218.0,
-                  "score": 19.041617166893023,
+                  "score": 19.047140856900917,
                   "dds": 0.488162344983089,
-                  "downloads_last_month": 34843,
-                  "total_score_combined": 1.1616048235644225
+                  "downloads_last_month": 35036,
+                  "total_score_combined": 1.161789866891608
                 }
               },
               {
@@ -33793,10 +33793,10 @@
                   "total_commits": 3461.0,
                   "total_number_of_dependencies": 315.0,
                   "stars": 112.0,
-                  "score": 19.82726158588068,
+                  "score": 19.82786287867827,
                   "dds": 0.1462005200809014,
-                  "downloads_last_month": 1554,
-                  "total_score_combined": 0.8223840386068331
+                  "downloads_last_month": 1626,
+                  "total_score_combined": 0.8224081454535399
                 }
               },
               {
@@ -35290,10 +35290,10 @@
                   "total_commits": 2420.0,
                   "total_number_of_dependencies": 33.0,
                   "stars": 150.0,
-                  "score": 19.242754682057768,
+                  "score": 19.24670976622431,
                   "dds": 0.6946280991735531,
-                  "downloads_last_month": 27502,
-                  "total_score_combined": 1.4121020152226205
+                  "downloads_last_month": 27611,
+                  "total_score_combined": 1.4122322411801562
                 }
               },
               {
@@ -36780,10 +36780,10 @@
                   "total_commits": 6923.0,
                   "total_number_of_dependencies": 34.0,
                   "stars": 1338.0,
-                  "score": 25.95570330046097,
+                  "score": 25.961348849517364,
                   "dds": 0.8476094178824211,
-                  "downloads_last_month": 673320,
-                  "total_score_combined": 2.111561175075888
+                  "downloads_last_month": 676677,
+                  "total_score_combined": 2.111995911858552
                 }
               },
               {
@@ -36849,10 +36849,10 @@
                   "total_commits": 6339.0,
                   "total_number_of_dependencies": 53.0,
                   "stars": 362.0,
-                  "score": 21.860311451937054,
+                  "score": 21.88892474883285,
                   "dds": 0.760214544880896,
-                  "downloads_last_month": 60306,
-                  "total_score_combined": 1.6634101682777767
+                  "downloads_last_month": 62057,
+                  "total_score_combined": 1.6644271071404257
                 }
               },
               {
@@ -36872,10 +36872,10 @@
                   "total_commits": 7487.0,
                   "total_number_of_dependencies": 15.0,
                   "stars": 433.0,
-                  "score": 20.25456726134759,
+                  "score": 20.28249076512614,
                   "dds": 0.7379457726726321,
-                  "downloads_last_month": 12726,
-                  "total_score_combined": 1.5962256884933084
+                  "downloads_last_month": 13063,
+                  "total_score_combined": 1.5971114805786206
                 }
               },
               {
@@ -36941,10 +36941,10 @@
                   "total_commits": 1864.0,
                   "total_number_of_dependencies": 23.0,
                   "stars": 102.0,
-                  "score": 14.821031935761376,
+                  "score": 14.8616695814932,
                   "dds": 0.825107296137339,
-                  "downloads_last_month": 211,
-                  "total_score_combined": 1.429530022409934
+                  "downloads_last_month": 220,
+                  "total_score_combined": 1.4307817104976273
                 }
               },
               {
@@ -36964,10 +36964,10 @@
                   "total_commits": 2736.0,
                   "total_number_of_dependencies": 64.0,
                   "stars": 32.0,
-                  "score": 14.746674138661136,
+                  "score": 14.716596683423855,
                   "dds": 0.8501461988304091,
-                  "downloads_last_month": 267,
-                  "total_score_combined": 1.4233180019659686
+                  "downloads_last_month": 259,
+                  "total_score_combined": 1.4223914763108774
                 }
               },
               {
@@ -37033,10 +37033,10 @@
                   "total_commits": 3883.0,
                   "total_number_of_dependencies": 61.0,
                   "stars": 84.0,
-                  "score": 14.46792167781155,
+                  "score": 14.472278983180503,
                   "dds": 0.780839557043523,
                   "downloads_last_month": 215,
-                  "total_score_combined": 1.3549786466756755
+                  "total_score_combined": 1.3551127818803994
                 }
               },
               {
@@ -37286,10 +37286,10 @@
                   "total_commits": 7073.0,
                   "total_number_of_dependencies": 34.0,
                   "stars": 103.0,
-                  "score": 15.331516525605824,
+                  "score": 15.37218040485972,
                   "dds": 0.6005938074367311,
-                  "downloads_last_month": 501,
-                  "total_score_combined": 1.1971251793659585
+                  "downloads_last_month": 522,
+                  "total_score_combined": 1.1983786078026881
                 }
               },
               {
@@ -37378,10 +37378,10 @@
                   "total_commits": 3166.0,
                   "total_number_of_dependencies": 45.0,
                   "stars": 180.0,
-                  "score": 18.22110417194102,
+                  "score": 18.22215580249039,
                   "dds": 0.471888818698673,
-                  "downloads_last_month": 462,
-                  "total_score_combined": 1.1447243546160784
+                  "downloads_last_month": 440,
+                  "total_score_combined": 1.1447550178999013
                 }
               },
               {
@@ -38183,10 +38183,10 @@
                   "total_commits": 137.0,
                   "total_number_of_dependencies": 2.0,
                   "stars": 75.0,
-                  "score": 11.58468783119712,
+                  "score": 11.566883206563611,
                   "dds": 0.3503649635036496,
-                  "downloads_last_month": 338,
-                  "total_score_combined": 0.7419579446634839
+                  "downloads_last_month": 332,
+                  "total_score_combined": 0.7414093810525976
                 }
               },
               {
@@ -38275,10 +38275,10 @@
                   "total_commits": 1801.0,
                   "total_number_of_dependencies": 78.0,
                   "stars": 138.0,
-                  "score": 14.493243547938496,
+                  "score": 14.533810732927495,
                   "dds": 0.1910049972237646,
-                  "downloads_last_month": 627,
-                  "total_score_combined": 0.6902848929618908
+                  "downloads_last_month": 653,
+                  "total_score_combined": 0.6915357334212272
                 }
               },
               {
@@ -40127,10 +40127,10 @@
                   "total_commits": 602.0,
                   "total_number_of_dependencies": 9.0,
                   "stars": 57.0,
-                  "score": 12.69954863096105,
+                  "score": 12.727719507927748,
                   "dds": 0.536544850498338,
-                  "downloads_last_month": 347,
-                  "total_score_combined": 0.9856781040557815
+                  "downloads_last_month": 357,
+                  "total_score_combined": 0.9865460931048378
                 }
               },
               {
@@ -40173,10 +40173,10 @@
                   "total_commits": 359.0,
                   "total_number_of_dependencies": 24.0,
                   "stars": 17.0,
-                  "score": 9.844162086451313,
+                  "score": 9.81137226362832,
                   "dds": 0.587743732590529,
-                  "downloads_last_month": 27,
-                  "total_score_combined": 0.9548190040907881
+                  "downloads_last_month": 26,
+                  "total_score_combined": 0.9538095250838723
                 }
               },
               {
@@ -40800,10 +40800,10 @@
                   "total_commits": 6508.0,
                   "total_number_of_dependencies": 146.0,
                   "stars": 22.0,
-                  "score": 12.530128835346163,
+                  "score": 12.58493707184116,
                   "dds": 0.2507682851874616,
-                  "downloads_last_month": 65,
-                  "total_score_combined": 0.7433582052960518
+                  "downloads_last_month": 69,
+                  "total_score_combined": 0.7450457319204207
                 }
               },
               {
@@ -42717,10 +42717,10 @@
                   "total_commits": 2465.0,
                   "total_number_of_dependencies": 7.0,
                   "stars": 41.0,
-                  "score": 15.990620397134824,
+                  "score": 16.03402684943478,
                   "dds": 0.6316430020283971,
-                  "downloads_last_month": 1062,
-                  "total_score_combined": 1.2255607587488822
+                  "downloads_last_month": 1110,
+                  "total_score_combined": 1.2269007132493392
                 }
               },
               {
@@ -43913,10 +43913,10 @@
                   "total_commits": 1989.0,
                   "total_number_of_dependencies": 100.0,
                   "stars": 60.0,
-                  "score": 11.700234563275222,
+                  "score": 11.845819880243557,
                   "dds": 0.070889894419306,
-                  "downloads_last_month": 132,
-                  "total_score_combined": 0.4643697822891731
+                  "downloads_last_month": 153,
+                  "total_score_combined": 0.4688531102477649
                 }
               },
               {
@@ -45098,10 +45098,10 @@
                   "total_commits": 12263.0,
                   "total_number_of_dependencies": 763.0,
                   "stars": 1458.0,
-                  "score": 21.79539459228253,
+                  "score": 21.79750875797487,
                   "dds": 0.7124684008806981,
                   "downloads_last_month": 13317,
-                  "total_score_combined": 1.7603465418973872
+                  "total_score_combined": 1.760411624333423
                 }
               },
               {
@@ -45374,10 +45374,10 @@
                   "total_commits": 245.0,
                   "total_number_of_dependencies": 55.0,
                   "stars": 73.0,
-                  "score": 12.834905279868297,
+                  "score": 12.814837716817484,
                   "dds": 0.146938775510204,
-                  "downloads_last_month": 452,
-                  "total_score_combined": 0.5684715678526318
+                  "downloads_last_month": 443,
+                  "total_score_combined": 0.5678531087948047
                 }
               },
               {
@@ -46109,17 +46109,17 @@
                 "category": "Hydrosphere",
                 "sub_category": "Ocean and Hydrology Data Access",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-11-24T08:01:47+00:00",
+                "latest_commit_activity": "2026-11-29T04:23:39+00:00",
                 "metrics": {
                   "contributors": 10.0,
                   "citations": 0,
                   "total_commits": 597.0,
                   "total_number_of_dependencies": 25.0,
                   "stars": 214.0,
-                  "score": 19.06976694012319,
+                  "score": 19.071450554355582,
                   "dds": 0.1892797319932998,
-                  "downloads_last_month": 20648,
-                  "total_score_combined": 0.8224178201792993
+                  "downloads_last_month": 20787,
+                  "total_score_combined": 0.8224804531920358
                 }
               },
               {
@@ -46254,10 +46254,10 @@
                   "total_commits": 1325.0,
                   "total_number_of_dependencies": 48.0,
                   "stars": 24.0,
-                  "score": 11.974581852728136,
+                  "score": 11.982679062960756,
                   "dds": 0.3267924528301886,
-                  "downloads_last_month": 614,
-                  "total_score_combined": 0.7350021035772321
+                  "downloads_last_month": 619,
+                  "total_score_combined": 0.735251756598392
                 }
               },
               {
@@ -46277,10 +46277,10 @@
                   "total_commits": 413.0,
                   "total_number_of_dependencies": 52.0,
                   "stars": 8.0,
-                  "score": 10.334750353465433,
+                  "score": 10.346505316696875,
                   "dds": 0.3801452784503631,
-                  "downloads_last_month": 591,
-                  "total_score_combined": 0.7318134737664296
+                  "downloads_last_month": 598,
+                  "total_score_combined": 0.7321758824483977
                 }
               },
               {
@@ -46973,10 +46973,10 @@
                   "total_commits": 6861.0,
                   "total_number_of_dependencies": 35.0,
                   "stars": 375.0,
-                  "score": 19.06831343744979,
+                  "score": 19.08580640324864,
                   "dds": 0.568430257979886,
-                  "downloads_last_month": 4950,
-                  "total_score_combined": 1.365343269719841
+                  "downloads_last_month": 5026,
+                  "total_score_combined": 1.3658876804291356
                 }
               },
               {
@@ -48240,10 +48240,10 @@
                   "total_commits": 3487.0,
                   "total_number_of_dependencies": 20.0,
                   "stars": 211.0,
-                  "score": 17.185141315057997,
+                  "score": 17.285565121908018,
                   "dds": 0.7266991683395471,
-                  "downloads_last_month": 2515,
-                  "total_score_combined": 1.3885026593370575
+                  "downloads_last_month": 2781,
+                  "total_score_combined": 1.3916147804291792
                 }
               },
               {
@@ -48470,10 +48470,10 @@
                   "total_commits": 1155.0,
                   "total_number_of_dependencies": 167.0,
                   "stars": 56.0,
-                  "score": 14.466428504306482,
+                  "score": 14.474609624384646,
                   "dds": 0.271861471861471,
-                  "downloads_last_month": 1825,
-                  "total_score_combined": 0.762734772333411
+                  "downloads_last_month": 1840,
+                  "total_score_combined": 0.7629877857476411
                 }
               },
               {
@@ -48516,10 +48516,10 @@
                   "total_commits": 3650.0,
                   "total_number_of_dependencies": 37.0,
                   "stars": 193.0,
-                  "score": 16.506792623041132,
+                  "score": 16.510323532284463,
                   "dds": 0.1367123287671232,
-                  "downloads_last_month": 2707,
-                  "total_score_combined": 0.7212066152195523
+                  "downloads_last_month": 2742,
+                  "total_score_combined": 0.721318031260822
                 }
               },
               {
@@ -49097,17 +49097,17 @@
                 "category": "Natural Resources",
                 "sub_category": "Air Quality",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-11-26T13:15:24+00:00",
+                "latest_commit_activity": "2026-11-29T16:47:08+00:00",
                 "metrics": {
                   "contributors": 16.0,
                   "citations": 0,
                   "total_commits": 1744.0,
                   "total_number_of_dependencies": 31.0,
                   "stars": 373.0,
-                  "score": 20.60001265126223,
+                  "score": 20.600434552296328,
                   "dds": 0.46387614678899,
-                  "downloads_last_month": 5305,
-                  "total_score_combined": 1.1896733017626775
+                  "downloads_last_month": 5363,
+                  "total_score_combined": 1.1896907979771885
                 }
               },
               {
@@ -49448,11 +49448,11 @@
                   "citations": 0,
                   "total_commits": 396.0,
                   "total_number_of_dependencies": 440.0,
-                  "stars": 69.0,
+                  "stars": 70.0,
                   "score": 6.533788837933344,
                   "dds": 0.3358585858585858,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.576397621897927
+                  "total_score_combined": 0.5764798790337335
                 }
               },
               {
@@ -49465,17 +49465,17 @@
                 "category": "Natural Resources",
                 "sub_category": "Air Quality",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-11-20T10:42:19+00:00",
+                "latest_commit_activity": "2026-11-29T14:38:14+00:00",
                 "metrics": {
                   "contributors": 12.0,
                   "citations": 0,
                   "total_commits": 561.0,
                   "total_number_of_dependencies": 19.0,
                   "stars": 29.0,
-                  "score": 12.948581255627843,
+                  "score": 12.940783945167812,
                   "dds": 0.085561497326203,
-                  "downloads_last_month": 1029,
-                  "total_score_combined": 0.5080324748474103
+                  "downloads_last_month": 1021,
+                  "total_score_combined": 0.5077918207408859
                 }
               },
               {
@@ -50105,10 +50105,10 @@
                   "total_commits": 9469.0,
                   "total_number_of_dependencies": 92.0,
                   "stars": 454.0,
-                  "score": 24.49684764676928,
+                  "score": 24.497907704982715,
                   "dds": 0.559509979934523,
-                  "downloads_last_month": 10004,
-                  "total_score_combined": 1.5295100443235587
+                  "downloads_last_month": 10705,
+                  "total_score_combined": 1.529597166846464
                 }
               },
               {
@@ -50128,10 +50128,10 @@
                   "total_commits": 5376.0,
                   "total_number_of_dependencies": 67.0,
                   "stars": 552.0,
-                  "score": 21.831961244680645,
+                  "score": 21.82841553809164,
                   "dds": 0.680245535714285,
-                  "downloads_last_month": 814,
-                  "total_score_combined": 1.5168319915735458
+                  "downloads_last_month": 795,
+                  "total_score_combined": 1.5167213637134678
                 }
               },
               {
@@ -50243,10 +50243,10 @@
                   "total_commits": 874.0,
                   "total_number_of_dependencies": 17.0,
                   "stars": 92.0,
-                  "score": 15.17481545825623,
+                  "score": 15.205644040218855,
                   "dds": 0.678489702517162,
-                  "downloads_last_month": 1580,
-                  "total_score_combined": 1.2301301271863723
+                  "downloads_last_month": 1630,
+                  "total_score_combined": 1.231083040230929
                 }
               },
               {
@@ -50611,10 +50611,10 @@
                   "total_commits": 1182.0,
                   "total_number_of_dependencies": 19.0,
                   "stars": 23.0,
-                  "score": 11.08238867243304,
+                  "score": 11.058858175022849,
                   "dds": 0.434010152284264,
-                  "downloads_last_month": 84,
-                  "total_score_combined": 0.8336287990676684
+                  "downloads_last_month": 82,
+                  "total_score_combined": 0.832904281224883
                 }
               },
               {
@@ -51882,10 +51882,10 @@
                   "total_commits": 3835.0,
                   "total_number_of_dependencies": 91.0,
                   "stars": 645.0,
-                  "score": 24.73251463857728,
+                  "score": 24.73407843100941,
                   "dds": 0.776271186440677,
-                  "downloads_last_month": 67483,
-                  "total_score_combined": 1.7648278471177512
+                  "downloads_last_month": 68906,
+                  "total_score_combined": 1.7649865986557964
                 }
               },
               {
@@ -51928,10 +51928,10 @@
                   "total_commits": 3063.0,
                   "total_number_of_dependencies": 50.0,
                   "stars": 481.0,
-                  "score": 22.946546535246803,
+                  "score": 22.97907326222088,
                   "dds": 0.607900750897812,
-                  "downloads_last_month": 269247,
-                  "total_score_combined": 1.5076888250619318
+                  "downloads_last_month": 278150,
+                  "total_score_combined": 1.5093821698520438
                 }
               },
               {
@@ -51948,13 +51948,13 @@
                 "metrics": {
                   "contributors": 50.0,
                   "citations": 0,
-                  "total_commits": 29057.0,
+                  "total_commits": 29059.0,
                   "total_number_of_dependencies": 45.0,
                   "stars": 88.0,
-                  "score": 12.629705057593789,
-                  "dds": 0.7860068141927931,
-                  "downloads_last_month": 64,
-                  "total_score_combined": 1.4931134942390825
+                  "score": 12.614200871057822,
+                  "dds": 0.785987129632816,
+                  "downloads_last_month": 63,
+                  "total_score_combined": 1.4926291627301211
                 }
               },
               {
@@ -51967,17 +51967,17 @@
                 "category": "Natural Resources",
                 "sub_category": "Water Supply and Quality",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-11-28T12:59:31+00:00",
+                "latest_commit_activity": "2026-11-29T17:21:15+00:00",
                 "metrics": {
                   "contributors": 36.0,
                   "citations": 0,
-                  "total_commits": 2304.0,
+                  "total_commits": 2310.0,
                   "total_number_of_dependencies": 108.0,
                   "stars": 391.0,
-                  "score": 20.89687936870568,
-                  "dds": 0.708767361111111,
+                  "score": 20.89883440354148,
+                  "dds": 0.7069264069264071,
                   "downloads_last_month": 6,
-                  "total_score_combined": 1.4867286549320053
+                  "total_score_combined": 1.484860414555403
                 }
               },
               {
@@ -52042,11 +52042,11 @@
                   "citations": 0,
                   "total_commits": 742.0,
                   "total_number_of_dependencies": 122.0,
-                  "stars": 26.0,
-                  "score": 12.510224591937847,
+                  "stars": 27.0,
+                  "score": 12.498839269712724,
                   "dds": 0.8140161725067381,
-                  "downloads_last_month": 260,
-                  "total_score_combined": 1.2970943218239077
+                  "downloads_last_month": 257,
+                  "total_score_combined": 1.296825860224979
                 }
               },
               {
@@ -52142,6 +52142,29 @@
                 }
               },
               {
+                "name": "TADA",
+                "kind": "project",
+                "value": 1,
+                "url": "https://github.com/usepa/epatada",
+                "homepage": "https://usepa.github.io/EPATADA/",
+                "description": "Help developers compile and evaluate water quality data for samples collected from surface water monitoring sites on streams and lakes.",
+                "category": "Natural Resources",
+                "sub_category": "Water Supply and Quality",
+                "is_active_last_365d": true,
+                "latest_commit_activity": "2026-11-29T02:31:46+00:00",
+                "metrics": {
+                  "contributors": 25.0,
+                  "citations": 0,
+                  "total_commits": 5150.0,
+                  "total_number_of_dependencies": 44.0,
+                  "stars": 78.0,
+                  "score": 8.760139370026627,
+                  "dds": 0.6677669902912621,
+                  "downloads_last_month": 0,
+                  "total_score_combined": 1.0521260480324583
+                }
+              },
+              {
                 "name": "Next Gen Water Modeling Framework",
                 "kind": "project",
                 "value": 1,
@@ -52162,29 +52185,6 @@
                   "dds": 0.636267232237539,
                   "downloads_last_month": 0,
                   "total_score_combined": 1.0519565691739903
-                }
-              },
-              {
-                "name": "TADA",
-                "kind": "project",
-                "value": 1,
-                "url": "https://github.com/usepa/epatada",
-                "homepage": "https://usepa.github.io/EPATADA/",
-                "description": "Help developers compile and evaluate water quality data for samples collected from surface water monitoring sites on streams and lakes.",
-                "category": "Natural Resources",
-                "sub_category": "Water Supply and Quality",
-                "is_active_last_365d": true,
-                "latest_commit_activity": "2026-11-28T02:31:33+00:00",
-                "metrics": {
-                  "contributors": 25.0,
-                  "citations": 0,
-                  "total_commits": 5150.0,
-                  "total_number_of_dependencies": 44.0,
-                  "stars": 78.0,
-                  "score": 8.748304912379623,
-                  "dds": 0.6677669902912621,
-                  "downloads_last_month": 0,
-                  "total_score_combined": 1.0517617363157281
                 }
               },
               {
@@ -52319,10 +52319,10 @@
                   "total_commits": 1255.0,
                   "total_number_of_dependencies": 41.0,
                   "stars": 59.0,
-                  "score": 13.20679643337916,
+                  "score": 13.219535459156589,
                   "dds": 0.488446215139442,
-                  "downloads_last_month": 233,
-                  "total_score_combined": 0.9576751382118218
+                  "downloads_last_month": 236,
+                  "total_score_combined": 0.9580675293306913
                 }
               },
               {
@@ -52404,7 +52404,7 @@
                 "category": "Natural Resources",
                 "sub_category": "Water Supply and Quality",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-10-21T20:41:49+00:00",
+                "latest_commit_activity": "2026-11-28T19:53:03+00:00",
                 "metrics": {
                   "contributors": 29.0,
                   "citations": 0,
@@ -53170,10 +53170,10 @@
                   "total_commits": 1077.0,
                   "total_number_of_dependencies": 40.0,
                   "stars": 98.0,
-                  "score": 14.658456103612616,
+                  "score": 14.661035418945104,
                   "dds": 0.073351903435468,
-                  "downloads_last_month": 1935,
-                  "total_score_combined": 0.5569826799457447
+                  "downloads_last_month": 1940,
+                  "total_score_combined": 0.5570624701963607
                 }
               },
               {
@@ -55156,10 +55156,10 @@
                   "total_commits": 236.0,
                   "total_number_of_dependencies": 4.0,
                   "stars": 739.0,
-                  "score": 10.976730749853695,
+                  "score": 10.974985548712668,
                   "dds": 0.7627118644067791,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.2687008936350812
+                  "total_score_combined": 1.2686471693967012
                 }
               },
               {
@@ -60040,10 +60040,10 @@
                   "total_commits": 12970.0,
                   "total_number_of_dependencies": 80.0,
                   "stars": 1217.0,
-                  "score": 25.709099596699534,
+                  "score": 25.707699144718656,
                   "dds": 0.780107941403238,
-                  "downloads_last_month": 73417,
-                  "total_score_combined": 2.0239778453070545
+                  "downloads_last_month": 72587,
+                  "total_score_combined": 2.0238702167583846
                 }
               },
               {
@@ -60086,10 +60086,10 @@
                   "total_commits": 1261.0,
                   "total_number_of_dependencies": 23.0,
                   "stars": 916.0,
-                  "score": 21.9472554338688,
+                  "score": 21.944376615649823,
                   "dds": 0.3901665344964313,
-                  "downloads_last_month": 57654,
-                  "total_score_combined": 1.2349157818622651
+                  "downloads_last_month": 57454,
+                  "total_score_combined": 1.234811614097593
                 }
               },
               {
@@ -61904,10 +61904,10 @@
                   "total_commits": 8267.0,
                   "total_number_of_dependencies": 76.0,
                   "stars": 150.0,
-                  "score": 9.817003309314352,
+                  "score": 9.81246815414896,
                   "dds": 0.8847223902262,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.4049704842264916
+                  "total_score_combined": 1.4048308740970523
                 }
               },
               {
@@ -61922,15 +61922,15 @@
                 "is_active_last_365d": true,
                 "latest_commit_activity": "2026-11-23T21:10:06+00:00",
                 "metrics": {
-                  "contributors": 76.0,
+                  "contributors": 59.0,
                   "citations": 0,
                   "total_commits": 9683.0,
                   "total_number_of_dependencies": 13.0,
                   "stars": 97.0,
                   "score": 8.98281222234415,
-                  "dds": 0.7950015491066811,
+                  "dds": 0.794691727770319,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.2816065908745684
+                  "total_score_combined": 1.2636400758310629
                 }
               },
               {

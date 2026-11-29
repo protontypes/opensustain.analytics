@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:01:48.292567+00:00",
+  "generated_at": "2026-11-29T18:48:01.524896+00:00",
   "default_metric": "total_score_combined",
   "default_top_n": 50,
   "metric_labels": {
@@ -104,10 +104,10 @@
       "total_commits": 141855.0,
       "total_number_of_dependencies": 90.0,
       "stars": 472.0,
-      "score": 22.089318261407893,
+      "score": 22.098971896322976,
       "dds": 0.4027281378872792,
-      "downloads_last_month": 41299,
-      "total_score_combined": 2.3367586669981155
+      "downloads_last_month": 41544,
+      "total_score_combined": 2.3370748885027286
     },
     {
       "name": "Breezy Weather",
@@ -199,10 +199,10 @@
       "total_commits": 6923.0,
       "total_number_of_dependencies": 34.0,
       "stars": 1338.0,
-      "score": 25.95570330046097,
+      "score": 25.961348849517364,
       "dds": 0.8476094178824211,
-      "downloads_last_month": 673320,
-      "total_score_combined": 2.111561175075888
+      "downloads_last_month": 676677,
+      "total_score_combined": 2.111995911858552
     },
     {
       "name": "CodeCarbon",
@@ -237,10 +237,10 @@
       "total_commits": 12970.0,
       "total_number_of_dependencies": 80.0,
       "stars": 1217.0,
-      "score": 25.709099596699534,
+      "score": 25.707699144718656,
       "dds": 0.780107941403238,
-      "downloads_last_month": 73417,
-      "total_score_combined": 2.0239778453070545
+      "downloads_last_month": 72587,
+      "total_score_combined": 2.0238702167583846
     },
     {
       "name": "PyPSA",
@@ -427,10 +427,10 @@
       "total_commits": 8610.0,
       "total_number_of_dependencies": 18.0,
       "stars": 608.0,
-      "score": 25.1099763225444,
+      "score": 25.10996365279617,
       "dds": 0.7588850174216021,
-      "downloads_last_month": 4233,
-      "total_score_combined": 1.8260681491861688
+      "downloads_last_month": 4224,
+      "total_score_combined": 1.8260670595782849
     },
     {
       "name": "Cloud Carbon Footprint",
@@ -484,10 +484,10 @@
       "total_commits": 3835.0,
       "total_number_of_dependencies": 91.0,
       "stars": 645.0,
-      "score": 24.73251463857728,
+      "score": 24.73407843100941,
       "dds": 0.776271186440677,
-      "downloads_last_month": 67483,
-      "total_score_combined": 1.7648278471177512
+      "downloads_last_month": 68906,
+      "total_score_combined": 1.7649865986557964
     },
     {
       "name": "Oceananigans.jl",
@@ -503,10 +503,10 @@
       "total_commits": 12263.0,
       "total_number_of_dependencies": 763.0,
       "stars": 1458.0,
-      "score": 21.79539459228253,
+      "score": 21.79750875797487,
       "dds": 0.7124684008806981,
       "downloads_last_month": 13317,
-      "total_score_combined": 1.7603465418973872
+      "total_score_combined": 1.760411624333423
     },
     {
       "name": "ICON",
@@ -712,10 +712,10 @@
       "total_commits": 6339.0,
       "total_number_of_dependencies": 53.0,
       "stars": 362.0,
-      "score": 21.860311451937054,
+      "score": 21.88892474883285,
       "dds": 0.760214544880896,
-      "downloads_last_month": 60306,
-      "total_score_combined": 1.6634101682777767
+      "downloads_last_month": 62057,
+      "total_score_combined": 1.6644271071404257
     },
     {
       "name": "MetPy",
@@ -731,10 +731,10 @@
       "total_commits": 5117.0,
       "total_number_of_dependencies": 99.0,
       "stars": 1458.0,
-      "score": 26.49269168958601,
+      "score": 26.49606929530241,
       "dds": 0.524330662497557,
-      "downloads_last_month": 308827,
-      "total_score_combined": 1.6574715264224709
+      "downloads_last_month": 314651,
+      "total_score_combined": 1.6580282102441823
     },
     {
       "name": "PlantCV",
@@ -750,10 +750,10 @@
       "total_commits": 7407.0,
       "total_number_of_dependencies": 48.0,
       "stars": 846.0,
-      "score": 22.085533445541905,
+      "score": 22.087182018982254,
       "dds": 0.6816524908869981,
-      "downloads_last_month": 3797,
-      "total_score_combined": 1.6105201441294223
+      "downloads_last_month": 3761,
+      "total_score_combined": 1.6105680954521302
     },
     {
       "name": "openfoodnetwork",
@@ -826,10 +826,10 @@
       "total_commits": 7487.0,
       "total_number_of_dependencies": 15.0,
       "stars": 433.0,
-      "score": 20.25456726134759,
+      "score": 20.28249076512614,
       "dds": 0.7379457726726321,
-      "downloads_last_month": 12726,
-      "total_score_combined": 1.5962256884933084
+      "downloads_last_month": 13063,
+      "total_score_combined": 1.5971114805786206
     },
     {
       "name": "openfoodfacts-server",
@@ -997,10 +997,10 @@
       "total_commits": 9342.0,
       "total_number_of_dependencies": 208.0,
       "stars": 411.0,
-      "score": 23.335309321118626,
+      "score": 23.335385914652303,
       "dds": 0.617533718689788,
-      "downloads_last_month": 64937,
-      "total_score_combined": 1.5474059600843526
+      "downloads_last_month": 64974,
+      "total_score_combined": 1.5474111940000128
     },
     {
       "name": "GT4Py",
@@ -1073,10 +1073,10 @@
       "total_commits": 9469.0,
       "total_number_of_dependencies": 92.0,
       "stars": 454.0,
-      "score": 24.49684764676928,
+      "score": 24.497907704982715,
       "dds": 0.559509979934523,
-      "downloads_last_month": 10004,
-      "total_score_combined": 1.5295100443235587
+      "downloads_last_month": 10705,
+      "total_score_combined": 1.529597166846464
     },
     {
       "name": "EHMASS",
@@ -1111,10 +1111,10 @@
       "total_commits": 5376.0,
       "total_number_of_dependencies": 67.0,
       "stars": 552.0,
-      "score": 21.831961244680645,
+      "score": 21.82841553809164,
       "dds": 0.680245535714285,
-      "downloads_last_month": 814,
-      "total_score_combined": 1.5168319915735458
+      "downloads_last_month": 795,
+      "total_score_combined": 1.5167213637134678
     },
     {
       "name": "pydap",
@@ -1149,10 +1149,10 @@
       "total_commits": 3063.0,
       "total_number_of_dependencies": 50.0,
       "stars": 481.0,
-      "score": 22.946546535246803,
+      "score": 22.97907326222088,
       "dds": 0.607900750897812,
-      "downloads_last_month": 269247,
-      "total_score_combined": 1.5076888250619318
+      "downloads_last_month": 278150,
+      "total_score_combined": 1.5093821698520438
     },
     {
       "name": "BASINS",
@@ -1241,13 +1241,13 @@
       "is_active_last_365d": true,
       "contributors": 50.0,
       "citations": 0,
-      "total_commits": 29057.0,
+      "total_commits": 29059.0,
       "total_number_of_dependencies": 45.0,
       "stars": 88.0,
-      "score": 12.629705057593789,
-      "dds": 0.7860068141927931,
-      "downloads_last_month": 64,
-      "total_score_combined": 1.4931134942390825
+      "score": 12.614200871057822,
+      "dds": 0.785987129632816,
+      "downloads_last_month": 63,
+      "total_score_combined": 1.4926291627301211
     },
     {
       "name": "xskillscore",
@@ -1307,25 +1307,6 @@
       "total_score_combined": 1.4889622542301966
     },
     {
-      "name": "modflow6",
-      "url": "https://github.com/modflow-org/modflow6",
-      "description": "Has been widely used by academics, private consultants, and government scientists to accurately, reliably, and efficiently simulate groundwater flow.",
-      "avatar_url": "https://github.com/MODFLOW-ORG.png",
-      "category": "Natural Resources",
-      "sub_category": "Water Supply and Quality",
-      "latest_commit_activity": "2026-11-28T12:59:31+00:00",
-      "is_active_last_365d": true,
-      "contributors": 36.0,
-      "citations": 0,
-      "total_commits": 2304.0,
-      "total_number_of_dependencies": 108.0,
-      "stars": 391.0,
-      "score": 20.89687936870568,
-      "dds": 0.708767361111111,
-      "downloads_last_month": 6,
-      "total_score_combined": 1.4867286549320053
-    },
-    {
       "name": "PyPowSyBl",
       "url": "https://github.com/powsybl/pypowsybl",
       "description": "A Python library for modelling and simulating power grids by providing bindings to the powsybl Java framework.",
@@ -1343,6 +1324,25 @@
       "dds": 0.7547169811320751,
       "downloads_last_month": 34945,
       "total_score_combined": 1.4857865231785332
+    },
+    {
+      "name": "modflow6",
+      "url": "https://github.com/modflow-org/modflow6",
+      "description": "Has been widely used by academics, private consultants, and government scientists to accurately, reliably, and efficiently simulate groundwater flow.",
+      "avatar_url": "https://github.com/MODFLOW-ORG.png",
+      "category": "Natural Resources",
+      "sub_category": "Water Supply and Quality",
+      "latest_commit_activity": "2026-11-29T17:21:15+00:00",
+      "is_active_last_365d": true,
+      "contributors": 36.0,
+      "citations": 0,
+      "total_commits": 2310.0,
+      "total_number_of_dependencies": 108.0,
+      "stars": 391.0,
+      "score": 20.89883440354148,
+      "dds": 0.7069264069264071,
+      "downloads_last_month": 6,
+      "total_score_combined": 1.484860414555403
     },
     {
       "name": "uxarray",
@@ -1547,11 +1547,11 @@
       "citations": 0,
       "total_commits": 55.0,
       "total_number_of_dependencies": 21.0,
-      "stars": 7764.0,
+      "stars": 7765.0,
       "score": 0.0,
       "dds": 0.745454545454545,
       "downloads_last_month": 0,
-      "total_score_combined": 1.450518344007261
+      "total_score_combined": 1.4506006011430677
     },
     {
       "name": "tsam",
@@ -1681,10 +1681,10 @@
       "total_commits": 2566.0,
       "total_number_of_dependencies": 19.0,
       "stars": 121.0,
-      "score": 11.712227041798869,
+      "score": 11.716437574335211,
       "dds": 0.8795791114575211,
       "downloads_last_month": 0,
-      "total_score_combined": 1.4359796985596116
+      "total_score_combined": 1.436109315512278
     },
     {
       "name": "FINE",
@@ -1700,10 +1700,10 @@
       "total_commits": 1864.0,
       "total_number_of_dependencies": 23.0,
       "stars": 102.0,
-      "score": 14.821031935761376,
+      "score": 14.8616695814932,
       "dds": 0.825107296137339,
-      "downloads_last_month": 211,
-      "total_score_combined": 1.429530022409934
+      "downloads_last_month": 220,
+      "total_score_combined": 1.4307817104976273
     },
     {
       "name": "Project Echo",
@@ -1757,10 +1757,10 @@
       "total_commits": 2736.0,
       "total_number_of_dependencies": 64.0,
       "stars": 32.0,
-      "score": 14.746674138661136,
+      "score": 14.716596683423855,
       "dds": 0.8501461988304091,
-      "downloads_last_month": 267,
-      "total_score_combined": 1.4233180019659686
+      "downloads_last_month": 259,
+      "total_score_combined": 1.4223914763108774
     },
     {
       "name": "Neural-LAM",
@@ -1852,10 +1852,10 @@
       "total_commits": 2420.0,
       "total_number_of_dependencies": 33.0,
       "stars": 150.0,
-      "score": 19.242754682057768,
+      "score": 19.24670976622431,
       "dds": 0.6946280991735531,
-      "downloads_last_month": 27502,
-      "total_score_combined": 1.4121020152226205
+      "downloads_last_month": 27611,
+      "total_score_combined": 1.4122322411801562
     },
     {
       "name": "Prospect Energy",
@@ -1947,10 +1947,10 @@
       "total_commits": 8267.0,
       "total_number_of_dependencies": 76.0,
       "stars": 150.0,
-      "score": 9.817003309314352,
+      "score": 9.81246815414896,
       "dds": 0.8847223902262,
       "downloads_last_month": 0,
-      "total_score_combined": 1.4049704842264916
+      "total_score_combined": 1.4048308740970523
     },
     {
       "name": "CMAQ",
@@ -2048,6 +2048,25 @@
       "total_score_combined": 1.3928564412309072
     },
     {
+      "name": "Activity Browser",
+      "url": "https://github.com/LCA-ActivityBrowser/activity-browser",
+      "description": "An open source and free software for Life Cycle Assessment extending the brightway2 framework.",
+      "avatar_url": "https://github.com/LCA-ActivityBrowser.png",
+      "category": "Industrial Ecology",
+      "sub_category": "Life Cycle Assessment",
+      "latest_commit_activity": "2026-11-28T04:28:51+00:00",
+      "is_active_last_365d": true,
+      "contributors": 39.0,
+      "citations": 74,
+      "total_commits": 3487.0,
+      "total_number_of_dependencies": 20.0,
+      "stars": 211.0,
+      "score": 17.285565121908018,
+      "dds": 0.7266991683395471,
+      "downloads_last_month": 2781,
+      "total_score_combined": 1.3916147804291792
+    },
+    {
       "name": "OasisLMF",
       "url": "https://github.com/OasisLMF/oasislmf",
       "description": "An open source catastrophe modelling platform, free to use by anyone.",
@@ -2065,25 +2084,6 @@
       "dds": 0.681831786890152,
       "downloads_last_month": 13506,
       "total_score_combined": 1.3885468979934537
-    },
-    {
-      "name": "Activity Browser",
-      "url": "https://github.com/LCA-ActivityBrowser/activity-browser",
-      "description": "An open source and free software for Life Cycle Assessment extending the brightway2 framework.",
-      "avatar_url": "https://github.com/LCA-ActivityBrowser.png",
-      "category": "Industrial Ecology",
-      "sub_category": "Life Cycle Assessment",
-      "latest_commit_activity": "2026-11-28T04:28:51+00:00",
-      "is_active_last_365d": true,
-      "contributors": 39.0,
-      "citations": 74,
-      "total_commits": 3487.0,
-      "total_number_of_dependencies": 20.0,
-      "stars": 211.0,
-      "score": 17.185141315057997,
-      "dds": 0.7266991683395471,
-      "downloads_last_month": 2515,
-      "total_score_combined": 1.3885026593370575
     },
     {
       "name": "DPsim",
@@ -2238,6 +2238,25 @@
       "total_score_combined": 1.3668405216519144
     },
     {
+      "name": "parcels",
+      "url": "https://github.com/parcels-code/parcels",
+      "description": "Can be used to track passive and active particulates such as water, plankton, plastic and fish.",
+      "avatar_url": "https://github.com/Parcels-code.png",
+      "category": "Hydrosphere",
+      "sub_category": "Waves and Currents",
+      "latest_commit_activity": "2026-11-26T08:53:48+00:00",
+      "is_active_last_365d": true,
+      "contributors": 88.0,
+      "citations": 0,
+      "total_commits": 6861.0,
+      "total_number_of_dependencies": 35.0,
+      "stars": 375.0,
+      "score": 19.08580640324864,
+      "dds": 0.568430257979886,
+      "downloads_last_month": 5026,
+      "total_score_combined": 1.3658876804291356
+    },
+    {
       "name": "PVNet",
       "url": "https://github.com/openclimatefix/pvnet",
       "description": "A multi-modal late-fusion model for predicting renewable energy generation from weather data.",
@@ -2257,25 +2276,6 @@
       "total_score_combined": 1.3655550572390196
     },
     {
-      "name": "parcels",
-      "url": "https://github.com/parcels-code/parcels",
-      "description": "Can be used to track passive and active particulates such as water, plankton, plastic and fish.",
-      "avatar_url": "https://github.com/Parcels-code.png",
-      "category": "Hydrosphere",
-      "sub_category": "Waves and Currents",
-      "latest_commit_activity": "2026-11-26T08:53:48+00:00",
-      "is_active_last_365d": true,
-      "contributors": 88.0,
-      "citations": 0,
-      "total_commits": 6861.0,
-      "total_number_of_dependencies": 35.0,
-      "stars": 375.0,
-      "score": 19.06831343744979,
-      "dds": 0.568430257979886,
-      "downloads_last_month": 4950,
-      "total_score_combined": 1.365343269719841
-    },
-    {
       "name": "era5cli",
       "url": "https://github.com/eWaterCycle/era5cli",
       "description": "Command Line Interface to download ERA5 from Copernicus Climate Data Service.",
@@ -2289,10 +2289,10 @@
       "total_commits": 358.0,
       "total_number_of_dependencies": 14.0,
       "stars": 60.0,
-      "score": 17.118320389571764,
+      "score": 17.119593332822454,
       "dds": 0.7625698324022341,
-      "downloads_last_month": 17739,
-      "total_score_combined": 1.3645786554668322
+      "downloads_last_month": 17776,
+      "total_score_combined": 1.3646207177891854
     },
     {
       "name": "Gym Electric Motor",
@@ -2403,10 +2403,10 @@
       "total_commits": 3883.0,
       "total_number_of_dependencies": 61.0,
       "stars": 84.0,
-      "score": 14.46792167781155,
+      "score": 14.472278983180503,
       "dds": 0.780839557043523,
       "downloads_last_month": 215,
-      "total_score_combined": 1.3549786466756755
+      "total_score_combined": 1.3551127818803994
     },
     {
       "name": "MaaS Global",
@@ -2555,10 +2555,10 @@
       "total_commits": 1883.0,
       "total_number_of_dependencies": 182.0,
       "stars": 93.0,
-      "score": 18.58560541533117,
+      "score": 18.588642135349804,
       "dds": 0.680297397769516,
-      "downloads_last_month": 12159,
-      "total_score_combined": 1.3440430673807682
+      "downloads_last_month": 12296,
+      "total_score_combined": 1.3441471989132208
     },
     {
       "name": "ade4",
@@ -3017,25 +3017,6 @@
       "total_score_combined": 1.3008385373951643
     },
     {
-      "name": "windrose",
-      "url": "https://github.com/python-windrose/windrose",
-      "description": "A graphic tool used by meteorologists to give a succinct view of how wind speed and direction are typically distributed at a particular location.",
-      "avatar_url": "https://github.com/python-windrose.png",
-      "category": "Atmosphere",
-      "sub_category": "Meteorological Observation and Forecast",
-      "latest_commit_activity": "2026-11-23T21:55:27+00:00",
-      "is_active_last_365d": true,
-      "contributors": 27.0,
-      "citations": 0,
-      "total_commits": 444.0,
-      "total_number_of_dependencies": 16.0,
-      "stars": 363.0,
-      "score": 20.197747755697016,
-      "dds": 0.574324324324324,
-      "downloads_last_month": 49493,
-      "total_score_combined": 1.3003822490297845
-    },
-    {
       "name": "HSPsquared",
       "url": "https://github.com/respec/hspsquared",
       "description": "A Python port of the Hydrological Simulation Program - FORTRAN, which has been used worldwide for more than 40 years to support water resources planning and management.",
@@ -3055,6 +3036,25 @@
       "total_score_combined": 1.2996689727755548
     },
     {
+      "name": "windrose",
+      "url": "https://github.com/python-windrose/windrose",
+      "description": "A graphic tool used by meteorologists to give a succinct view of how wind speed and direction are typically distributed at a particular location.",
+      "avatar_url": "https://github.com/python-windrose.png",
+      "category": "Atmosphere",
+      "sub_category": "Meteorological Observation and Forecast",
+      "latest_commit_activity": "2026-11-23T21:55:27+00:00",
+      "is_active_last_365d": true,
+      "contributors": 27.0,
+      "citations": 0,
+      "total_commits": 444.0,
+      "total_number_of_dependencies": 16.0,
+      "stars": 363.0,
+      "score": 20.16059155408012,
+      "dds": 0.574324324324324,
+      "downloads_last_month": 47445,
+      "total_score_combined": 1.299079239326676
+    },
+    {
       "name": "aguaclara",
       "url": "https://github.com/aguaclara-reach/aguaclara",
       "description": "A Python package for designing and performing research on AguaClara water treatment plants.",
@@ -3067,11 +3067,11 @@
       "citations": 0,
       "total_commits": 742.0,
       "total_number_of_dependencies": 122.0,
-      "stars": 26.0,
-      "score": 12.510224591937847,
+      "stars": 27.0,
+      "score": 12.498839269712724,
       "dds": 0.8140161725067381,
-      "downloads_last_month": 260,
-      "total_score_combined": 1.2970943218239077
+      "downloads_last_month": 257,
+      "total_score_combined": 1.296825860224979
     },
     {
       "name": "MVS",
@@ -3201,10 +3201,10 @@
       "total_commits": 680.0,
       "total_number_of_dependencies": 19.0,
       "stars": 26.0,
-      "score": 15.371160487915096,
+      "score": 15.384372695563563,
       "dds": 0.7279411764705881,
-      "downloads_last_month": 3980,
-      "total_score_combined": 1.288725715115352
+      "downloads_last_month": 4033,
+      "total_score_combined": 1.2891365592258328
     },
     {
       "name": "GSW-Python",
@@ -3319,25 +3319,6 @@
       "dds": 0.7245345016429351,
       "downloads_last_month": 262,
       "total_score_combined": 1.2823697249175172
-    },
-    {
-      "name": "SSC",
-      "url": "https://github.com/natlabrockies/ssc",
-      "description": "Contains the source code for the technology and financial models contained within the National Renewable Energy Laboratory's System Advisor Model.",
-      "avatar_url": "https://github.com/NatLabRockies.png",
-      "category": "Sustainable Development",
-      "sub_category": "Sustainable Investment",
-      "latest_commit_activity": "2026-11-23T21:10:06+00:00",
-      "is_active_last_365d": true,
-      "contributors": 76.0,
-      "citations": 0,
-      "total_commits": 9683.0,
-      "total_number_of_dependencies": 13.0,
-      "stars": 97.0,
-      "score": 8.98281222234415,
-      "dds": 0.7950015491066811,
-      "downloads_last_month": 0,
-      "total_score_combined": 1.2816065908745684
     },
     {
       "name": "PowerSystemDataModel",
@@ -3467,10 +3448,10 @@
       "total_commits": 236.0,
       "total_number_of_dependencies": 4.0,
       "stars": 739.0,
-      "score": 10.976730749853695,
+      "score": 10.974985548712668,
       "dds": 0.7627118644067791,
       "downloads_last_month": 0,
-      "total_score_combined": 1.2687008936350812
+      "total_score_combined": 1.2686471693967012
     },
     {
       "name": "unmarked",
@@ -3528,6 +3509,25 @@
       "dds": 0.716417910447761,
       "downloads_last_month": 5470,
       "total_score_combined": 1.2645162112891015
+    },
+    {
+      "name": "SSC",
+      "url": "https://github.com/natlabrockies/ssc",
+      "description": "Contains the source code for the technology and financial models contained within the National Renewable Energy Laboratory's System Advisor Model.",
+      "avatar_url": "https://github.com/NatLabRockies.png",
+      "category": "Sustainable Development",
+      "sub_category": "Sustainable Investment",
+      "latest_commit_activity": "2026-11-23T21:10:06+00:00",
+      "is_active_last_365d": true,
+      "contributors": 59.0,
+      "citations": 0,
+      "total_commits": 9683.0,
+      "total_number_of_dependencies": 13.0,
+      "stars": 97.0,
+      "score": 8.98281222234415,
+      "dds": 0.794691727770319,
+      "downloads_last_month": 0,
+      "total_score_combined": 1.2636400758310629
     },
     {
       "name": "BioCro",
@@ -3815,25 +3815,6 @@
       "total_score_combined": 1.2456224944862333
     },
     {
-      "name": "OpenGHG",
-      "url": "https://github.com/openghg/openghg",
-      "description": "A cloud platform for greenhouse gas data analysis and collaboration.",
-      "avatar_url": "https://github.com/openghg.png",
-      "category": "Emissions",
-      "sub_category": "Emission Observation and Modeling",
-      "latest_commit_activity": "2026-11-27T16:56:32+00:00",
-      "is_active_last_365d": true,
-      "contributors": 23.0,
-      "citations": 0,
-      "total_commits": 5912.0,
-      "total_number_of_dependencies": 42.0,
-      "stars": 45.0,
-      "score": 15.954181631127348,
-      "dds": 0.640899864682002,
-      "downloads_last_month": 1208,
-      "total_score_combined": 1.2455027571706319
-    },
-    {
       "name": "PyPSA-ASEAN",
       "url": "https://github.com/pypsa-meets-earth/pypsa-asean",
       "description": "The first open-source ASEAN-wide cross-sectoral energy system model with high spatial and temporal resolution.",
@@ -4024,6 +4005,25 @@
       "total_score_combined": 1.238925162180868
     },
     {
+      "name": "OpenGHG",
+      "url": "https://github.com/openghg/openghg",
+      "description": "A cloud platform for greenhouse gas data analysis and collaboration.",
+      "avatar_url": "https://github.com/openghg.png",
+      "category": "Emissions",
+      "sub_category": "Emission Observation and Modeling",
+      "latest_commit_activity": "2026-11-27T16:56:32+00:00",
+      "is_active_last_365d": true,
+      "contributors": 23.0,
+      "citations": 0,
+      "total_commits": 5912.0,
+      "total_number_of_dependencies": 42.0,
+      "stars": 45.0,
+      "score": 15.720653770507422,
+      "dds": 0.640899864682002,
+      "downloads_last_month": 956,
+      "total_score_combined": 1.2382942516853033
+    },
+    {
       "name": "eCalc",
       "url": "https://github.com/equinor/ecalc",
       "description": "A software tool for calculation of energy demand and greenhouse gas emissions from oil and gas production and processing.",
@@ -4081,44 +4081,6 @@
       "total_score_combined": 1.2358048311395913
     },
     {
-      "name": "cf-xarray",
-      "url": "https://github.com/xarray-contrib/cf-xarray",
-      "description": "An accessor for xarray objects that interprets CF attributes.",
-      "avatar_url": "https://github.com/xarray-contrib.png",
-      "category": "Climate Change",
-      "sub_category": "Climate Data Standards",
-      "latest_commit_activity": "2026-11-13T21:48:37+00:00",
-      "is_active_last_365d": true,
-      "contributors": 39.0,
-      "citations": 0,
-      "total_commits": 534.0,
-      "total_number_of_dependencies": 163.0,
-      "stars": 186.0,
-      "score": 22.33938635852696,
-      "dds": 0.4250936329588015,
-      "downloads_last_month": 438445,
-      "total_score_combined": 1.2353174801567142
-    },
-    {
-      "name": "sentinelhub-py",
-      "url": "https://github.com/sentinel-hub/sentinelhub-py",
-      "description": "Download and process satellite imagery in Python using Sentinel Hub services.",
-      "avatar_url": "https://github.com/sentinel-hub.png",
-      "category": "Sustainable Development",
-      "sub_category": "Environmental Satellites",
-      "latest_commit_activity": "2026-11-06T09:41:14+00:00",
-      "is_active_last_365d": true,
-      "contributors": 52.0,
-      "citations": 0,
-      "total_commits": 1261.0,
-      "total_number_of_dependencies": 23.0,
-      "stars": 916.0,
-      "score": 21.9472554338688,
-      "dds": 0.3901665344964313,
-      "downloads_last_month": 57654,
-      "total_score_combined": 1.2349157818622651
-    },
-    {
       "name": "NOAA-Affiliated-Projects",
       "url": "https://github.com/NOAAGov/NOAA-Affiliated-Projects",
       "description": "A list of GitHub accounts and repositories that are contributed to by National Oceanic and Atmospheric Administration staff from line offices and/or staff office throughout the organization.",
@@ -4136,6 +4098,25 @@
       "dds": 0.8688524590163931,
       "downloads_last_month": 0,
       "total_score_combined": 1.2348474236352498
+    },
+    {
+      "name": "sentinelhub-py",
+      "url": "https://github.com/sentinel-hub/sentinelhub-py",
+      "description": "Download and process satellite imagery in Python using Sentinel Hub services.",
+      "avatar_url": "https://github.com/sentinel-hub.png",
+      "category": "Sustainable Development",
+      "sub_category": "Environmental Satellites",
+      "latest_commit_activity": "2026-11-06T09:41:14+00:00",
+      "is_active_last_365d": true,
+      "contributors": 52.0,
+      "citations": 0,
+      "total_commits": 1261.0,
+      "total_number_of_dependencies": 23.0,
+      "stars": 916.0,
+      "score": 21.944376615649823,
+      "dds": 0.3901665344964313,
+      "downloads_last_month": 57454,
+      "total_score_combined": 1.234811614097593
     },
     {
       "name": "mHM",
@@ -4176,6 +4157,25 @@
       "total_score_combined": 1.233057504689948
     },
     {
+      "name": "cf-xarray",
+      "url": "https://github.com/xarray-contrib/cf-xarray",
+      "description": "An accessor for xarray objects that interprets CF attributes.",
+      "avatar_url": "https://github.com/xarray-contrib.png",
+      "category": "Climate Change",
+      "sub_category": "Climate Data Standards",
+      "latest_commit_activity": "2026-11-13T21:48:37+00:00",
+      "is_active_last_365d": true,
+      "contributors": 39.0,
+      "citations": 0,
+      "total_commits": 534.0,
+      "total_number_of_dependencies": 163.0,
+      "stars": 186.0,
+      "score": 22.288744512608023,
+      "dds": 0.4250936329588015,
+      "downloads_last_month": 416693,
+      "total_score_combined": 1.232067709137558
+    },
+    {
       "name": "CATS: the Climate-Aware Task Scheduler",
       "url": "https://github.com/GreenScheduler/cats",
       "description": "A lightweight Python-based tool that calculates the optimal time to run a compute job to minimise its carbon intensity enabling environmentally-conscious scheduling.",
@@ -4214,6 +4214,25 @@
       "total_score_combined": 1.2312800183310906
     },
     {
+      "name": "pytesmo",
+      "url": "https://github.com/TUW-GEO/pytesmo",
+      "description": "Python Toolbox for the Evaluation of Soil Moisture Observations.",
+      "avatar_url": "https://github.com/TUW-GEO.png",
+      "category": "Natural Resources",
+      "sub_category": "Soil and Land",
+      "latest_commit_activity": "2026-11-04T18:20:32+00:00",
+      "is_active_last_365d": true,
+      "contributors": 23.0,
+      "citations": 0,
+      "total_commits": 874.0,
+      "total_number_of_dependencies": 17.0,
+      "stars": 92.0,
+      "score": 15.205644040218855,
+      "dds": 0.678489702517162,
+      "downloads_last_month": 1630,
+      "total_score_combined": 1.231083040230929
+    },
+    {
       "name": "AirQo",
       "url": "https://github.com/airqo-platform/airqo-api",
       "description": "Develop hardware and software tools to help deliver Clean Air for All African Cities.",
@@ -4233,25 +4252,6 @@
       "total_score_combined": 1.2308774469510577
     },
     {
-      "name": "pytesmo",
-      "url": "https://github.com/TUW-GEO/pytesmo",
-      "description": "Python Toolbox for the Evaluation of Soil Moisture Observations.",
-      "avatar_url": "https://github.com/TUW-GEO.png",
-      "category": "Natural Resources",
-      "sub_category": "Soil and Land",
-      "latest_commit_activity": "2026-11-04T18:20:32+00:00",
-      "is_active_last_365d": true,
-      "contributors": 23.0,
-      "citations": 0,
-      "total_commits": 874.0,
-      "total_number_of_dependencies": 17.0,
-      "stars": 92.0,
-      "score": 15.17481545825623,
-      "dds": 0.678489702517162,
-      "downloads_last_month": 1580,
-      "total_score_combined": 1.2301301271863723
-    },
-    {
       "name": "opendsm",
       "url": "https://github.com/opendsm/opendsm",
       "description": "An open source Python package for implementing and developing standard methods for calculating normalized metered energy consumption and avoided energy use.",
@@ -4269,6 +4269,25 @@
       "dds": 0.5340768277571251,
       "downloads_last_month": 7366,
       "total_score_combined": 1.229702483590916
+    },
+    {
+      "name": "imod",
+      "url": "https://github.com/deltares/imod-python",
+      "description": "An open source project to make working with MODFLOW groundwater models in Python easier.",
+      "avatar_url": "https://github.com/Deltares.png",
+      "category": "Hydrosphere",
+      "sub_category": "Freshwater and Hydrology",
+      "latest_commit_activity": "2026-11-27T10:51:34+00:00",
+      "is_active_last_365d": true,
+      "contributors": 36.0,
+      "citations": 0,
+      "total_commits": 2465.0,
+      "total_number_of_dependencies": 7.0,
+      "stars": 41.0,
+      "score": 16.03402684943478,
+      "dds": 0.6316430020283971,
+      "downloads_last_month": 1110,
+      "total_score_combined": 1.2269007132493392
     },
     {
       "name": "pyaerocom",
@@ -4307,25 +4326,6 @@
       "dds": 0.60126582278481,
       "downloads_last_month": 1129,
       "total_score_combined": 1.2259985341111845
-    },
-    {
-      "name": "imod",
-      "url": "https://github.com/deltares/imod-python",
-      "description": "An open source project to make working with MODFLOW groundwater models in Python easier.",
-      "avatar_url": "https://github.com/Deltares.png",
-      "category": "Hydrosphere",
-      "sub_category": "Freshwater and Hydrology",
-      "latest_commit_activity": "2026-11-27T10:51:34+00:00",
-      "is_active_last_365d": true,
-      "contributors": 36.0,
-      "citations": 0,
-      "total_commits": 2465.0,
-      "total_number_of_dependencies": 7.0,
-      "stars": 41.0,
-      "score": 15.990620397134824,
-      "dds": 0.6316430020283971,
-      "downloads_last_month": 1062,
-      "total_score_combined": 1.2255607587488822
     },
     {
       "name": "PyPSA-AT",
@@ -4550,10 +4550,10 @@
       "total_commits": 864.0,
       "total_number_of_dependencies": 21.0,
       "stars": 9.0,
-      "score": 15.895624373617316,
+      "score": 15.896055240959928,
       "dds": 0.6585648148148141,
-      "downloads_last_month": 152,
-      "total_score_combined": 1.2156825333650594
+      "downloads_last_month": 162,
+      "total_score_combined": 1.2156965744910502
     },
     {
       "name": "onsset",
@@ -4873,10 +4873,10 @@
       "total_commits": 7073.0,
       "total_number_of_dependencies": 34.0,
       "stars": 103.0,
-      "score": 15.331516525605824,
+      "score": 15.37218040485972,
       "dds": 0.6005938074367311,
-      "downloads_last_month": 501,
-      "total_score_combined": 1.1971251793659585
+      "downloads_last_month": 522,
+      "total_score_combined": 1.1983786078026881
     },
     {
       "name": "weather-tools",
@@ -4949,10 +4949,10 @@
       "total_commits": 1890.0,
       "total_number_of_dependencies": 85.0,
       "stars": 151.0,
-      "score": 20.451540299167288,
+      "score": 20.447512651565383,
       "dds": 0.473544973544973,
-      "downloads_last_month": 1470,
-      "total_score_combined": 1.1924459600045192
+      "downloads_last_month": 1414,
+      "total_score_combined": 1.1923176200197723
     },
     {
       "name": "WRF-ARW",
@@ -5012,6 +5012,25 @@
       "total_score_combined": 1.190773175008861
     },
     {
+      "name": "openair",
+      "url": "https://github.com/openair-project/openair",
+      "description": "An R package developed for the purpose of analyzing air quality data — or more generally atmospheric composition data.",
+      "avatar_url": "https://github.com/openair-project.png",
+      "category": "Natural Resources",
+      "sub_category": "Air Quality",
+      "latest_commit_activity": "2026-11-29T16:47:08+00:00",
+      "is_active_last_365d": true,
+      "contributors": 16.0,
+      "citations": 0,
+      "total_commits": 1744.0,
+      "total_number_of_dependencies": 31.0,
+      "stars": 373.0,
+      "score": 20.600434552296328,
+      "dds": 0.46387614678899,
+      "downloads_last_month": 5363,
+      "total_score_combined": 1.1896907979771885
+    },
+    {
       "name": "PyAEZ",
       "url": "https://github.com/gicait/pyaez",
       "description": "A Python package consisted of many algorithms related to Agro-ecological zoning (AEZ) framework.",
@@ -5029,25 +5048,6 @@
       "dds": 0.75,
       "downloads_last_month": 71,
       "total_score_combined": 1.1896791449956248
-    },
-    {
-      "name": "openair",
-      "url": "https://github.com/openair-project/openair",
-      "description": "An R package developed for the purpose of analyzing air quality data — or more generally atmospheric composition data.",
-      "avatar_url": "https://github.com/openair-project.png",
-      "category": "Natural Resources",
-      "sub_category": "Air Quality",
-      "latest_commit_activity": "2026-11-26T13:15:24+00:00",
-      "is_active_last_365d": true,
-      "contributors": 16.0,
-      "citations": 0,
-      "total_commits": 1744.0,
-      "total_number_of_dependencies": 31.0,
-      "stars": 373.0,
-      "score": 20.60001265126223,
-      "dds": 0.46387614678899,
-      "downloads_last_month": 5305,
-      "total_score_combined": 1.1896733017626775
     },
     {
       "name": "cmip6-downscaling",
@@ -5728,10 +5728,10 @@
       "total_commits": 1774.0,
       "total_number_of_dependencies": 26.0,
       "stars": 218.0,
-      "score": 19.041617166893023,
+      "score": 19.047140856900917,
       "dds": 0.488162344983089,
-      "downloads_last_month": 34843,
-      "total_score_combined": 1.1616048235644225
+      "downloads_last_month": 35036,
+      "total_score_combined": 1.161789866891608
     },
     {
       "name": "ORBIT",
@@ -5842,10 +5842,10 @@
       "total_commits": 3209.0,
       "total_number_of_dependencies": 11.0,
       "stars": 1092.0,
-      "score": 11.339571578158534,
+      "score": 11.340486910030222,
       "dds": 0.573698971642256,
       "downloads_last_month": 0,
-      "total_score_combined": 1.1545001370714565
+      "total_score_combined": 1.1545283146302006
     },
     {
       "name": "NeuralGCM",
@@ -5943,25 +5943,6 @@
       "total_score_combined": 1.1513084914421483
     },
     {
-      "name": "ForeFire",
-      "url": "https://github.com/forefireAPI/forefire",
-      "description": "An open-source code for wildland fire spread models.",
-      "avatar_url": "https://github.com/forefireAPI.png",
-      "category": "Biosphere",
-      "sub_category": "Wildfire",
-      "latest_commit_activity": "2026-11-27T14:54:40+00:00",
-      "is_active_last_365d": true,
-      "contributors": 25.0,
-      "citations": 0,
-      "total_commits": 850.0,
-      "total_number_of_dependencies": 26.0,
-      "stars": 112.0,
-      "score": 15.349793796797613,
-      "dds": 0.5952941176470581,
-      "downloads_last_month": 1545,
-      "total_score_combined": 1.1500046389445455
-    },
-    {
       "name": "Shyft",
       "url": "https://gitlab.com/shyft-os/shyft",
       "description": "A cross-platform framework built around high-performancetime-series storage and analysis, providing the computational foundation for hydrological forecasting and energy-market modelling.",
@@ -5981,6 +5962,25 @@
       "total_score_combined": 1.1499772491333509
     },
     {
+      "name": "pypromice",
+      "url": "https://github.com/GEUS-Glaciology-and-Climate/pypromice",
+      "description": "Deliver data about the mass balance of the Greenland ice sheet in near real-time.",
+      "avatar_url": "https://github.com/GEUS-Glaciology-and-Climate.png",
+      "category": "Cryosphere",
+      "sub_category": "Glacier and Ice Sheets",
+      "latest_commit_activity": "2026-11-27T16:07:20+00:00",
+      "is_active_last_365d": true,
+      "contributors": 10.0,
+      "citations": 56,
+      "total_commits": 896.0,
+      "total_number_of_dependencies": 38.0,
+      "stars": 21.0,
+      "score": 12.646904897475627,
+      "dds": 0.694196428571428,
+      "downloads_last_month": 517,
+      "total_score_combined": 1.1498715771003905
+    },
+    {
       "name": "RRTMGP.jl",
       "url": "https://github.com/CliMA/RRTMGP.jl",
       "description": "A Julia implementation of Rapid and accurate Radiative Transfer Model for General Circulation Models.",
@@ -5998,25 +5998,6 @@
       "dds": 0.5429071803852891,
       "downloads_last_month": 15730,
       "total_score_combined": 1.1492898376074359
-    },
-    {
-      "name": "pypromice",
-      "url": "https://github.com/GEUS-Glaciology-and-Climate/pypromice",
-      "description": "Deliver data about the mass balance of the Greenland ice sheet in near real-time.",
-      "avatar_url": "https://github.com/GEUS-Glaciology-and-Climate.png",
-      "category": "Cryosphere",
-      "sub_category": "Glacier and Ice Sheets",
-      "latest_commit_activity": "2026-11-27T16:07:20+00:00",
-      "is_active_last_365d": true,
-      "contributors": 10.0,
-      "citations": 56,
-      "total_commits": 896.0,
-      "total_number_of_dependencies": 38.0,
-      "stars": 21.0,
-      "score": 12.613535756301012,
-      "dds": 0.694196428571428,
-      "downloads_last_month": 500,
-      "total_score_combined": 1.1488430206660771
     },
     {
       "name": "volkszaehler.org",
@@ -6089,10 +6070,10 @@
       "total_commits": 3166.0,
       "total_number_of_dependencies": 45.0,
       "stars": 180.0,
-      "score": 18.22110417194102,
+      "score": 18.22215580249039,
       "dds": 0.471888818698673,
-      "downloads_last_month": 462,
-      "total_score_combined": 1.1447243546160784
+      "downloads_last_month": 440,
+      "total_score_combined": 1.1447550178999013
     },
     {
       "name": "clisops",
@@ -6131,6 +6112,25 @@
       "dds": 0.5854716299241051,
       "downloads_last_month": 43,
       "total_score_combined": 1.1422203523143128
+    },
+    {
+      "name": "ForeFire",
+      "url": "https://github.com/forefireAPI/forefire",
+      "description": "An open-source code for wildland fire spread models.",
+      "avatar_url": "https://github.com/forefireAPI.png",
+      "category": "Biosphere",
+      "sub_category": "Wildfire",
+      "latest_commit_activity": "2026-11-27T14:54:40+00:00",
+      "is_active_last_365d": true,
+      "contributors": 25.0,
+      "citations": 0,
+      "total_commits": 850.0,
+      "total_number_of_dependencies": 26.0,
+      "stars": 112.0,
+      "score": 15.084709147207915,
+      "dds": 0.5952941176470581,
+      "downloads_last_month": 1185,
+      "total_score_combined": 1.1418162948829627
     },
     {
       "name": "Teikei",
@@ -6608,6 +6608,25 @@
       "total_score_combined": 1.1248370587797742
     },
     {
+      "name": "OrcaHello",
+      "url": "https://github.com/orcasound/orcahello",
+      "description": "A real-time AI-assisted killer whale notification system.",
+      "avatar_url": "https://github.com/orcasound.png",
+      "category": "Biosphere",
+      "sub_category": "Marine Life and Fishery",
+      "latest_commit_activity": "2026-11-29T03:08:30+00:00",
+      "is_active_last_365d": true,
+      "contributors": 49.0,
+      "citations": 0,
+      "total_commits": 504.0,
+      "total_number_of_dependencies": 444.0,
+      "stars": 62.0,
+      "score": 8.826294231241318,
+      "dds": 0.7420634920634921,
+      "downloads_last_month": 0,
+      "total_score_combined": 1.1245245291454302
+    },
+    {
       "name": "Global Forest Watch",
       "url": "https://github.com/wri/gfw",
       "description": "An online, global and near real-time forest monitoring tool.",
@@ -6625,25 +6644,6 @@
       "dds": 0.793419184253048,
       "downloads_last_month": 0,
       "total_score_combined": 1.1244936344636016
-    },
-    {
-      "name": "OrcaHello",
-      "url": "https://github.com/orcasound/orcahello",
-      "description": "A real-time AI-assisted killer whale notification system.",
-      "avatar_url": "https://github.com/orcasound.png",
-      "category": "Biosphere",
-      "sub_category": "Marine Life and Fishery",
-      "latest_commit_activity": "2026-11-28T14:23:48+00:00",
-      "is_active_last_365d": true,
-      "contributors": 49.0,
-      "citations": 0,
-      "total_commits": 504.0,
-      "total_number_of_dependencies": 444.0,
-      "stars": 62.0,
-      "score": 8.819073983267831,
-      "dds": 0.7420634920634921,
-      "downloads_last_month": 0,
-      "total_score_combined": 1.124302261170598
     },
     {
       "name": "Climate Model Output Rewriter",
@@ -6944,10 +6944,10 @@
       "total_commits": 1485.0,
       "total_number_of_dependencies": 210.0,
       "stars": 94.0,
-      "score": 8.481358738407021,
+      "score": 8.485083137498004,
       "dds": 0.7636363636363631,
       "downloads_last_month": 0,
-      "total_score_combined": 1.1143896233626425
+      "total_score_combined": 1.114504275192671
     },
     {
       "name": "PyPSA-Wal",
@@ -7026,6 +7026,25 @@
       "total_score_combined": 1.1095948535902618
     },
     {
+      "name": "OGGM",
+      "url": "https://github.com/oggm/oggm",
+      "description": "A modular open source model for glacier dynamics.",
+      "avatar_url": "https://github.com/OGGM.png",
+      "category": "Cryosphere",
+      "sub_category": "Glacier and Ice Sheets",
+      "latest_commit_activity": "2026-11-23T23:12:40+00:00",
+      "is_active_last_365d": true,
+      "contributors": 48.0,
+      "citations": 0,
+      "total_commits": 1498.0,
+      "total_number_of_dependencies": 42.0,
+      "stars": 270.0,
+      "score": 18.888046497060053,
+      "dds": 0.415887850467289,
+      "downloads_last_month": 6461,
+      "total_score_combined": 1.1086794627456829
+    },
+    {
       "name": "scikit-maad",
       "url": "https://github.com/scikit-maad/scikit-maad",
       "description": "Enables quantitative analysis of environmental audio, offering tools for processing, segmenting, and computing acoustic features.",
@@ -7043,25 +7062,6 @@
       "dds": 0.53315649867374,
       "downloads_last_month": 8112,
       "total_score_combined": 1.108548609725425
-    },
-    {
-      "name": "OGGM",
-      "url": "https://github.com/oggm/oggm",
-      "description": "A modular open source model for glacier dynamics.",
-      "avatar_url": "https://github.com/OGGM.png",
-      "category": "Cryosphere",
-      "sub_category": "Glacier and Ice Sheets",
-      "latest_commit_activity": "2026-11-23T23:12:40+00:00",
-      "is_active_last_365d": true,
-      "contributors": 48.0,
-      "citations": 0,
-      "total_commits": 1498.0,
-      "total_number_of_dependencies": 42.0,
-      "stars": 270.0,
-      "score": 18.87763378350506,
-      "dds": 0.415887850467289,
-      "downloads_last_month": 6394,
-      "total_score_combined": 1.1083537099679688
     },
     {
       "name": "Plants of the World Online",
@@ -7286,10 +7286,10 @@
       "total_commits": 2913.0,
       "total_number_of_dependencies": 55.0,
       "stars": 31.0,
-      "score": 14.463246060836797,
+      "score": 14.47001046092534,
       "dds": 0.567112941984208,
-      "downloads_last_month": 883,
-      "total_score_combined": 1.0982995817560037
+      "downloads_last_month": 889,
+      "total_score_combined": 1.0985082833067068
     },
     {
       "name": "reV",
@@ -7685,10 +7685,10 @@
       "total_commits": 641.0,
       "total_number_of_dependencies": 39.0,
       "stars": 40.0,
-      "score": 13.501994989028187,
+      "score": 13.513599735261758,
       "dds": 0.594383775351014,
-      "downloads_last_month": 265,
-      "total_score_combined": 1.0784281129200586
+      "downloads_last_month": 272,
+      "total_score_combined": 1.0787858973248519
     },
     {
       "name": "WildBook-ia",
@@ -7742,10 +7742,10 @@
       "total_commits": 3215.0,
       "total_number_of_dependencies": 50.0,
       "stars": 155.0,
-      "score": 16.047020613267044,
+      "score": 16.049851070860093,
       "dds": 0.4892690513219284,
-      "downloads_last_month": 1746,
-      "total_score_combined": 1.0771566996573387
+      "downloads_last_month": 1751,
+      "total_score_combined": 1.0772442210664765
     },
     {
       "name": "Roseau Load Flow",
@@ -7799,10 +7799,10 @@
       "total_commits": 717.0,
       "total_number_of_dependencies": 376.0,
       "stars": 293.0,
-      "score": 21.274438885042034,
+      "score": 21.276929546354488,
       "dds": 0.3333333333333333,
       "downloads_last_month": 0,
-      "total_score_combined": 1.076167026294495
+      "total_score_combined": 1.0762436987644635
     },
     {
       "name": "Mantaray",
@@ -8160,10 +8160,10 @@
       "total_commits": 1865.0,
       "total_number_of_dependencies": 41.0,
       "stars": 9.0,
-      "score": 9.70381635740706,
+      "score": 9.689427619954962,
       "dds": 0.6777479892761391,
-      "downloads_last_month": 68,
-      "total_score_combined": 1.064070168190734
+      "downloads_last_month": 67,
+      "total_score_combined": 1.0636271478421808
     },
     {
       "name": "icepyx",
@@ -8432,6 +8432,25 @@
       "total_score_combined": 1.052251687917477
     },
     {
+      "name": "TADA",
+      "url": "https://github.com/usepa/epatada",
+      "description": "Help developers compile and evaluate water quality data for samples collected from surface water monitoring sites on streams and lakes.",
+      "avatar_url": "https://github.com/USEPA.png",
+      "category": "Natural Resources",
+      "sub_category": "Water Supply and Quality",
+      "latest_commit_activity": "2026-11-29T02:31:46+00:00",
+      "is_active_last_365d": true,
+      "contributors": 25.0,
+      "citations": 0,
+      "total_commits": 5150.0,
+      "total_number_of_dependencies": 44.0,
+      "stars": 78.0,
+      "score": 8.760139370026627,
+      "dds": 0.6677669902912621,
+      "downloads_last_month": 0,
+      "total_score_combined": 1.0521260480324583
+    },
+    {
       "name": "python-dwca-reader",
       "url": "https://github.com/BelgianBiodiversityPlatform/python-dwca-reader",
       "description": "A Python package to read and parse Darwin Core Archive (DwC-A) files, as produced by the GBIF website, the IPT and many other biodiversity informatics tools.",
@@ -8468,25 +8487,6 @@
       "dds": 0.636267232237539,
       "downloads_last_month": 0,
       "total_score_combined": 1.0519565691739903
-    },
-    {
-      "name": "TADA",
-      "url": "https://github.com/usepa/epatada",
-      "description": "Help developers compile and evaluate water quality data for samples collected from surface water monitoring sites on streams and lakes.",
-      "avatar_url": "https://github.com/USEPA.png",
-      "category": "Natural Resources",
-      "sub_category": "Water Supply and Quality",
-      "latest_commit_activity": "2026-11-28T02:31:33+00:00",
-      "is_active_last_365d": true,
-      "contributors": 25.0,
-      "citations": 0,
-      "total_commits": 5150.0,
-      "total_number_of_dependencies": 44.0,
-      "stars": 78.0,
-      "score": 8.748304912379623,
-      "dds": 0.6677669902912621,
-      "downloads_last_month": 0,
-      "total_score_combined": 1.0517617363157281
     },
     {
       "name": "CalTRACK",
@@ -8920,10 +8920,10 @@
       "total_commits": 477.0,
       "total_number_of_dependencies": 18.0,
       "stars": 65.0,
-      "score": 18.7370818243696,
+      "score": 18.73652416207542,
       "dds": 0.40880503144654,
-      "downloads_last_month": 1063,
-      "total_score_combined": 1.040849961421404
+      "downloads_last_month": 1013,
+      "total_score_combined": 1.0408289077860704
     },
     {
       "name": "pyrad",
@@ -9762,25 +9762,6 @@
       "total_score_combined": 1.0132353267108096
     },
     {
-      "name": "eeweather",
-      "url": "https://github.com/opendsm/eeweather",
-      "description": "Fetch NCDC ISD, TMY3, or CZ2010 weather data that corresponds to ZIP Code Tabulation Areas or Latitude/Longitude.",
-      "avatar_url": "https://github.com/opendsm.png",
-      "category": "Atmosphere",
-      "sub_category": "Meteorological Observation and Forecast",
-      "latest_commit_activity": "2026-11-01T01:37:47+00:00",
-      "is_active_last_365d": true,
-      "contributors": 15.0,
-      "citations": 0,
-      "total_commits": 275.0,
-      "total_number_of_dependencies": 18.0,
-      "stars": 52.0,
-      "score": 12.372328334637334,
-      "dds": 0.57090909090909,
-      "downloads_last_month": 234,
-      "total_score_combined": 1.0127782884454037
-    },
-    {
       "name": "downscaleR",
       "url": "https://github.com/SantanderMetGroup/downscaleR",
       "description": "An R package for empirical-statistical downscaling focusing on daily data and covering the most popular approaches (bias correction, Model Output Statistics, Perfect Prognosis) and techniques (e.g. quantile mapping, regression, analogs, neural networks).",
@@ -10592,10 +10573,10 @@
       "total_commits": 2183.0,
       "total_number_of_dependencies": 40.0,
       "stars": 304.0,
-      "score": 21.925155054612468,
+      "score": 21.924596388595194,
       "dds": 0.215758131012368,
-      "downloads_last_month": 5263,
-      "total_score_combined": 0.9923575920013326
+      "downloads_last_month": 5148,
+      "total_score_combined": 0.9923314549264216
     },
     {
       "name": "MWRpy",
@@ -10845,6 +10826,25 @@
       "total_score_combined": 0.9870286470592726
     },
     {
+      "name": "Easy SimAuto",
+      "url": "https://github.com/mzy2240/ESA",
+      "description": "An easy-to-use Power System Analysis Automation Platform atop PowerWorld's Simulator Automation Server.",
+      "avatar_url": "https://github.com/mzy2240.png",
+      "category": "Energy Systems",
+      "sub_category": "Grid Analysis and Planning",
+      "latest_commit_activity": "2025-12-31T17:47:22+00:00",
+      "is_active_last_365d": true,
+      "contributors": 12.0,
+      "citations": 17,
+      "total_commits": 602.0,
+      "total_number_of_dependencies": 9.0,
+      "stars": 57.0,
+      "score": 12.727719507927748,
+      "dds": 0.536544850498338,
+      "downloads_last_month": 357,
+      "total_score_combined": 0.9865460931048378
+    },
+    {
       "name": "Awesome Green Software",
       "url": "https://github.com/Green-Software-Foundation/awesome-green-software",
       "description": "Research, tools, code, libraries and training to for building applications that emit less carbon into our atmosphere.",
@@ -10862,25 +10862,6 @@
       "dds": 0.796812749003984,
       "downloads_last_month": 0,
       "total_score_combined": 0.9859799862245912
-    },
-    {
-      "name": "Easy SimAuto",
-      "url": "https://github.com/mzy2240/ESA",
-      "description": "An easy-to-use Power System Analysis Automation Platform atop PowerWorld's Simulator Automation Server.",
-      "avatar_url": "https://github.com/mzy2240.png",
-      "category": "Energy Systems",
-      "sub_category": "Grid Analysis and Planning",
-      "latest_commit_activity": "2025-12-31T17:47:22+00:00",
-      "is_active_last_365d": true,
-      "contributors": 12.0,
-      "citations": 17,
-      "total_commits": 602.0,
-      "total_number_of_dependencies": 9.0,
-      "stars": 57.0,
-      "score": 12.69954863096105,
-      "dds": 0.536544850498338,
-      "downloads_last_month": 347,
-      "total_score_combined": 0.9856781040557815
     },
     {
       "name": "nalu-wind",
@@ -11147,6 +11128,25 @@
       "dds": 0.5823346648912561,
       "downloads_last_month": 123,
       "total_score_combined": 0.9817097401379016
+    },
+    {
+      "name": "eeweather",
+      "url": "https://github.com/opendsm/eeweather",
+      "description": "Fetch NCDC ISD, TMY3, or CZ2010 weather data that corresponds to ZIP Code Tabulation Areas or Latitude/Longitude.",
+      "avatar_url": "https://github.com/opendsm.png",
+      "category": "Atmosphere",
+      "sub_category": "Meteorological Observation and Forecast",
+      "latest_commit_activity": "2026-11-01T01:37:47+00:00",
+      "is_active_last_365d": true,
+      "contributors": 15.0,
+      "citations": 0,
+      "total_commits": 275.0,
+      "total_number_of_dependencies": 18.0,
+      "stars": 52.0,
+      "score": 11.331583428289774,
+      "dds": 0.57090909090909,
+      "downloads_last_month": 82,
+      "total_score_combined": 0.9807282020802308
     },
     {
       "name": "solariot",
@@ -11814,6 +11814,25 @@
       "total_score_combined": 0.9584310043126517
     },
     {
+      "name": "SWMManywhere",
+      "url": "https://github.com/imperialcollegelondon/swmmanywhere",
+      "description": "A tool to synthesise urban drainage network models using publicly available data such as street network, DEM, and building footprints, across the globe.",
+      "avatar_url": "https://github.com/ImperialCollegeLondon.png",
+      "category": "Natural Resources",
+      "sub_category": "Water Supply and Quality",
+      "latest_commit_activity": "2026-11-23T17:57:35+00:00",
+      "is_active_last_365d": true,
+      "contributors": 15.0,
+      "citations": 0,
+      "total_commits": 1255.0,
+      "total_number_of_dependencies": 41.0,
+      "stars": 59.0,
+      "score": 13.219535459156589,
+      "dds": 0.488446215139442,
+      "downloads_last_month": 236,
+      "total_score_combined": 0.9580675293306913
+    },
+    {
       "name": "IESopt.jl",
       "url": "https://github.com/ait-energy/iesopt.jl",
       "description": "Modeling and optimization framework for integrated energy systems.",
@@ -11831,25 +11850,6 @@
       "dds": 0.605691056910569,
       "downloads_last_month": 24,
       "total_score_combined": 0.9578412258595559
-    },
-    {
-      "name": "SWMManywhere",
-      "url": "https://github.com/imperialcollegelondon/swmmanywhere",
-      "description": "A tool to synthesise urban drainage network models using publicly available data such as street network, DEM, and building footprints, across the globe.",
-      "avatar_url": "https://github.com/ImperialCollegeLondon.png",
-      "category": "Natural Resources",
-      "sub_category": "Water Supply and Quality",
-      "latest_commit_activity": "2026-11-23T17:57:35+00:00",
-      "is_active_last_365d": true,
-      "contributors": 15.0,
-      "citations": 0,
-      "total_commits": 1255.0,
-      "total_number_of_dependencies": 41.0,
-      "stars": 59.0,
-      "score": 13.20679643337916,
-      "dds": 0.488446215139442,
-      "downloads_last_month": 233,
-      "total_score_combined": 0.9576751382118218
     },
     {
       "name": "ismn",
@@ -11979,10 +11979,10 @@
       "total_commits": 359.0,
       "total_number_of_dependencies": 24.0,
       "stars": 17.0,
-      "score": 9.844162086451313,
+      "score": 9.81137226362832,
       "dds": 0.587743732590529,
-      "downloads_last_month": 27,
-      "total_score_combined": 0.9548190040907881
+      "downloads_last_month": 26,
+      "total_score_combined": 0.9538095250838723
     },
     {
       "name": "Pyregence",
@@ -12679,13 +12679,13 @@
       "is_active_last_365d": true,
       "contributors": 31.0,
       "citations": 0,
-      "total_commits": 3386.0,
+      "total_commits": 3387.0,
       "total_number_of_dependencies": 14.0,
       "stars": 28.0,
       "score": 6.98933526597456,
-      "dds": 0.6187241582988771,
+      "dds": 0.6185414821375841,
       "downloads_last_month": 0,
-      "total_score_combined": 0.9347898224204719
+      "total_score_combined": 0.934601319087011
     },
     {
       "name": "PEST++",
@@ -12694,7 +12694,7 @@
       "avatar_url": "https://github.com/pestpp.png",
       "category": "Natural Resources",
       "sub_category": "Water Supply and Quality",
-      "latest_commit_activity": "2026-10-21T20:41:49+00:00",
+      "latest_commit_activity": "2026-11-28T19:53:03+00:00",
       "is_active_last_365d": true,
       "contributors": 29.0,
       "citations": 0,
@@ -13942,6 +13942,25 @@
       "total_score_combined": 0.9030315136666944
     },
     {
+      "name": "pybioclip",
+      "url": "https://github.com/imageomics/pybioclip",
+      "description": "Python package that simplifies using the BioCLIP foundation model.",
+      "avatar_url": "https://github.com/Imageomics.png",
+      "category": "Biosphere",
+      "sub_category": "Biodiversity Data Access and Management",
+      "latest_commit_activity": "2026-08-15T02:04:32+00:00",
+      "is_active_last_365d": true,
+      "contributors": 9.0,
+      "citations": 0,
+      "total_commits": 121.0,
+      "total_number_of_dependencies": 22.0,
+      "stars": 68.0,
+      "score": 14.99568163524344,
+      "dds": 0.396694214876033,
+      "downloads_last_month": 4155,
+      "total_score_combined": 0.9013516888042724
+    },
+    {
       "name": "MDTF-diagnostics",
       "url": "https://github.com/NOAA-GFDL/MDTF-diagnostics",
       "description": "Analysis framework and collection of process-oriented diagnostics for weather and climate simulations.",
@@ -13978,25 +13997,6 @@
       "dds": 0.487106017191977,
       "downloads_last_month": 765,
       "total_score_combined": 0.9012943778871656
-    },
-    {
-      "name": "pybioclip",
-      "url": "https://github.com/imageomics/pybioclip",
-      "description": "Python package that simplifies using the BioCLIP foundation model.",
-      "avatar_url": "https://github.com/Imageomics.png",
-      "category": "Biosphere",
-      "sub_category": "Biodiversity Data Access and Management",
-      "latest_commit_activity": "2026-08-15T02:04:32+00:00",
-      "is_active_last_365d": true,
-      "contributors": 9.0,
-      "citations": 0,
-      "total_commits": 121.0,
-      "total_number_of_dependencies": 22.0,
-      "stars": 68.0,
-      "score": 14.990375303448596,
-      "dds": 0.396694214876033,
-      "downloads_last_month": 4133,
-      "total_score_combined": 0.9011866286975003
     },
     {
       "name": "Climatemind",
@@ -14069,10 +14069,10 @@
       "total_commits": 3475.0,
       "total_number_of_dependencies": 1763.0,
       "stars": 457.0,
-      "score": 19.82274844922821,
+      "score": 19.810553176134395,
       "dds": 0.1807194244604316,
       "downloads_last_month": 25646,
-      "total_score_combined": 0.8999207599955401
+      "total_score_combined": 0.8995453409430305
     },
     {
       "name": "WeatherGenerator",
@@ -15418,10 +15418,10 @@
       "total_commits": 495.0,
       "total_number_of_dependencies": 9.0,
       "stars": 69.0,
-      "score": 18.487730328479717,
+      "score": 18.48779429061415,
       "dds": 0.2565656565656565,
-      "downloads_last_month": 209,
-      "total_score_combined": 0.8705929195355225
+      "downloads_last_month": 213,
+      "total_score_combined": 0.8705951994702386
     },
     {
       "name": "Cover Crop Species Selector",
@@ -16621,25 +16621,6 @@
       "total_score_combined": 0.8474973243026134
     },
     {
-      "name": "metloom",
-      "url": "https://github.com/m3works/metloom",
-      "description": "A Python library created with the goal of consistent, simple sampling of meteorology and snow related point measurments from a variety of datasources across the Western US.",
-      "avatar_url": "https://github.com/M3Works.png",
-      "category": "Atmosphere",
-      "sub_category": "Meteorological Observation and Forecast",
-      "latest_commit_activity": "2026-11-24T17:44:22+00:00",
-      "is_active_last_365d": true,
-      "contributors": 12.0,
-      "citations": 0,
-      "total_commits": 270.0,
-      "total_number_of_dependencies": 21.0,
-      "stars": 20.0,
-      "score": 13.755008678614676,
-      "dds": 0.3814814814814815,
-      "downloads_last_month": 2375,
-      "total_score_combined": 0.8469494727010335
-    },
-    {
       "name": "AVEX",
       "url": "https://github.com/earthspecies/avex",
       "description": "An API for model loading and inference, and a Python-based system for training and evaluating bioacoustics representation learning models.",
@@ -16811,6 +16792,44 @@
       "total_score_combined": 0.842983521200098
     },
     {
+      "name": "metloom",
+      "url": "https://github.com/m3works/metloom",
+      "description": "A Python library created with the goal of consistent, simple sampling of meteorology and snow related point measurments from a variety of datasources across the Western US.",
+      "avatar_url": "https://github.com/M3Works.png",
+      "category": "Atmosphere",
+      "sub_category": "Meteorological Observation and Forecast",
+      "latest_commit_activity": "2026-11-24T17:44:22+00:00",
+      "is_active_last_365d": true,
+      "contributors": 12.0,
+      "citations": 0,
+      "total_commits": 270.0,
+      "total_number_of_dependencies": 21.0,
+      "stars": 20.0,
+      "score": 13.61236079214494,
+      "dds": 0.3814814814814815,
+      "downloads_last_month": 2059,
+      "total_score_combined": 0.8425336397835168
+    },
+    {
+      "name": "tespy",
+      "url": "https://github.com/oemof/tespy",
+      "description": "Provides a powerful simulation toolkit for thermal engineering plants such as power plants, district heating systems or heat pumps.",
+      "avatar_url": "https://github.com/oemof.png",
+      "category": "Consumption",
+      "sub_category": "Buildings and Heating",
+      "latest_commit_activity": "2026-11-28T16:26:44+00:00",
+      "is_active_last_365d": true,
+      "contributors": 44.0,
+      "citations": 23,
+      "total_commits": 5056.0,
+      "total_number_of_dependencies": 14.0,
+      "stars": 441.0,
+      "score": 20.24117958593017,
+      "dds": 0.093947784810126,
+      "downloads_last_month": 27780,
+      "total_score_combined": 0.8423567482173532
+    },
+    {
       "name": "OceanAdapt",
       "url": "https://github.com/pinskylab/OceanAdapt",
       "description": "Provide information about the impacts of changing climate and other factors on the distribution of marine life to the National Climate Assessment, fisheries communities, policymakers, and to others.",
@@ -16885,25 +16904,6 @@
       "dds": 0.4834710743801653,
       "downloads_last_month": 337,
       "total_score_combined": 0.8410338523170768
-    },
-    {
-      "name": "tespy",
-      "url": "https://github.com/oemof/tespy",
-      "description": "Provides a powerful simulation toolkit for thermal engineering plants such as power plants, district heating systems or heat pumps.",
-      "avatar_url": "https://github.com/oemof.png",
-      "category": "Consumption",
-      "sub_category": "Buildings and Heating",
-      "latest_commit_activity": "2026-11-28T16:26:44+00:00",
-      "is_active_last_365d": true,
-      "contributors": 44.0,
-      "citations": 23,
-      "total_commits": 5056.0,
-      "total_number_of_dependencies": 14.0,
-      "stars": 441.0,
-      "score": 20.1913639815945,
-      "dds": 0.093947784810126,
-      "downloads_last_month": 26482,
-      "total_score_combined": 0.8407223302541093
     },
     {
       "name": "eeExtra",
@@ -17343,25 +17343,6 @@
       "total_score_combined": 0.8336624819137424
     },
     {
-      "name": "globsim",
-      "url": "https://github.com/geocryology/globsim",
-      "description": "Using global reanalyses for permafrost simulation.",
-      "avatar_url": "https://github.com/geocryology.png",
-      "category": "Natural Resources",
-      "sub_category": "Soil and Land",
-      "latest_commit_activity": "2026-11-28T03:35:21+00:00",
-      "is_active_last_365d": true,
-      "contributors": 18.0,
-      "citations": 0,
-      "total_commits": 1182.0,
-      "total_number_of_dependencies": 19.0,
-      "stars": 23.0,
-      "score": 11.08238867243304,
-      "dds": 0.434010152284264,
-      "downloads_last_month": 84,
-      "total_score_combined": 0.8336287990676684
-    },
-    {
       "name": "AMIRIS-Py",
       "url": "https://gitlab.com/dlr-ve/esy/amiris/amiris-py",
       "description": "Python tools for the electricity market model AMIRIS.",
@@ -17398,6 +17379,25 @@
       "dds": 0.552845528455284,
       "downloads_last_month": 0,
       "total_score_combined": 0.8329181936254981
+    },
+    {
+      "name": "globsim",
+      "url": "https://github.com/geocryology/globsim",
+      "description": "Using global reanalyses for permafrost simulation.",
+      "avatar_url": "https://github.com/geocryology.png",
+      "category": "Natural Resources",
+      "sub_category": "Soil and Land",
+      "latest_commit_activity": "2026-11-28T03:35:21+00:00",
+      "is_active_last_365d": true,
+      "contributors": 18.0,
+      "citations": 0,
+      "total_commits": 1182.0,
+      "total_number_of_dependencies": 19.0,
+      "stars": 23.0,
+      "score": 11.058858175022849,
+      "dds": 0.434010152284264,
+      "downloads_last_month": 82,
+      "total_score_combined": 0.832904281224883
     },
     {
       "name": "EPANET",
@@ -17995,17 +17995,17 @@
       "avatar_url": "https://github.com/pyTMD.png",
       "category": "Hydrosphere",
       "sub_category": "Ocean and Hydrology Data Access",
-      "latest_commit_activity": "2026-11-24T08:01:47+00:00",
+      "latest_commit_activity": "2026-11-29T04:23:39+00:00",
       "is_active_last_365d": true,
       "contributors": 10.0,
       "citations": 0,
       "total_commits": 597.0,
       "total_number_of_dependencies": 25.0,
       "stars": 214.0,
-      "score": 19.06976694012319,
+      "score": 19.071450554355582,
       "dds": 0.1892797319932998,
-      "downloads_last_month": 20648,
-      "total_score_combined": 0.8224178201792993
+      "downloads_last_month": 20787,
+      "total_score_combined": 0.8224804531920358
     },
     {
       "name": "cellpy",
@@ -18021,10 +18021,10 @@
       "total_commits": 3461.0,
       "total_number_of_dependencies": 315.0,
       "stars": 112.0,
-      "score": 19.82726158588068,
+      "score": 19.82786287867827,
       "dds": 0.1462005200809014,
-      "downloads_last_month": 1554,
-      "total_score_combined": 0.8223840386068331
+      "downloads_last_month": 1626,
+      "total_score_combined": 0.8224081454535399
     },
     {
       "name": "earth2mip",
@@ -19699,25 +19699,6 @@
       "total_score_combined": 0.7853158319991969
     },
     {
-      "name": "Meteostat Python",
-      "url": "https://github.com/meteostat/meteostat",
-      "description": "Access and analyze historical weather and climate data with Python.",
-      "avatar_url": "https://github.com/meteostat.png",
-      "category": "Climate Change",
-      "sub_category": "Climate Data Access and Visualization",
-      "latest_commit_activity": "2026-11-11T12:42:04+00:00",
-      "is_active_last_365d": true,
-      "contributors": 5.0,
-      "citations": 0,
-      "total_commits": 346.0,
-      "total_number_of_dependencies": 72.0,
-      "stars": 667.0,
-      "score": 20.68032322049605,
-      "dds": 0.060693641618497,
-      "downloads_last_month": 283093,
-      "total_score_combined": 0.7850537490131593
-    },
-    {
       "name": "OpenIAM",
       "url": "https://gitlab.com/NRAP/OpenIAM",
       "description": "An open source integrated assessment model developed by National Risk Assessment Partnership Phase II to facilitate risk assessment, management and containment assurance for geologic carbon sequestration projects.",
@@ -19735,6 +19716,25 @@
       "dds": 0.6307692307692301,
       "downloads_last_month": 0,
       "total_score_combined": 0.7847389710161786
+    },
+    {
+      "name": "Meteostat Python",
+      "url": "https://github.com/meteostat/meteostat",
+      "description": "Access and analyze historical weather and climate data with Python.",
+      "avatar_url": "https://github.com/meteostat.png",
+      "category": "Climate Change",
+      "sub_category": "Climate Data Access and Visualization",
+      "latest_commit_activity": "2026-11-11T12:42:04+00:00",
+      "is_active_last_365d": true,
+      "contributors": 5.0,
+      "citations": 0,
+      "total_commits": 346.0,
+      "total_number_of_dependencies": 72.0,
+      "stars": 667.0,
+      "score": 20.673156304793693,
+      "dds": 0.060693641618497,
+      "downloads_last_month": 281069,
+      "total_score_combined": 0.7846757944648017
     },
     {
       "name": "RBBGCMuso",
@@ -20041,6 +20041,25 @@
       "total_score_combined": 0.7766689056401417
     },
     {
+      "name": "nrt",
+      "url": "https://github.com/ec-jrc/nrt",
+      "description": "Python package for near real time detection of change in spatio-temporal datasets, with a focus on forest disturbances mapping.",
+      "avatar_url": "https://github.com/ec-jrc.png",
+      "category": "Biosphere",
+      "sub_category": "Forest Remote Sensing",
+      "latest_commit_activity": "2025-07-21T08:57:47+00:00",
+      "is_active_last_365d": false,
+      "contributors": 4.0,
+      "citations": 0,
+      "total_commits": 345.0,
+      "total_number_of_dependencies": 10.0,
+      "stars": 84.0,
+      "score": 10.91188333326566,
+      "dds": 0.4,
+      "downloads_last_month": 152,
+      "total_score_combined": 0.7765722369498889
+    },
+    {
       "name": "ecoSecrets",
       "url": "https://github.com/naturalsolutions/ecosecrets",
       "description": "An open-source web application that aims to facilitate biodiversity studies that use autonomous data collection devices such as camera traps.",
@@ -20058,25 +20077,6 @@
       "dds": 0.5318559556786701,
       "downloads_last_month": 0,
       "total_score_combined": 0.7764094410719827
-    },
-    {
-      "name": "nrt",
-      "url": "https://github.com/ec-jrc/nrt",
-      "description": "Python package for near real time detection of change in spatio-temporal datasets, with a focus on forest disturbances mapping.",
-      "avatar_url": "https://github.com/ec-jrc.png",
-      "category": "Biosphere",
-      "sub_category": "Forest Remote Sensing",
-      "latest_commit_activity": "2025-07-21T08:57:47+00:00",
-      "is_active_last_365d": false,
-      "contributors": 4.0,
-      "citations": 0,
-      "total_commits": 345.0,
-      "total_number_of_dependencies": 10.0,
-      "stars": 84.0,
-      "score": 10.905368652244466,
-      "dds": 0.4,
-      "downloads_last_month": 151,
-      "total_score_combined": 0.776371611403154
     },
     {
       "name": "BattINFO",
@@ -20434,10 +20434,10 @@
       "total_commits": 1155.0,
       "total_number_of_dependencies": 167.0,
       "stars": 56.0,
-      "score": 14.466428504306482,
+      "score": 14.474609624384646,
       "dds": 0.271861471861471,
-      "downloads_last_month": 1825,
-      "total_score_combined": 0.762734772333411
+      "downloads_last_month": 1840,
+      "total_score_combined": 0.7629877857476411
     },
     {
       "name": "thundeR",
@@ -20763,25 +20763,6 @@
       "total_score_combined": 0.7580681662997693
     },
     {
-      "name": "EMC²",
-      "url": "https://github.com/ARM-DOE/EMC2",
-      "description": "An open source framework for atmospheric model and observational column comparison.",
-      "avatar_url": "https://github.com/ARM-DOE.png",
-      "category": "Atmosphere",
-      "sub_category": "Atmospheric Composition and Dynamics",
-      "latest_commit_activity": "2026-11-12T12:35:45+00:00",
-      "is_active_last_365d": true,
-      "contributors": 16.0,
-      "citations": 347,
-      "total_commits": 534.0,
-      "total_number_of_dependencies": 0.0,
-      "stars": 10.0,
-      "score": 10.29336513730258,
-      "dds": 0.393258426966292,
-      "downloads_last_month": 139,
-      "total_score_combined": 0.7580074468745569
-    },
-    {
       "name": "warbleR",
       "url": "https://github.com/marce10/warbler",
       "description": "Is intended to facilitate the analysis of the structure of animal acoustic signals in R.",
@@ -20875,6 +20856,25 @@
       "dds": 0.5886204352637401,
       "downloads_last_month": 0,
       "total_score_combined": 0.7565586237593037
+    },
+    {
+      "name": "EMC²",
+      "url": "https://github.com/ARM-DOE/EMC2",
+      "description": "An open source framework for atmospheric model and observational column comparison.",
+      "avatar_url": "https://github.com/ARM-DOE.png",
+      "category": "Atmosphere",
+      "sub_category": "Atmospheric Composition and Dynamics",
+      "latest_commit_activity": "2026-11-12T12:35:45+00:00",
+      "is_active_last_365d": true,
+      "contributors": 16.0,
+      "citations": 347,
+      "total_commits": 534.0,
+      "total_number_of_dependencies": 0.0,
+      "stars": 10.0,
+      "score": 10.242812858139748,
+      "dds": 0.393258426966292,
+      "downloads_last_month": 132,
+      "total_score_combined": 0.7564507023646965
     },
     {
       "name": "Sentinel-Tree-Cover",
@@ -21580,6 +21580,25 @@
       "total_score_combined": 0.7450828495283903
     },
     {
+      "name": "VILLASnode",
+      "url": "https://github.com/villasframework/node",
+      "description": "Used in distributed- and co-simulation scenarios and developed for the field of power grid simulation at the EON Energy Research Center in Aachen.",
+      "avatar_url": "https://github.com/VILLASframework.png",
+      "category": "Energy Systems",
+      "sub_category": "Grid Management and Microgrid",
+      "latest_commit_activity": "2026-11-25T08:00:58+00:00",
+      "is_active_last_365d": true,
+      "contributors": 41.0,
+      "citations": 0,
+      "total_commits": 6508.0,
+      "total_number_of_dependencies": 146.0,
+      "stars": 22.0,
+      "score": 12.58493707184116,
+      "dds": 0.2507682851874616,
+      "downloads_last_month": 69,
+      "total_score_combined": 0.7450457319204207
+    },
+    {
       "name": "WOUDC Data Registry",
       "url": "https://github.com/woudc/woudc-data-registry",
       "description": "A platform that manages Ozone and Ultraviolet Radiation data in support of the World Ozone and Ultraviolet Radiation Data Centre (WOUDC), one of six World Data Centres as part of the Global Atmosphere Watch programme of the WMO.",
@@ -21618,6 +21637,25 @@
       "total_score_combined": 0.7437054057036814
     },
     {
+      "name": "sdmTMB",
+      "url": "https://github.com/sdmTMB/sdmTMB",
+      "description": "An R package that fits spatial and spatiotemporal predictive-processes for species distribution models.",
+      "avatar_url": "https://github.com/sdmTMB.png",
+      "category": "Biosphere",
+      "sub_category": "Species Distribution Modeling",
+      "latest_commit_activity": "2026-11-24T19:16:14+00:00",
+      "is_active_last_365d": true,
+      "contributors": 22.0,
+      "citations": 0,
+      "total_commits": 3113.0,
+      "total_number_of_dependencies": 64.0,
+      "stars": 259.0,
+      "score": 17.07039826086894,
+      "dds": 0.1426276903308705,
+      "downloads_last_month": 4327,
+      "total_score_combined": 0.7435462756277292
+    },
+    {
       "name": "ENERGYDATA.INFO",
       "url": "https://github.com/energy-data/energydata.info",
       "description": "An open data platform created by the World Bank, providing access to datasets and data analytics that are relevant to the energy sector.",
@@ -21637,25 +21675,6 @@
       "total_score_combined": 0.7434886977136199
     },
     {
-      "name": "VILLASnode",
-      "url": "https://github.com/villasframework/node",
-      "description": "Used in distributed- and co-simulation scenarios and developed for the field of power grid simulation at the EON Energy Research Center in Aachen.",
-      "avatar_url": "https://github.com/VILLASframework.png",
-      "category": "Energy Systems",
-      "sub_category": "Grid Management and Microgrid",
-      "latest_commit_activity": "2026-11-25T08:00:58+00:00",
-      "is_active_last_365d": true,
-      "contributors": 41.0,
-      "citations": 0,
-      "total_commits": 6508.0,
-      "total_number_of_dependencies": 146.0,
-      "stars": 22.0,
-      "score": 12.530128835346163,
-      "dds": 0.2507682851874616,
-      "downloads_last_month": 65,
-      "total_score_combined": 0.7433582052960518
-    },
-    {
       "name": "DataONE",
       "url": "https://github.com/dataoneorg/d1_python",
       "description": "A community driven project providing access to data across multiple member repositories, supporting enhanced search and discovery of Earth and environmental data.",
@@ -21673,25 +21692,6 @@
       "dds": 0.2346094946401224,
       "downloads_last_month": 2703,
       "total_score_combined": 0.7432980063351179
-    },
-    {
-      "name": "sdmTMB",
-      "url": "https://github.com/sdmTMB/sdmTMB",
-      "description": "An R package that fits spatial and spatiotemporal predictive-processes for species distribution models.",
-      "avatar_url": "https://github.com/sdmTMB.png",
-      "category": "Biosphere",
-      "sub_category": "Species Distribution Modeling",
-      "latest_commit_activity": "2026-11-24T19:16:14+00:00",
-      "is_active_last_365d": true,
-      "contributors": 22.0,
-      "citations": 0,
-      "total_commits": 3113.0,
-      "total_number_of_dependencies": 64.0,
-      "stars": 259.0,
-      "score": 17.059253497269683,
-      "dds": 0.1426276903308705,
-      "downloads_last_month": 4279,
-      "total_score_combined": 0.7431994643321188
     },
     {
       "name": "seacarb",
@@ -21726,10 +21726,10 @@
       "total_commits": 137.0,
       "total_number_of_dependencies": 2.0,
       "stars": 75.0,
-      "score": 11.58468783119712,
+      "score": 11.566883206563611,
       "dds": 0.3503649635036496,
-      "downloads_last_month": 338,
-      "total_score_combined": 0.7419579446634839
+      "downloads_last_month": 332,
+      "total_score_combined": 0.7414093810525976
     },
     {
       "name": "StormR",
@@ -22017,23 +22017,23 @@
       "total_score_combined": 0.7354098145853029
     },
     {
-      "name": "Emiproc",
-      "url": "https://github.com/c2sm-rcm/emiproc",
-      "description": "A Python package for generating emission input files from diverse inventories and grids, adaptable to various atmospheric transport models, including COSMO-ART and ICON-ART.",
-      "avatar_url": "https://github.com/C2SM-RCM.png",
-      "category": "Emissions",
-      "sub_category": "Emission Observation and Modeling",
-      "latest_commit_activity": "2026-10-21T13:45:41+00:00",
+      "name": "rcrisp",
+      "url": "https://github.com/cityriverspaces/rcrisp",
+      "description": "Provides tools to automate the morphological delineation of riverside urban areas following the CRiSp (City River Spaces) method.",
+      "avatar_url": "https://github.com/CityRiverSpaces.png",
+      "category": "Hydrosphere",
+      "sub_category": "Ocean and Hydrology Data Access",
+      "latest_commit_activity": "2026-11-20T18:50:39+00:00",
       "is_active_last_365d": true,
-      "contributors": 18.0,
+      "contributors": 6.0,
       "citations": 0,
-      "total_commits": 908.0,
-      "total_number_of_dependencies": 20.0,
-      "stars": 13.0,
-      "score": 11.117212648304744,
-      "dds": 0.343612334801762,
-      "downloads_last_month": 169,
-      "total_score_combined": 0.735183454167027
+      "total_commits": 1325.0,
+      "total_number_of_dependencies": 48.0,
+      "stars": 24.0,
+      "score": 11.982679062960756,
+      "dds": 0.3267924528301886,
+      "downloads_last_month": 619,
+      "total_score_combined": 0.735251756598392
     },
     {
       "name": "SINDBAD",
@@ -22072,25 +22072,6 @@
       "dds": 0.348901098901098,
       "downloads_last_month": 140,
       "total_score_combined": 0.7350710206765431
-    },
-    {
-      "name": "rcrisp",
-      "url": "https://github.com/cityriverspaces/rcrisp",
-      "description": "Provides tools to automate the morphological delineation of riverside urban areas following the CRiSp (City River Spaces) method.",
-      "avatar_url": "https://github.com/CityRiverSpaces.png",
-      "category": "Hydrosphere",
-      "sub_category": "Ocean and Hydrology Data Access",
-      "latest_commit_activity": "2026-11-20T18:50:39+00:00",
-      "is_active_last_365d": true,
-      "contributors": 6.0,
-      "citations": 0,
-      "total_commits": 1325.0,
-      "total_number_of_dependencies": 48.0,
-      "stars": 24.0,
-      "score": 11.974581852728136,
-      "dds": 0.3267924528301886,
-      "downloads_last_month": 614,
-      "total_score_combined": 0.7350021035772321
     },
     {
       "name": "load_forecasting",
@@ -22207,6 +22188,25 @@
       "total_score_combined": 0.7338710201188999
     },
     {
+      "name": "Emiproc",
+      "url": "https://github.com/c2sm-rcm/emiproc",
+      "description": "A Python package for generating emission input files from diverse inventories and grids, adaptable to various atmospheric transport models, including COSMO-ART and ICON-ART.",
+      "avatar_url": "https://github.com/C2SM-RCM.png",
+      "category": "Emissions",
+      "sub_category": "Emission Observation and Modeling",
+      "latest_commit_activity": "2026-10-21T13:45:41+00:00",
+      "is_active_last_365d": true,
+      "contributors": 18.0,
+      "citations": 0,
+      "total_commits": 908.0,
+      "total_number_of_dependencies": 20.0,
+      "stars": 13.0,
+      "score": 11.069010546486863,
+      "dds": 0.343612334801762,
+      "downloads_last_month": 161,
+      "total_score_combined": 0.7336989797399801
+    },
+    {
       "name": "cfdm",
       "url": "https://github.com/ncas-cms/cfdm",
       "description": "Fully implements the CF data model for its internal data structures and so is able to process any CF-compliant dataset.",
@@ -22277,10 +22277,10 @@
       "total_commits": 413.0,
       "total_number_of_dependencies": 52.0,
       "stars": 8.0,
-      "score": 10.334750353465433,
+      "score": 10.346505316696875,
       "dds": 0.3801452784503631,
-      "downloads_last_month": 591,
-      "total_score_combined": 0.7318134737664296
+      "downloads_last_month": 598,
+      "total_score_combined": 0.7321758824483977
     },
     {
       "name": "sharpshootR",
@@ -22790,10 +22790,10 @@
       "total_commits": 3650.0,
       "total_number_of_dependencies": 37.0,
       "stars": 193.0,
-      "score": 16.506792623041132,
+      "score": 16.510323532284463,
       "dds": 0.1367123287671232,
-      "downloads_last_month": 2707,
-      "total_score_combined": 0.7212066152195523
+      "downloads_last_month": 2742,
+      "total_score_combined": 0.721318031260822
     },
     {
       "name": "bifacialvf",
@@ -22999,10 +22999,10 @@
       "total_commits": 355.0,
       "total_number_of_dependencies": 44.0,
       "stars": 33.0,
-      "score": 11.518907536647776,
+      "score": 11.52879881412652,
       "dds": 0.329577464788732,
-      "downloads_last_month": 502,
-      "total_score_combined": 0.7168122538686809
+      "downloads_last_month": 507,
+      "total_score_combined": 0.7171171354214609
     },
     {
       "name": "mvgam",
@@ -24316,6 +24316,25 @@
       "total_score_combined": 0.6919113438424803
     },
     {
+      "name": "GridPath",
+      "url": "https://github.com/sylvan-energy/gridpath",
+      "description": "A versatile simulation and optimization platform for power-system planning and operations.",
+      "avatar_url": "https://github.com/sylvan-energy.png",
+      "category": "Energy Systems",
+      "sub_category": "Energy System Modeling Frameworks",
+      "latest_commit_activity": "2026-11-19T20:56:05+00:00",
+      "is_active_last_365d": true,
+      "contributors": 16.0,
+      "citations": 0,
+      "total_commits": 1801.0,
+      "total_number_of_dependencies": 78.0,
+      "stars": 138.0,
+      "score": 14.533810732927495,
+      "dds": 0.1910049972237646,
+      "downloads_last_month": 653,
+      "total_score_combined": 0.6915357334212272
+    },
+    {
       "name": "The Community Earth System Model",
       "url": "https://github.com/escomp/cesm",
       "description": "Composed of separate models simultaneously simulating the Earth's atmosphere, ocean, land, river run-off, land-ice, and sea-ice, plus one central coupler/moderator component, it allows researchers to conduct fundamental research into the Earth's past, present, and future climate states.",
@@ -24352,25 +24371,6 @@
       "dds": 0.472166998011928,
       "downloads_last_month": 0,
       "total_score_combined": 0.6909107819437468
-    },
-    {
-      "name": "GridPath",
-      "url": "https://github.com/sylvan-energy/gridpath",
-      "description": "A versatile simulation and optimization platform for power-system planning and operations.",
-      "avatar_url": "https://github.com/sylvan-energy.png",
-      "category": "Energy Systems",
-      "sub_category": "Energy System Modeling Frameworks",
-      "latest_commit_activity": "2026-11-19T20:56:05+00:00",
-      "is_active_last_365d": true,
-      "contributors": 16.0,
-      "citations": 0,
-      "total_commits": 1801.0,
-      "total_number_of_dependencies": 78.0,
-      "stars": 138.0,
-      "score": 14.493243547938496,
-      "dds": 0.1910049972237646,
-      "downloads_last_month": 627,
-      "total_score_combined": 0.6902848929618908
     },
     {
       "name": "GENeSYSMOD.jl",
@@ -24428,25 +24428,6 @@
       "dds": 0.249500998003992,
       "downloads_last_month": 181,
       "total_score_combined": 0.6898152345903097
-    },
-    {
-      "name": "smrt",
-      "url": "https://github.com/smrt-model/smrt",
-      "description": "Snow Microwave Radiative Transfer model to compute thermal emission and backscatter from snowpack.",
-      "avatar_url": "https://github.com/smrt-model.png",
-      "category": "Cryosphere",
-      "sub_category": "Snow and Permafrost",
-      "latest_commit_activity": "2026-11-23T05:18:28+00:00",
-      "is_active_last_365d": true,
-      "contributors": 18.0,
-      "citations": 0,
-      "total_commits": 1130.0,
-      "total_number_of_dependencies": 31.0,
-      "stars": 70.0,
-      "score": 13.807349345683567,
-      "dds": 0.2176991150442477,
-      "downloads_last_month": 669,
-      "total_score_combined": 0.6895003793271558
     },
     {
       "name": "tempestextremes",
@@ -24675,6 +24656,25 @@
       "dds": 0.25,
       "downloads_last_month": 749,
       "total_score_combined": 0.6867021221307422
+    },
+    {
+      "name": "smrt",
+      "url": "https://github.com/smrt-model/smrt",
+      "description": "Snow Microwave Radiative Transfer model to compute thermal emission and backscatter from snowpack.",
+      "avatar_url": "https://github.com/smrt-model.png",
+      "category": "Cryosphere",
+      "sub_category": "Snow and Permafrost",
+      "latest_commit_activity": "2026-11-23T05:18:28+00:00",
+      "is_active_last_365d": true,
+      "contributors": 18.0,
+      "citations": 0,
+      "total_commits": 1130.0,
+      "total_number_of_dependencies": 31.0,
+      "stars": 70.0,
+      "score": 13.703970991229731,
+      "dds": 0.2176991150442477,
+      "downloads_last_month": 603,
+      "total_score_combined": 0.6863128517783429
     },
     {
       "name": "rfisheries",
@@ -29921,25 +29921,6 @@
       "total_score_combined": 0.58132612376578
     },
     {
-      "name": "SUEWS",
-      "url": "https://github.com/UMEP-dev/SUEWS",
-      "description": "Surface Urban Energy and Water Balance Scheme.",
-      "avatar_url": "https://github.com/UMEP-dev.png",
-      "category": "Climate Change",
-      "sub_category": "Earth and Climate Modeling",
-      "latest_commit_activity": "2026-11-28T17:08:33+00:00",
-      "is_active_last_365d": true,
-      "contributors": 35.0,
-      "citations": 0,
-      "total_commits": 8301.0,
-      "total_number_of_dependencies": 248.0,
-      "stars": 34.0,
-      "score": 8.438149984075784,
-      "dds": 0.2096132996024575,
-      "downloads_last_month": 0,
-      "total_score_combined": 0.5807324896717636
-    },
-    {
       "name": "openLCA modules",
       "url": "https://github.com/greendelta/olca-modules",
       "description": "This project provides the core functionality of openLCA as a set of Maven modules.",
@@ -29991,10 +29972,10 @@
       "total_commits": 6260.0,
       "total_number_of_dependencies": 733.0,
       "stars": 308.0,
-      "score": 9.585689856179725,
+      "score": 9.582868979838082,
       "dds": 0.1627795527156549,
       "downloads_last_month": 0,
-      "total_score_combined": 0.5802979236225804
+      "total_score_combined": 0.5802110858195005
     },
     {
       "name": "GEOH2",
@@ -30130,6 +30111,25 @@
       "total_score_combined": 0.577558951654442
     },
     {
+      "name": "SUEWS",
+      "url": "https://github.com/UMEP-dev/SUEWS",
+      "description": "Surface Urban Energy and Water Balance Scheme.",
+      "avatar_url": "https://github.com/UMEP-dev.png",
+      "category": "Climate Change",
+      "sub_category": "Earth and Climate Modeling",
+      "latest_commit_activity": "2026-11-28T17:08:33+00:00",
+      "is_active_last_365d": true,
+      "contributors": 35.0,
+      "citations": 0,
+      "total_commits": 8301.0,
+      "total_number_of_dependencies": 248.0,
+      "stars": 34.0,
+      "score": 8.334471554600944,
+      "dds": 0.2096132996024575,
+      "downloads_last_month": 0,
+      "total_score_combined": 0.5775408548916569
+    },
+    {
       "name": "Agridat",
       "url": "https://github.com/kwstat/agridat",
       "description": "An extensive collection of datasets from agricultural experiments.",
@@ -30149,6 +30149,25 @@
       "total_score_combined": 0.5774840005884401
     },
     {
+      "name": "OpenAQ API Version 2",
+      "url": "https://github.com/openaq/openaq-api",
+      "description": "A web-accessible API that provides endpoints to query the real-time and historical air quality measurements on the platform.",
+      "avatar_url": "https://github.com/openaq.png",
+      "category": "Natural Resources",
+      "sub_category": "Air Quality",
+      "latest_commit_activity": "2026-10-23T01:57:26+00:00",
+      "is_active_last_365d": true,
+      "contributors": 8.0,
+      "citations": 0,
+      "total_commits": 396.0,
+      "total_number_of_dependencies": 440.0,
+      "stars": 70.0,
+      "score": 6.533788837933344,
+      "dds": 0.3358585858585858,
+      "downloads_last_month": 0,
+      "total_score_combined": 0.5764798790337335
+    },
+    {
       "name": "stationaRy",
       "url": "https://github.com/rich-iannone/stationaRy",
       "description": "Get hourly meteorological data from one of thousands of global stations.",
@@ -30166,25 +30185,6 @@
       "dds": 0.004439511653718,
       "downloads_last_month": 540,
       "total_score_combined": 0.5764488350421301
-    },
-    {
-      "name": "OpenAQ API Version 2",
-      "url": "https://github.com/openaq/openaq-api",
-      "description": "A web-accessible API that provides endpoints to query the real-time and historical air quality measurements on the platform.",
-      "avatar_url": "https://github.com/openaq.png",
-      "category": "Natural Resources",
-      "sub_category": "Air Quality",
-      "latest_commit_activity": "2026-10-23T01:57:26+00:00",
-      "is_active_last_365d": true,
-      "contributors": 8.0,
-      "citations": 0,
-      "total_commits": 396.0,
-      "total_number_of_dependencies": 440.0,
-      "stars": 69.0,
-      "score": 6.533788837933344,
-      "dds": 0.3358585858585858,
-      "downloads_last_month": 0,
-      "total_score_combined": 0.576397621897927
     },
     {
       "name": "gw-conditions",
@@ -30580,10 +30580,10 @@
       "total_commits": 245.0,
       "total_number_of_dependencies": 55.0,
       "stars": 73.0,
-      "score": 12.834905279868297,
+      "score": 12.814837716817484,
       "dds": 0.146938775510204,
-      "downloads_last_month": 452,
-      "total_score_combined": 0.5684715678526318
+      "downloads_last_month": 443,
+      "total_score_combined": 0.5678531087948047
     },
     {
       "name": "tree-detection-framework",
@@ -31099,6 +31099,25 @@
       "total_score_combined": 0.5572422290718014
     },
     {
+      "name": "nhdplusTools",
+      "url": "https://github.com/doi-usgs/hydrogeofetch",
+      "description": "This package is a growing set of tools for manipulation of hydrographic data using the NHDPlus data model.",
+      "avatar_url": "https://github.com/DOI-USGS.png",
+      "category": "Natural Resources",
+      "sub_category": "Water Supply and Quality",
+      "latest_commit_activity": "2026-11-04T17:33:55+00:00",
+      "is_active_last_365d": true,
+      "contributors": 12.0,
+      "citations": 0,
+      "total_commits": 1077.0,
+      "total_number_of_dependencies": 40.0,
+      "stars": 98.0,
+      "score": 14.661035418945104,
+      "dds": 0.073351903435468,
+      "downloads_last_month": 1940,
+      "total_score_combined": 0.5570624701963607
+    },
+    {
       "name": "MPTRAC",
       "url": "https://github.com/slcs-jsc/mptrac",
       "description": "A Lagrangian particle dispersion model for the analysis of atmospheric transport processes in the free troposphere and stratosphere.",
@@ -31116,25 +31135,6 @@
       "dds": 0.212757367783609,
       "downloads_last_month": 0,
       "total_score_combined": 0.557021934344285
-    },
-    {
-      "name": "nhdplusTools",
-      "url": "https://github.com/doi-usgs/hydrogeofetch",
-      "description": "This package is a growing set of tools for manipulation of hydrographic data using the NHDPlus data model.",
-      "avatar_url": "https://github.com/DOI-USGS.png",
-      "category": "Natural Resources",
-      "sub_category": "Water Supply and Quality",
-      "latest_commit_activity": "2026-11-04T17:33:55+00:00",
-      "is_active_last_365d": true,
-      "contributors": 12.0,
-      "citations": 0,
-      "total_commits": 1077.0,
-      "total_number_of_dependencies": 40.0,
-      "stars": 98.0,
-      "score": 14.658456103612616,
-      "dds": 0.073351903435468,
-      "downloads_last_month": 1935,
-      "total_score_combined": 0.5569826799457447
     },
     {
       "name": "EnPT",
@@ -32391,6 +32391,25 @@
       "total_score_combined": 0.5302749332970959
     },
     {
+      "name": "weatherOz",
+      "url": "https://github.com/ropensci/weatheroz",
+      "description": "Aims to facilitate access and download weather and climate data for Australia from Australian data sources.",
+      "avatar_url": "https://github.com/ropensci.png",
+      "category": "Climate Change",
+      "sub_category": "Climate Data Processing and Analysis",
+      "latest_commit_activity": "2026-11-15T09:48:49+00:00",
+      "is_active_last_365d": true,
+      "contributors": 9.0,
+      "citations": 0,
+      "total_commits": 1411.0,
+      "total_number_of_dependencies": 52.0,
+      "stars": 42.0,
+      "score": 12.418984026278135,
+      "dds": 0.1169383416017009,
+      "downloads_last_month": 584,
+      "total_score_combined": 0.5292326776278152
+    },
+    {
       "name": "eo-tides",
       "url": "https://github.com/geoscienceaustralia/eo-tides",
       "description": "Provides powerful parallelized tools for integrating satellite Earth observation data with tide modelling.",
@@ -32408,25 +32427,6 @@
       "dds": 0.059431524547803,
       "downloads_last_month": 2376,
       "total_score_combined": 0.5291491946246158
-    },
-    {
-      "name": "weatherOz",
-      "url": "https://github.com/ropensci/weatheroz",
-      "description": "Aims to facilitate access and download weather and climate data for Australia from Australian data sources.",
-      "avatar_url": "https://github.com/ropensci.png",
-      "category": "Climate Change",
-      "sub_category": "Climate Data Processing and Analysis",
-      "latest_commit_activity": "2026-11-15T09:48:49+00:00",
-      "is_active_last_365d": true,
-      "contributors": 9.0,
-      "citations": 0,
-      "total_commits": 1411.0,
-      "total_number_of_dependencies": 52.0,
-      "stars": 42.0,
-      "score": 12.41555936539677,
-      "dds": 0.1169383416017009,
-      "downloads_last_month": 582,
-      "total_score_combined": 0.5291270974702706
     },
     {
       "name": "DetecTree",
@@ -32866,6 +32866,25 @@
       "total_score_combined": 0.5219713219544386
     },
     {
+      "name": "aioelectricitymaps",
+      "url": "https://github.com/jpbede/aioelectricitymaps",
+      "description": "Asynchronous Python client for Electricity Maps.",
+      "avatar_url": "https://github.com/jpbede.png",
+      "category": "Emissions",
+      "sub_category": "Carbon Intensity and Accounting",
+      "latest_commit_activity": "2026-11-25T23:55:28+00:00",
+      "is_active_last_365d": true,
+      "contributors": 6.0,
+      "citations": 0,
+      "total_commits": 890.0,
+      "total_number_of_dependencies": 70.0,
+      "stars": 10.0,
+      "score": 14.131173489330465,
+      "dds": 0.068539325842696,
+      "downloads_last_month": 14266,
+      "total_score_combined": 0.5217765756961216
+    },
+    {
       "name": "MiMA",
       "url": "https://github.com/mjucker/MiMA",
       "description": "Model of an idealized Moist Atmosphere: Intermediate-complexity General Circulation Model with full radiation.",
@@ -32883,25 +32902,6 @@
       "dds": 0.302325581395348,
       "downloads_last_month": 0,
       "total_score_combined": 0.5217171379910086
-    },
-    {
-      "name": "aioelectricitymaps",
-      "url": "https://github.com/jpbede/aioelectricitymaps",
-      "description": "Asynchronous Python client for Electricity Maps.",
-      "avatar_url": "https://github.com/jpbede.png",
-      "category": "Emissions",
-      "sub_category": "Carbon Intensity and Accounting",
-      "latest_commit_activity": "2026-11-25T23:55:28+00:00",
-      "is_active_last_365d": true,
-      "contributors": 6.0,
-      "citations": 0,
-      "total_commits": 890.0,
-      "total_number_of_dependencies": 70.0,
-      "stars": 10.0,
-      "score": 14.127174746761296,
-      "dds": 0.068539325842696,
-      "downloads_last_month": 14209,
-      "total_score_combined": 0.521649047791947
     },
     {
       "name": "The Global Environmental Multiscale Model",
@@ -33309,17 +33309,17 @@
       "avatar_url": "https://github.com/openair-project.png",
       "category": "Natural Resources",
       "sub_category": "Air Quality",
-      "latest_commit_activity": "2026-11-20T10:42:19+00:00",
+      "latest_commit_activity": "2026-11-29T14:38:14+00:00",
       "is_active_last_365d": true,
       "contributors": 12.0,
       "citations": 0,
       "total_commits": 561.0,
       "total_number_of_dependencies": 19.0,
       "stars": 29.0,
-      "score": 12.948581255627843,
+      "score": 12.940783945167812,
       "dds": 0.085561497326203,
-      "downloads_last_month": 1029,
-      "total_score_combined": 0.5080324748474103
+      "downloads_last_month": 1021,
+      "total_score_combined": 0.5077918207408859
     },
     {
       "name": "HPWHsim",
@@ -34633,25 +34633,6 @@
       "total_score_combined": 0.47699850858757686
     },
     {
-      "name": "spOccupancy",
-      "url": "https://github.com/ecoverseR/spOccupancy",
-      "description": "Fits single-species, multi-species, and integrated spatial occupancy models using Markov Chain Monte Carlo.",
-      "avatar_url": "https://github.com/ecoverseR.png",
-      "category": "Biosphere",
-      "sub_category": "Species Distribution Modeling",
-      "latest_commit_activity": "2026-11-07T10:59:12+00:00",
-      "is_active_last_365d": true,
-      "contributors": 5.0,
-      "citations": 0,
-      "total_commits": 257.0,
-      "total_number_of_dependencies": 18.0,
-      "stars": 77.0,
-      "score": 13.32441402937928,
-      "dds": 0.050583657587548,
-      "downloads_last_month": 1509,
-      "total_score_combined": 0.47673992733595605
-    },
-    {
       "name": "OpenDER",
       "url": "https://github.com/epri-dev/OpenDER",
       "description": "Aims to accurately represent steady-state and dynamic behaviors of inverter-based distributed energy resources.",
@@ -34669,6 +34650,25 @@
       "dds": 0.0530973451327433,
       "downloads_last_month": 4146,
       "total_score_combined": 0.47634521013555353
+    },
+    {
+      "name": "spOccupancy",
+      "url": "https://github.com/ecoverseR/spOccupancy",
+      "description": "Fits single-species, multi-species, and integrated spatial occupancy models using Markov Chain Monte Carlo.",
+      "avatar_url": "https://github.com/ecoverseR.png",
+      "category": "Biosphere",
+      "sub_category": "Species Distribution Modeling",
+      "latest_commit_activity": "2026-11-07T10:59:12+00:00",
+      "is_active_last_365d": true,
+      "contributors": 5.0,
+      "citations": 0,
+      "total_commits": 257.0,
+      "total_number_of_dependencies": 18.0,
+      "stars": 77.0,
+      "score": 13.308403013566696,
+      "dds": 0.050583657587548,
+      "downloads_last_month": 1485,
+      "total_score_combined": 0.47624517897934143
     },
     {
       "name": "Naturblick iOS",
@@ -35051,6 +35051,25 @@
       "total_score_combined": 0.4691508421415373
     },
     {
+      "name": "pywatershed",
+      "url": "https://github.com/doi-usgs/pywatershed",
+      "description": "A sustainable integrated, hydrologic modeling framework for the U.S. Geological Survey.",
+      "avatar_url": "https://github.com/DOI-USGS.png",
+      "category": "Hydrosphere",
+      "sub_category": "Freshwater and Hydrology",
+      "latest_commit_activity": "2026-11-10T00:09:29+00:00",
+      "is_active_last_365d": true,
+      "contributors": 10.0,
+      "citations": 0,
+      "total_commits": 1989.0,
+      "total_number_of_dependencies": 100.0,
+      "stars": 60.0,
+      "score": 11.845819880243557,
+      "dds": 0.070889894419306,
+      "downloads_last_month": 153,
+      "total_score_combined": 0.4688531102477649
+    },
+    {
       "name": "FLOWUnsteady",
       "url": "https://github.com/byuflowlab/FLOWUnsteady",
       "description": "An interactional aerodynamics and acoustics solver for multirotor aircraft and wind energy.",
@@ -35296,25 +35315,6 @@
       "dds": 0.165024630541871,
       "downloads_last_month": 40,
       "total_score_combined": 0.4645845517589269
-    },
-    {
-      "name": "pywatershed",
-      "url": "https://github.com/doi-usgs/pywatershed",
-      "description": "A sustainable integrated, hydrologic modeling framework for the U.S. Geological Survey.",
-      "avatar_url": "https://github.com/DOI-USGS.png",
-      "category": "Hydrosphere",
-      "sub_category": "Freshwater and Hydrology",
-      "latest_commit_activity": "2026-11-10T00:09:29+00:00",
-      "is_active_last_365d": true,
-      "contributors": 10.0,
-      "citations": 0,
-      "total_commits": 1989.0,
-      "total_number_of_dependencies": 100.0,
-      "stars": 60.0,
-      "score": 11.700234563275222,
-      "dds": 0.070889894419306,
-      "downloads_last_month": 132,
-      "total_score_combined": 0.4643697822891731
     },
     {
       "name": "MF-OWHM",
@@ -39206,10 +39206,10 @@
       "total_commits": 172.0,
       "total_number_of_dependencies": 0.0,
       "stars": 27.0,
-      "score": 10.200327562772674,
+      "score": 10.19166950002956,
       "dds": 0.0465116279069767,
-      "downloads_last_month": 115,
-      "total_score_combined": 0.3745006628374356
+      "downloads_last_month": 114,
+      "total_score_combined": 0.3742340554689721
     },
     {
       "name": "Web Sustainability Guidelines",

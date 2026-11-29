@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:01:48.292567+00:00",
+  "generated_at": "2026-11-29T18:48:01.524896+00:00",
   "minimum_project_count": 2,
   "default_top_n": 150,
   "organizations": [
@@ -9,7 +9,7 @@
       "organization_description": "Tools and R Packages for Open Science",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/1200269?v=4",
       "project_count": 48,
-      "total_score": 30.882132365254588,
+      "total_score": 30.882495636254667,
       "projects": [
         {
           "name": "rinat",
@@ -37,7 +37,7 @@
           "url": "https://github.com/ropensci/prism",
           "category": "Climate Change",
           "sub_category": "Climate Data Access and Visualization",
-          "total_score_combined": 1.040849961421404
+          "total_score_combined": 1.0408289077860704
         },
         {
           "name": "CoordinateCleaner",
@@ -65,7 +65,7 @@
           "url": "https://github.com/ropensci/taxize",
           "category": "Biosphere",
           "sub_category": "Biodiversity Data Access and Management",
-          "total_score_combined": 0.9923575920013326
+          "total_score_combined": 0.9923314549264216
         },
         {
           "name": "rmangal",
@@ -163,7 +163,7 @@
           "url": "https://github.com/ropensci/chopin",
           "category": "Climate Change",
           "sub_category": "Climate Data Processing and Analysis",
-          "total_score_combined": 0.7168122538686809
+          "total_score_combined": 0.7171171354214609
         },
         {
           "name": "worrms",
@@ -240,7 +240,7 @@
           "url": "https://github.com/ropensci/weatheroz",
           "category": "Climate Change",
           "sub_category": "Climate Data Processing and Analysis",
-          "total_score_combined": 0.5291270974702706
+          "total_score_combined": 0.5292326776278152
         },
         {
           "name": "smapr",
@@ -355,7 +355,7 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/1906800?v=4",
       "project_count": 43,
-      "total_score": 36.31733330120785,
+      "total_score": 36.29844026050926,
       "projects": [
         {
           "name": "EnergyPlus",
@@ -369,7 +369,7 @@
           "url": "https://github.com/natlabrockies/h2integrate",
           "category": "Energy Systems",
           "sub_category": "Energy System Modeling Frameworks",
-          "total_score_combined": 1.4233180019659686
+          "total_score_combined": 1.4223914763108774
         },
         {
           "name": "System Advisor Model",
@@ -383,7 +383,7 @@
           "url": "https://github.com/natlabrockies/ssc",
           "category": "Sustainable Development",
           "sub_category": "Sustainable Investment",
-          "total_score_combined": 1.2816065908745684
+          "total_score_combined": 1.2636400758310629
         },
         {
           "name": "rdtools",
@@ -666,14 +666,14 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/1304320?v=4",
       "project_count": 20,
-      "total_score": 15.516470073442418,
+      "total_score": 15.518527729949259,
       "projects": [
         {
           "name": "Water Network Tool for Resilience",
           "url": "https://github.com/usepa/wntr",
           "category": "Natural Resources",
           "sub_category": "Water Supply and Quality",
-          "total_score_combined": 1.5076888250619318
+          "total_score_combined": 1.5093821698520438
         },
         {
           "name": "CMAQ",
@@ -687,7 +687,7 @@
           "url": "https://github.com/usepa/epatada",
           "category": "Natural Resources",
           "sub_category": "Water Supply and Quality",
-          "total_score_combined": 1.0517617363157281
+          "total_score_combined": 1.0521260480324583
         },
         {
           "name": "Clean Air Markets API Portal",
@@ -1182,14 +1182,14 @@
       "organization_description": "The next generation of climate models. Built in the open.",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/43161188?v=4",
       "project_count": 12,
-      "total_score": 10.502584138213333,
+      "total_score": 10.502649220649369,
       "projects": [
         {
           "name": "Oceananigans.jl",
           "url": "https://github.com/clima/oceananigans.jl",
           "category": "Hydrosphere",
           "sub_category": "Ocean Models",
-          "total_score_combined": 1.7603465418973872
+          "total_score_combined": 1.760411624333423
         },
         {
           "name": "ClimaCore",
@@ -1276,7 +1276,7 @@
       "organization_description": "By integrating our diverse scientific expertise, we understand complex natural science phenomena and provide scientific products that lead to solutions.",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/65027635?v=4",
       "project_count": 12,
-      "total_score": 7.803171914264273,
+      "total_score": 7.807735032473481,
       "projects": [
         {
           "name": "dataretrieval-python",
@@ -1332,14 +1332,14 @@
           "url": "https://github.com/doi-usgs/hydrogeofetch",
           "category": "Natural Resources",
           "sub_category": "Water Supply and Quality",
-          "total_score_combined": 0.5569826799457447
+          "total_score_combined": 0.5570624701963607
         },
         {
           "name": "pywatershed",
           "url": "https://github.com/doi-usgs/pywatershed",
           "category": "Hydrosphere",
           "sub_category": "Freshwater and Hydrology",
-          "total_score_combined": 0.4643697822891731
+          "total_score_combined": 0.4688531102477649
         },
         {
           "name": "HASP",
@@ -1450,7 +1450,7 @@
       "organization_description": "Institute of Climate and Energy Systems (ICE)",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/28654423?v=4",
       "project_count": 10,
-      "total_score": 8.883560305922012,
+      "total_score": 8.884811994009706,
       "projects": [
         {
           "name": "tsam",
@@ -1464,7 +1464,7 @@
           "url": "https://github.com/FZJ-IEK3-VSA/FINE",
           "category": "Energy Systems",
           "sub_category": "Energy System Modeling Frameworks",
-          "total_score_combined": 1.429530022409934
+          "total_score_combined": 1.4307817104976273
         },
         {
           "name": "glaes",
@@ -1530,7 +1530,7 @@
       "organization_description": "Deltares is an independent institute for applied research in the field of water and subsurface.",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/6613768?v=4",
       "project_count": 9,
-      "total_score": 8.747876442190202,
+      "total_score": 8.74921639669066,
       "projects": [
         {
           "name": "HYDROLIB-core",
@@ -1551,7 +1551,7 @@
           "url": "https://github.com/deltares/imod-python",
           "category": "Hydrosphere",
           "sub_category": "Freshwater and Hydrology",
-          "total_score_combined": 1.2255607587488822
+          "total_score_combined": 1.2269007132493392
         },
         {
           "name": "Ribasim",
@@ -1676,14 +1676,14 @@
       "organization_description": "Open source projects and samples from Microsoft",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "project_count": 9,
-      "total_score": 7.317935263547845,
+      "total_score": 7.317963441106589,
       "projects": [
         {
           "name": "MegaDetector",
           "url": "https://github.com/microsoft/biodiversity",
           "category": "Biosphere",
           "sub_category": "Terrestrial Wildlife",
-          "total_score_combined": 1.1545001370714565
+          "total_score_combined": 1.1545283146302006
         },
         {
           "name": "Aurora",
@@ -1749,14 +1749,14 @@
       "organization_description": "Our mission is to transform the geosciences community, research, and education by providing innovative data services and tools.",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/613345?v=4",
       "project_count": 8,
-      "total_score": 9.19289955670811,
+      "total_score": 9.193455150921935,
       "projects": [
         {
           "name": "netcdf-c",
           "url": "https://github.com/Unidata/netcdf-c",
           "category": "Climate Change",
           "sub_category": "Climate Data Standards",
-          "total_score_combined": 1.8260681491861688
+          "total_score_combined": 1.8260670595782849
         },
         {
           "name": "netcdf-python",
@@ -1770,7 +1770,7 @@
           "url": "https://github.com/Unidata/MetPy",
           "category": "Atmosphere",
           "sub_category": "Meteorological Observation and Forecast",
-          "total_score_combined": 1.6574715264224709
+          "total_score_combined": 1.6580282102441823
         },
         {
           "name": "netcdf-fortran",
@@ -1815,14 +1815,14 @@
       "organization_description": "Open Energy Modelling Framework - A modular open source framework to model energy supply systems",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/8503379?v=4",
       "project_count": 8,
-      "total_score": 8.32836667002827,
+      "total_score": 8.330886880076829,
       "projects": [
         {
           "name": "oemof-solph",
           "url": "https://github.com/oemof/oemof-solph",
           "category": "Energy Systems",
           "sub_category": "Energy System Modeling Frameworks",
-          "total_score_combined": 1.5962256884933084
+          "total_score_combined": 1.5971114805786206
         },
         {
           "name": "feedinlib",
@@ -1864,7 +1864,7 @@
           "url": "https://github.com/oemof/tespy",
           "category": "Consumption",
           "sub_category": "Buildings and Heating",
-          "total_score_combined": 0.8407223302541093
+          "total_score_combined": 0.8423567482173532
         },
         {
           "name": "DHNx",
@@ -2013,14 +2013,14 @@
       "organization_description": "International Institute for Applied Systems Analysis",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/15230149?v=4",
       "project_count": 8,
-      "total_score": 5.017884046010499,
+      "total_score": 5.017755706025753,
       "projects": [
         {
           "name": "MESSAGEix",
           "url": "https://github.com/iiasa/message_ix",
           "category": "Climate Change",
           "sub_category": "Integrated Assessment and Climate Policy",
-          "total_score_combined": 1.1924459600045192
+          "total_score_combined": 1.1923176200197723
         },
         {
           "name": "MESSAGEix-GLOBIOM",
@@ -2079,14 +2079,14 @@
       "organization_description": "U.S Department of Commerce, National Oceanic and Atmospheric Administration",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/11219395?v=4",
       "project_count": 7,
-      "total_score": 7.140272569807782,
+      "total_score": 7.140402186760448,
       "projects": [
         {
           "name": "The Flexible Modeling System",
           "url": "https://github.com/NOAA-GFDL/FMS",
           "category": "Climate Change",
           "sub_category": "Earth and Climate Modeling",
-          "total_score_combined": 1.4359796985596116
+          "total_score_combined": 1.436109315512278
         },
         {
           "name": "FMS Coupler",
@@ -2301,7 +2301,7 @@
       "organization_description": "Imperial College London main code repository",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/1220306?v=4",
       "project_count": 6,
-      "total_score": 5.124151886384959,
+      "total_score": 5.124544277503828,
       "projects": [
         {
           "name": "SHARPy",
@@ -2315,7 +2315,7 @@
           "url": "https://github.com/imperialcollegelondon/swmmanywhere",
           "category": "Natural Resources",
           "sub_category": "Water Supply and Quality",
-          "total_score_combined": 0.9576751382118218
+          "total_score_combined": 0.9580675293306913
         },
         {
           "name": "WSIMOD",
@@ -2509,14 +2509,14 @@
       "organization_description": "Consortium on regional climatology",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/1696763?v=4",
       "project_count": 5,
-      "total_score": 5.593502324741361,
+      "total_score": 5.593507558657021,
       "projects": [
         {
           "name": "xclim",
           "url": "https://github.com/ouranosinc/xclim",
           "category": "Climate Change",
           "sub_category": "Climate Data Processing and Analysis",
-          "total_score_combined": 1.5474059600843526
+          "total_score_combined": 1.5474111940000128
         },
         {
           "name": "xscen",
@@ -3021,14 +3021,14 @@
       "organization_description": "The Open Energy Family and Open Energy Platform",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/37101913?v=4",
       "project_count": 4,
-      "total_score": 3.7746084140358005,
+      "total_score": 3.7747386399933363,
       "projects": [
         {
           "name": "open-MaStR",
           "url": "https://github.com/openenergyplatform/open-mastr",
           "category": "Energy Systems",
           "sub_category": "Energy Data Accessibility and Integration",
-          "total_score_combined": 1.4121020152226205
+          "total_score_combined": 1.4122322411801562
         },
         {
           "name": "The Open Energy Ontology",
@@ -3401,14 +3401,14 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/5213740?v=4",
       "project_count": 4,
-      "total_score": 3.288081433247793,
+      "total_score": 3.2890343462923495,
       "projects": [
         {
           "name": "pytesmo",
           "url": "https://github.com/TUW-GEO/pytesmo",
           "category": "Natural Resources",
           "sub_category": "Soil and Land",
-          "total_score_combined": 1.2301301271863723
+          "total_score_combined": 1.231083040230929
         },
         {
           "name": "ismn",
@@ -3591,7 +3591,7 @@
       "organization_description": "Open source framework for Brightway framework",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/26960762?v=4",
       "project_count": 4,
-      "total_score": 2.7498201421160555,
+      "total_score": 2.750073155530286,
       "projects": [
         {
           "name": "ecoinvent_interface",
@@ -3605,7 +3605,7 @@
           "url": "https://github.com/brightway-lca/bw_timex",
           "category": "Industrial Ecology",
           "sub_category": "Life Cycle Assessment",
-          "total_score_combined": 0.762734772333411
+          "total_score_combined": 0.7629877857476411
         },
         {
           "name": "brightway2",
@@ -3926,14 +3926,14 @@
       "organization_description": "Joint account of the pandapower development team at the University of Kassel, Department e2n and the Fraunhofer IEE",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/40853245?v=4",
       "project_count": 3,
-      "total_score": 4.1478095270563555,
+      "total_score": 4.148244263839019,
       "projects": [
         {
           "name": "pandapower",
           "url": "https://github.com/e2niee/pandapower",
           "category": "Energy Systems",
           "sub_category": "Energy System Modeling Frameworks",
-          "total_score_combined": 2.111561175075888
+          "total_score_combined": 2.111995911858552
         },
         {
           "name": "pandapipes",
@@ -3957,7 +3957,7 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/2540600?v=4",
       "project_count": 3,
-      "total_score": 3.537075498444775,
+      "total_score": 3.535518753934914,
       "projects": [
         {
           "name": "Py-ART",
@@ -3978,7 +3978,7 @@
           "url": "https://github.com/ARM-DOE/EMC2",
           "category": "Atmosphere",
           "sub_category": "Atmospheric Composition and Dynamics",
-          "total_score_combined": 0.7580074468745569
+          "total_score_combined": 0.7564507023646965
         }
       ]
     },
@@ -3988,7 +3988,7 @@
       "organization_description": "xarray compatible projects",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/35757293?v=4",
       "project_count": 3,
-      "total_score": 3.4266561047015935,
+      "total_score": 3.4234063336824376,
       "projects": [
         {
           "name": "xskillscore",
@@ -4002,7 +4002,7 @@
           "url": "https://github.com/xarray-contrib/cf-xarray",
           "category": "Climate Change",
           "sub_category": "Climate Data Standards",
-          "total_score_combined": 1.2353174801567142
+          "total_score_combined": 1.232067709137558
         },
         {
           "name": "xeofs",
@@ -4112,7 +4112,7 @@
       "organization_description": "Collaboratively advancing the future of demand-side energy",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/19336002?v=4",
       "project_count": 3,
-      "total_score": 3.2939890701782906,
+      "total_score": 3.261938983813118,
       "projects": [
         {
           "name": "opendsm",
@@ -4133,7 +4133,7 @@
           "url": "https://github.com/opendsm/eeweather",
           "category": "Atmosphere",
           "sub_category": "Meteorological Observation and Forecast",
-          "total_score_combined": 1.0127782884454037
+          "total_score_combined": 0.9807282020802308
         }
       ]
     },
@@ -5073,14 +5073,14 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/77468321?v=4",
       "project_count": 3,
-      "total_score": 2.0307528096097625,
+      "total_score": 2.0309178697165344,
       "projects": [
         {
           "name": "pybioclip",
           "url": "https://github.com/imageomics/pybioclip",
           "category": "Biosphere",
           "sub_category": "Biodiversity Data Access and Management",
-          "total_score_combined": 0.9011866286975003
+          "total_score_combined": 0.9013516888042724
         },
         {
           "name": "BioCLIP",
@@ -5228,14 +5228,14 @@
       "organization_description": "International collaborative for improving prospective life cycle assessment",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/58623740?v=4",
       "project_count": 3,
-      "total_score": 1.8386617329513426,
+      "total_score": 1.8387731489926122,
       "projects": [
         {
           "name": "premise",
           "url": "https://github.com/polca/premise",
           "category": "Industrial Ecology",
           "sub_category": "Life Cycle Assessment",
-          "total_score_combined": 0.7212066152195523
+          "total_score_combined": 0.721318031260822
         },
         {
           "name": "pathways",
@@ -5631,14 +5631,14 @@
       "organization_description": "GEUS Department of Glaciology and Climate",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/71171316?v=4",
       "project_count": 3,
-      "total_score": 1.4344231640801495,
+      "total_score": 1.4354517205144628,
       "projects": [
         {
           "name": "pypromice",
           "url": "https://github.com/GEUS-Glaciology-and-Climate/pypromice",
           "category": "Cryosphere",
           "sub_category": "Glacier and Ice Sheets",
-          "total_score_combined": 1.1488430206660771
+          "total_score_combined": 1.1498715771003905
         },
         {
           "name": "GrIML",
@@ -5817,21 +5817,21 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/13004956?v=4",
       "project_count": 2,
-      "total_score": 3.312703560422406,
+      "total_score": 3.3130067759842174,
       "projects": [
         {
           "name": "satpy",
           "url": "https://github.com/pytroll/satpy",
           "category": "Sustainable Development",
           "sub_category": "Environmental Satellites",
-          "total_score_combined": 2.0239778453070545
+          "total_score_combined": 2.0238702167583846
         },
         {
           "name": "pygac",
           "url": "https://github.com/pytroll/pygac",
           "category": "Climate Change",
           "sub_category": "Climate Data Access and Visualization",
-          "total_score_combined": 1.288725715115352
+          "total_score_combined": 1.2891365592258328
         }
       ]
     },
@@ -5961,7 +5961,7 @@
       "organization_description": "Sentinel Hub services by Sinergise Solutions d.o.o.",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/31830596?v=4",
       "project_count": 2,
-      "total_score": 2.567645620546549,
+      "total_score": 2.5675414527818767,
       "projects": [
         {
           "name": "Custom Scripts Sentinel Hub",
@@ -5975,7 +5975,7 @@
           "url": "https://github.com/sentinel-hub/sentinelhub-py",
           "category": "Sustainable Development",
           "sub_category": "Environmental Satellites",
-          "total_score_combined": 1.2349157818622651
+          "total_score_combined": 1.234811614097593
         }
       ]
     },
@@ -5985,21 +5985,21 @@
       "organization_description": "Open source modelling tools",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/42807090?v=4",
       "project_count": 2,
-      "total_score": 2.552103826041634,
+      "total_score": 2.5534913896830878,
       "projects": [
         {
           "name": "SpineOpt.jl",
           "url": "https://github.com/spine-tools/SpineOpt.jl",
           "category": "Energy Systems",
           "sub_category": "Energy System Modeling Frameworks",
-          "total_score_combined": 1.3549786466756755
+          "total_score_combined": 1.3551127818803994
         },
         {
           "name": "Spine-Toolbox",
           "url": "https://github.com/spine-tools/Spine-Toolbox",
           "category": "Energy Systems",
           "sub_category": "Energy System Modeling Frameworks",
-          "total_score_combined": 1.1971251793659585
+          "total_score_combined": 1.1983786078026881
         }
       ]
     },
@@ -6129,14 +6129,14 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/12843269?v=4",
       "project_count": 2,
-      "total_score": 2.289502227345565,
+      "total_score": 2.2895442896679183,
       "projects": [
         {
           "name": "era5cli",
           "url": "https://github.com/eWaterCycle/era5cli",
           "category": "Climate Change",
           "sub_category": "Climate Data Processing and Analysis",
-          "total_score_combined": 1.3645786554668322
+          "total_score_combined": 1.3646207177891854
         },
         {
           "name": "eWaterCycle",
@@ -6489,7 +6489,7 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/39263635?v=4",
       "project_count": 2,
-      "total_score": 2.0812170893567976,
+      "total_score": 2.0814177149035324,
       "projects": [
         {
           "name": "LISFLOOD",
@@ -6503,7 +6503,7 @@
           "url": "https://github.com/ec-jrc/nrt",
           "category": "Biosphere",
           "sub_category": "Forest Remote Sensing",
-          "total_score_combined": 0.776371611403154
+          "total_score_combined": 0.7765722369498889
         }
       ]
     },
@@ -6844,30 +6844,6 @@
       ]
     },
     {
-      "organization_name": "OpenGHG",
-      "organization_url": "https://github.com/openghg",
-      "organization_description": "",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/67903512?v=4",
-      "project_count": 2,
-      "total_score": 1.88571441388539,
-      "projects": [
-        {
-          "name": "OpenGHG",
-          "url": "https://github.com/openghg/openghg",
-          "category": "Emissions",
-          "sub_category": "Emission Observation and Modeling",
-          "total_score_combined": 1.2455027571706319
-        },
-        {
-          "name": "OpenGHG Inversions",
-          "url": "https://github.com/openghg/openghg_inversions",
-          "category": "Emissions",
-          "sub_category": "Emission Observation and Modeling",
-          "total_score_combined": 0.6402116567147582
-        }
-      ]
-    },
-    {
       "organization_name": "EnergySystemsModellingLab",
       "organization_url": "https://github.com/EnergySystemsModellingLab",
       "organization_description": "",
@@ -6888,6 +6864,30 @@
           "category": "Energy Systems",
           "sub_category": "Energy System Modeling Frameworks",
           "total_score_combined": 0.8357207646108383
+        }
+      ]
+    },
+    {
+      "organization_name": "OpenGHG",
+      "organization_url": "https://github.com/openghg",
+      "organization_description": "",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/67903512?v=4",
+      "project_count": 2,
+      "total_score": 1.8785059084000615,
+      "projects": [
+        {
+          "name": "OpenGHG",
+          "url": "https://github.com/openghg/openghg",
+          "category": "Emissions",
+          "sub_category": "Emission Observation and Modeling",
+          "total_score_combined": 1.2382942516853033
+        },
+        {
+          "name": "OpenGHG Inversions",
+          "url": "https://github.com/openghg/openghg_inversions",
+          "category": "Emissions",
+          "sub_category": "Emission Observation and Modeling",
+          "total_score_combined": 0.6402116567147582
         }
       ]
     },
@@ -7017,14 +7017,14 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/14887518?v=4",
       "project_count": 2,
-      "total_score": 1.783259281566345,
+      "total_score": 1.7838036922756393,
       "projects": [
         {
           "name": "parcels",
           "url": "https://github.com/parcels-code/parcels",
           "category": "Hydrosphere",
           "sub_category": "Waves and Currents",
-          "total_score_combined": 1.365343269719841
+          "total_score_combined": 1.3658876804291356
         },
         {
           "name": "plasticparcels",
@@ -7089,7 +7089,7 @@
       "organization_description": "We build tools to simulate the terrestrial hydrologic cycle",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/3475662?v=4",
       "project_count": 2,
-      "total_score": 1.743344157183397,
+      "total_score": 1.743346437118113,
       "projects": [
         {
           "name": "VIC",
@@ -7103,7 +7103,7 @@
           "url": "https://github.com/UW-Hydro/MetSim",
           "category": "Climate Change",
           "sub_category": "Earth and Climate Modeling",
-          "total_score_combined": 0.8705929195355225
+          "total_score_combined": 0.8705951994702386
         }
       ]
     },
@@ -7113,7 +7113,7 @@
       "organization_description": "R packages for Modeling Species Diversity and Distributions",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/170126741?v=4",
       "project_count": 2,
-      "total_score": 1.7431685805790489,
+      "total_score": 1.7426738322224342,
       "projects": [
         {
           "name": "unmarked",
@@ -7127,7 +7127,7 @@
           "url": "https://github.com/ecoverseR/spOccupancy",
           "category": "Biosphere",
           "sub_category": "Species Distribution Modeling",
-          "total_score_combined": 0.47673992733595605
+          "total_score_combined": 0.47624517897934143
         }
       ]
     },
@@ -7233,14 +7233,14 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/19565808?v=4",
       "project_count": 2,
-      "total_score": 1.7075521456905165,
+      "total_score": 1.707628818160485,
       "projects": [
         {
           "name": "pyam",
           "url": "https://github.com/iamconsortium/pyam",
           "category": "Climate Change",
           "sub_category": "Integrated Assessment and Climate Policy",
-          "total_score_combined": 1.076167026294495
+          "total_score_combined": 1.0762436987644635
         },
         {
           "name": "nomenclature",
@@ -7257,21 +7257,21 @@
       "organization_description": "Open Source Tools for Air Quality Data Analysis",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/194077245?v=4",
       "project_count": 2,
-      "total_score": 1.6977057766100878,
+      "total_score": 1.6974826187180745,
       "projects": [
         {
           "name": "openair",
           "url": "https://github.com/openair-project/openair",
           "category": "Natural Resources",
           "sub_category": "Air Quality",
-          "total_score_combined": 1.1896733017626775
+          "total_score_combined": 1.1896907979771885
         },
         {
           "name": "openairmaps",
           "url": "https://github.com/openair-project/openairmaps",
           "category": "Natural Resources",
           "sub_category": "Air Quality",
-          "total_score_combined": 0.5080324748474103
+          "total_score_combined": 0.5077918207408859
         }
       ]
     },
@@ -7329,14 +7329,14 @@
       "organization_description": "Centre National de Recherches Météorologiques (Météo France & CNRS)",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/100850649?v=4",
       "project_count": 2,
-      "total_score": 1.6593190683925305,
+      "total_score": 1.6588760480439773,
       "projects": [
         {
           "name": "Snowtools",
           "url": "https://github.com/umr-cnrm/snowtools",
           "category": "Cryosphere",
           "sub_category": "Snow and Permafrost",
-          "total_score_combined": 1.064070168190734
+          "total_score_combined": 1.0636271478421808
         },
         {
           "name": "EPyGrAM",
@@ -8049,7 +8049,7 @@
       "organization_description": "An open platform for air quality data",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/11806583?v=4",
       "project_count": 2,
-      "total_score": 1.3878714423550293,
+      "total_score": 1.387953699490836,
       "projects": [
         {
           "name": "OpenAQ Data Ingest Pipeline",
@@ -8063,7 +8063,7 @@
           "url": "https://github.com/openaq/openaq-api",
           "category": "Natural Resources",
           "sub_category": "Air Quality",
-          "total_score_combined": 0.576397621897927
+          "total_score_combined": 0.5764798790337335
         }
       ]
     },
@@ -8217,14 +8217,14 @@
       "organization_description": "The Weather's Record Keeper",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/29773680?v=4",
       "project_count": 2,
-      "total_score": 1.3226436697887287,
+      "total_score": 1.3222657152403712,
       "projects": [
         {
           "name": "Meteostat Python",
           "url": "https://github.com/meteostat/meteostat",
           "category": "Climate Change",
           "sub_category": "Climate Data Access and Visualization",
-          "total_score_combined": 0.7850537490131593
+          "total_score_combined": 0.7846757944648017
         },
         {
           "name": "Weather Stations",
@@ -8361,14 +8361,14 @@
       "organization_description": "Your gateway to marine data in Europe",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/30047227?v=4",
       "project_count": 2,
-      "total_score": 1.2858444813755043,
+      "total_score": 1.2862068900574724,
       "projects": [
         {
           "name": "EMODnetWFS",
           "url": "https://github.com/EMODnet/emodnet.wfs",
           "category": "Hydrosphere",
           "sub_category": "Ocean and Hydrology Data Access",
-          "total_score_combined": 0.7318134737664296
+          "total_score_combined": 0.7321758824483977
         },
         {
           "name": "EMODnetWCS",
@@ -9081,14 +9081,14 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/62675320?v=4",
       "project_count": 2,
-      "total_score": 0.9970111332600954,
+      "total_score": 0.9938194984799886,
       "projects": [
         {
           "name": "SUEWS",
           "url": "https://github.com/UMEP-dev/SUEWS",
           "category": "Climate Change",
           "sub_category": "Earth and Climate Modeling",
-          "total_score_combined": 0.5807324896717636
+          "total_score_combined": 0.5775408548916569
         },
         {
           "name": "Urban Multi-scale Environmental Predictor",
@@ -9829,7 +9829,7 @@
         "kind": "organization",
         "value": 48,
         "url": "https://github.com/ropensci",
-        "total_score": 30.882132365254588,
+        "total_score": 30.882495636254667,
         "children": [
           {
             "name": "rinat",
@@ -9865,7 +9865,7 @@
             "url": "https://github.com/ropensci/prism",
             "category": "Climate Change",
             "sub_category": "Climate Data Access and Visualization",
-            "total_score_combined": 1.040849961421404
+            "total_score_combined": 1.0408289077860704
           },
           {
             "name": "CoordinateCleaner",
@@ -9901,7 +9901,7 @@
             "url": "https://github.com/ropensci/taxize",
             "category": "Biosphere",
             "sub_category": "Biodiversity Data Access and Management",
-            "total_score_combined": 0.9923575920013326
+            "total_score_combined": 0.9923314549264216
           },
           {
             "name": "rmangal",
@@ -10027,7 +10027,7 @@
             "url": "https://github.com/ropensci/chopin",
             "category": "Climate Change",
             "sub_category": "Climate Data Processing and Analysis",
-            "total_score_combined": 0.7168122538686809
+            "total_score_combined": 0.7171171354214609
           },
           {
             "name": "worrms",
@@ -10126,7 +10126,7 @@
             "url": "https://github.com/ropensci/weatheroz",
             "category": "Climate Change",
             "sub_category": "Climate Data Processing and Analysis",
-            "total_score_combined": 0.5291270974702706
+            "total_score_combined": 0.5292326776278152
           },
           {
             "name": "smapr",
@@ -10270,7 +10270,7 @@
         "kind": "organization",
         "value": 43,
         "url": "https://github.com/NatLabRockies",
-        "total_score": 36.31733330120785,
+        "total_score": 36.29844026050926,
         "children": [
           {
             "name": "EnergyPlus",
@@ -10288,7 +10288,7 @@
             "url": "https://github.com/natlabrockies/h2integrate",
             "category": "Energy Systems",
             "sub_category": "Energy System Modeling Frameworks",
-            "total_score_combined": 1.4233180019659686
+            "total_score_combined": 1.4223914763108774
           },
           {
             "name": "System Advisor Model",
@@ -10306,7 +10306,7 @@
             "url": "https://github.com/natlabrockies/ssc",
             "category": "Sustainable Development",
             "sub_category": "Sustainable Investment",
-            "total_score_combined": 1.2816065908745684
+            "total_score_combined": 1.2636400758310629
           },
           {
             "name": "rdtools",
@@ -10666,7 +10666,7 @@
         "kind": "organization",
         "value": 20,
         "url": "https://github.com/USEPA",
-        "total_score": 15.516470073442418,
+        "total_score": 15.518527729949259,
         "children": [
           {
             "name": "Water Network Tool for Resilience",
@@ -10675,7 +10675,7 @@
             "url": "https://github.com/usepa/wntr",
             "category": "Natural Resources",
             "sub_category": "Water Supply and Quality",
-            "total_score_combined": 1.5076888250619318
+            "total_score_combined": 1.5093821698520438
           },
           {
             "name": "CMAQ",
@@ -10693,7 +10693,7 @@
             "url": "https://github.com/usepa/epatada",
             "category": "Natural Resources",
             "sub_category": "Water Supply and Quality",
-            "total_score_combined": 1.0517617363157281
+            "total_score_combined": 1.0521260480324583
           },
           {
             "name": "Clean Air Markets API Portal",
@@ -11314,7 +11314,7 @@
         "kind": "organization",
         "value": 12,
         "url": "https://github.com/CliMA",
-        "total_score": 10.502584138213333,
+        "total_score": 10.502649220649369,
         "children": [
           {
             "name": "Oceananigans.jl",
@@ -11323,7 +11323,7 @@
             "url": "https://github.com/clima/oceananigans.jl",
             "category": "Hydrosphere",
             "sub_category": "Ocean Models",
-            "total_score_combined": 1.7603465418973872
+            "total_score_combined": 1.760411624333423
           },
           {
             "name": "ClimaCore",
@@ -11431,7 +11431,7 @@
         "kind": "organization",
         "value": 12,
         "url": "https://github.com/DOI-USGS",
-        "total_score": 7.803171914264273,
+        "total_score": 7.807735032473481,
         "children": [
           {
             "name": "dataretrieval-python",
@@ -11503,7 +11503,7 @@
             "url": "https://github.com/doi-usgs/hydrogeofetch",
             "category": "Natural Resources",
             "sub_category": "Water Supply and Quality",
-            "total_score_combined": 0.5569826799457447
+            "total_score_combined": 0.5570624701963607
           },
           {
             "name": "pywatershed",
@@ -11512,7 +11512,7 @@
             "url": "https://github.com/doi-usgs/pywatershed",
             "category": "Hydrosphere",
             "sub_category": "Freshwater and Hydrology",
-            "total_score_combined": 0.4643697822891731
+            "total_score_combined": 0.4688531102477649
           },
           {
             "name": "HASP",
@@ -11647,7 +11647,7 @@
         "kind": "organization",
         "value": 10,
         "url": "https://github.com/FZJ-IEK3-VSA",
-        "total_score": 8.883560305922012,
+        "total_score": 8.884811994009706,
         "children": [
           {
             "name": "tsam",
@@ -11665,7 +11665,7 @@
             "url": "https://github.com/FZJ-IEK3-VSA/FINE",
             "category": "Energy Systems",
             "sub_category": "Energy System Modeling Frameworks",
-            "total_score_combined": 1.429530022409934
+            "total_score_combined": 1.4307817104976273
           },
           {
             "name": "glaes",
@@ -11746,7 +11746,7 @@
         "kind": "organization",
         "value": 9,
         "url": "https://github.com/Deltares",
-        "total_score": 8.747876442190202,
+        "total_score": 8.74921639669066,
         "children": [
           {
             "name": "HYDROLIB-core",
@@ -11773,7 +11773,7 @@
             "url": "https://github.com/deltares/imod-python",
             "category": "Hydrosphere",
             "sub_category": "Freshwater and Hydrology",
-            "total_score_combined": 1.2255607587488822
+            "total_score_combined": 1.2269007132493392
           },
           {
             "name": "Ribasim",
@@ -11926,7 +11926,7 @@
         "kind": "organization",
         "value": 9,
         "url": "https://github.com/microsoft",
-        "total_score": 7.317935263547845,
+        "total_score": 7.317963441106589,
         "children": [
           {
             "name": "MegaDetector",
@@ -11935,7 +11935,7 @@
             "url": "https://github.com/microsoft/biodiversity",
             "category": "Biosphere",
             "sub_category": "Terrestrial Wildlife",
-            "total_score_combined": 1.1545001370714565
+            "total_score_combined": 1.1545283146302006
           },
           {
             "name": "Aurora",
@@ -12016,7 +12016,7 @@
         "kind": "organization",
         "value": 8,
         "url": "https://github.com/Unidata",
-        "total_score": 9.19289955670811,
+        "total_score": 9.193455150921935,
         "children": [
           {
             "name": "netcdf-c",
@@ -12025,7 +12025,7 @@
             "url": "https://github.com/Unidata/netcdf-c",
             "category": "Climate Change",
             "sub_category": "Climate Data Standards",
-            "total_score_combined": 1.8260681491861688
+            "total_score_combined": 1.8260670595782849
           },
           {
             "name": "netcdf-python",
@@ -12043,7 +12043,7 @@
             "url": "https://github.com/Unidata/MetPy",
             "category": "Atmosphere",
             "sub_category": "Meteorological Observation and Forecast",
-            "total_score_combined": 1.6574715264224709
+            "total_score_combined": 1.6580282102441823
           },
           {
             "name": "netcdf-fortran",
@@ -12097,7 +12097,7 @@
         "kind": "organization",
         "value": 8,
         "url": "https://github.com/oemof",
-        "total_score": 8.32836667002827,
+        "total_score": 8.330886880076829,
         "children": [
           {
             "name": "oemof-solph",
@@ -12106,7 +12106,7 @@
             "url": "https://github.com/oemof/oemof-solph",
             "category": "Energy Systems",
             "sub_category": "Energy System Modeling Frameworks",
-            "total_score_combined": 1.5962256884933084
+            "total_score_combined": 1.5971114805786206
           },
           {
             "name": "feedinlib",
@@ -12160,7 +12160,7 @@
             "url": "https://github.com/oemof/tespy",
             "category": "Consumption",
             "sub_category": "Buildings and Heating",
-            "total_score_combined": 0.8407223302541093
+            "total_score_combined": 0.8423567482173532
           },
           {
             "name": "DHNx",
@@ -12340,7 +12340,7 @@
         "kind": "organization",
         "value": 8,
         "url": "https://github.com/iiasa",
-        "total_score": 5.017884046010499,
+        "total_score": 5.017755706025753,
         "children": [
           {
             "name": "MESSAGEix",
@@ -12349,7 +12349,7 @@
             "url": "https://github.com/iiasa/message_ix",
             "category": "Climate Change",
             "sub_category": "Integrated Assessment and Climate Policy",
-            "total_score_combined": 1.1924459600045192
+            "total_score_combined": 1.1923176200197723
           },
           {
             "name": "MESSAGEix-GLOBIOM",
@@ -12421,7 +12421,7 @@
         "kind": "organization",
         "value": 7,
         "url": "https://github.com/NOAA-GFDL",
-        "total_score": 7.140272569807782,
+        "total_score": 7.140402186760448,
         "children": [
           {
             "name": "The Flexible Modeling System",
@@ -12430,7 +12430,7 @@
             "url": "https://github.com/NOAA-GFDL/FMS",
             "category": "Climate Change",
             "sub_category": "Earth and Climate Modeling",
-            "total_score_combined": 1.4359796985596116
+            "total_score_combined": 1.436109315512278
           },
           {
             "name": "FMS Coupler",
@@ -12691,7 +12691,7 @@
         "kind": "organization",
         "value": 6,
         "url": "https://github.com/ImperialCollegeLondon",
-        "total_score": 5.124151886384959,
+        "total_score": 5.124544277503828,
         "children": [
           {
             "name": "SHARPy",
@@ -12709,7 +12709,7 @@
             "url": "https://github.com/imperialcollegelondon/swmmanywhere",
             "category": "Natural Resources",
             "sub_category": "Water Supply and Quality",
-            "total_score_combined": 0.9576751382118218
+            "total_score_combined": 0.9580675293306913
           },
           {
             "name": "WSIMOD",
@@ -12943,7 +12943,7 @@
         "kind": "organization",
         "value": 5,
         "url": "https://github.com/Ouranosinc",
-        "total_score": 5.593502324741361,
+        "total_score": 5.593507558657021,
         "children": [
           {
             "name": "xclim",
@@ -12952,7 +12952,7 @@
             "url": "https://github.com/ouranosinc/xclim",
             "category": "Climate Change",
             "sub_category": "Climate Data Processing and Analysis",
-            "total_score_combined": 1.5474059600843526
+            "total_score_combined": 1.5474111940000128
           },
           {
             "name": "xscen",
@@ -13555,7 +13555,7 @@
         "kind": "organization",
         "value": 4,
         "url": "https://github.com/OpenEnergyPlatform",
-        "total_score": 3.7746084140358005,
+        "total_score": 3.7747386399933363,
         "children": [
           {
             "name": "open-MaStR",
@@ -13564,7 +13564,7 @@
             "url": "https://github.com/openenergyplatform/open-mastr",
             "category": "Energy Systems",
             "sub_category": "Energy Data Accessibility and Integration",
-            "total_score_combined": 1.4121020152226205
+            "total_score_combined": 1.4122322411801562
           },
           {
             "name": "The Open Energy Ontology",
@@ -14005,7 +14005,7 @@
         "kind": "organization",
         "value": 4,
         "url": "https://github.com/TUW-GEO",
-        "total_score": 3.288081433247793,
+        "total_score": 3.2890343462923495,
         "children": [
           {
             "name": "pytesmo",
@@ -14014,7 +14014,7 @@
             "url": "https://github.com/TUW-GEO/pytesmo",
             "category": "Natural Resources",
             "sub_category": "Soil and Land",
-            "total_score_combined": 1.2301301271863723
+            "total_score_combined": 1.231083040230929
           },
           {
             "name": "ismn",
@@ -14230,7 +14230,7 @@
         "kind": "organization",
         "value": 4,
         "url": "https://github.com/brightway-lca",
-        "total_score": 2.7498201421160555,
+        "total_score": 2.750073155530286,
         "children": [
           {
             "name": "ecoinvent_interface",
@@ -14248,7 +14248,7 @@
             "url": "https://github.com/brightway-lca/bw_timex",
             "category": "Industrial Ecology",
             "sub_category": "Life Cycle Assessment",
-            "total_score_combined": 0.762734772333411
+            "total_score_combined": 0.7629877857476411
           },
           {
             "name": "brightway2",
@@ -14626,7 +14626,7 @@
         "kind": "organization",
         "value": 3,
         "url": "https://github.com/e2nIEE",
-        "total_score": 4.1478095270563555,
+        "total_score": 4.148244263839019,
         "children": [
           {
             "name": "pandapower",
@@ -14635,7 +14635,7 @@
             "url": "https://github.com/e2niee/pandapower",
             "category": "Energy Systems",
             "sub_category": "Energy System Modeling Frameworks",
-            "total_score_combined": 2.111561175075888
+            "total_score_combined": 2.111995911858552
           },
           {
             "name": "pandapipes",
@@ -14662,7 +14662,7 @@
         "kind": "organization",
         "value": 3,
         "url": "https://github.com/ARM-DOE",
-        "total_score": 3.537075498444775,
+        "total_score": 3.535518753934914,
         "children": [
           {
             "name": "Py-ART",
@@ -14689,7 +14689,7 @@
             "url": "https://github.com/ARM-DOE/EMC2",
             "category": "Atmosphere",
             "sub_category": "Atmospheric Composition and Dynamics",
-            "total_score_combined": 0.7580074468745569
+            "total_score_combined": 0.7564507023646965
           }
         ]
       },
@@ -14698,7 +14698,7 @@
         "kind": "organization",
         "value": 3,
         "url": "https://github.com/xarray-contrib",
-        "total_score": 3.4266561047015935,
+        "total_score": 3.4234063336824376,
         "children": [
           {
             "name": "xskillscore",
@@ -14716,7 +14716,7 @@
             "url": "https://github.com/xarray-contrib/cf-xarray",
             "category": "Climate Change",
             "sub_category": "Climate Data Standards",
-            "total_score_combined": 1.2353174801567142
+            "total_score_combined": 1.232067709137558
           },
           {
             "name": "xeofs",
@@ -14842,7 +14842,7 @@
         "kind": "organization",
         "value": 3,
         "url": "https://github.com/opendsm",
-        "total_score": 3.2939890701782906,
+        "total_score": 3.261938983813118,
         "children": [
           {
             "name": "opendsm",
@@ -14869,7 +14869,7 @@
             "url": "https://github.com/opendsm/eeweather",
             "category": "Atmosphere",
             "sub_category": "Meteorological Observation and Forecast",
-            "total_score_combined": 1.0127782884454037
+            "total_score_combined": 0.9807282020802308
           }
         ]
       },
@@ -15958,7 +15958,7 @@
         "kind": "organization",
         "value": 3,
         "url": "https://github.com/Imageomics",
-        "total_score": 2.0307528096097625,
+        "total_score": 2.0309178697165344,
         "children": [
           {
             "name": "pybioclip",
@@ -15967,7 +15967,7 @@
             "url": "https://github.com/imageomics/pybioclip",
             "category": "Biosphere",
             "sub_category": "Biodiversity Data Access and Management",
-            "total_score_combined": 0.9011866286975003
+            "total_score_combined": 0.9013516888042724
           },
           {
             "name": "BioCLIP",
@@ -16138,7 +16138,7 @@
         "kind": "organization",
         "value": 3,
         "url": "https://github.com/polca",
-        "total_score": 1.8386617329513426,
+        "total_score": 1.8387731489926122,
         "children": [
           {
             "name": "premise",
@@ -16147,7 +16147,7 @@
             "url": "https://github.com/polca/premise",
             "category": "Industrial Ecology",
             "sub_category": "Life Cycle Assessment",
-            "total_score_combined": 0.7212066152195523
+            "total_score_combined": 0.721318031260822
           },
           {
             "name": "pathways",
@@ -16606,7 +16606,7 @@
         "kind": "organization",
         "value": 3,
         "url": "https://github.com/GEUS-Glaciology-and-Climate",
-        "total_score": 1.4344231640801495,
+        "total_score": 1.4354517205144628,
         "children": [
           {
             "name": "pypromice",
@@ -16615,7 +16615,7 @@
             "url": "https://github.com/GEUS-Glaciology-and-Climate/pypromice",
             "category": "Cryosphere",
             "sub_category": "Glacier and Ice Sheets",
-            "total_score_combined": 1.1488430206660771
+            "total_score_combined": 1.1498715771003905
           },
           {
             "name": "GrIML",
@@ -16822,7 +16822,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/pytroll",
-        "total_score": 3.312703560422406,
+        "total_score": 3.3130067759842174,
         "children": [
           {
             "name": "satpy",
@@ -16831,7 +16831,7 @@
             "url": "https://github.com/pytroll/satpy",
             "category": "Sustainable Development",
             "sub_category": "Environmental Satellites",
-            "total_score_combined": 2.0239778453070545
+            "total_score_combined": 2.0238702167583846
           },
           {
             "name": "pygac",
@@ -16840,7 +16840,7 @@
             "url": "https://github.com/pytroll/pygac",
             "category": "Climate Change",
             "sub_category": "Climate Data Access and Visualization",
-            "total_score_combined": 1.288725715115352
+            "total_score_combined": 1.2891365592258328
           }
         ]
       },
@@ -16984,7 +16984,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/sentinel-hub",
-        "total_score": 2.567645620546549,
+        "total_score": 2.5675414527818767,
         "children": [
           {
             "name": "Custom Scripts Sentinel Hub",
@@ -17002,7 +17002,7 @@
             "url": "https://github.com/sentinel-hub/sentinelhub-py",
             "category": "Sustainable Development",
             "sub_category": "Environmental Satellites",
-            "total_score_combined": 1.2349157818622651
+            "total_score_combined": 1.234811614097593
           }
         ]
       },
@@ -17011,7 +17011,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/spine-tools",
-        "total_score": 2.552103826041634,
+        "total_score": 2.5534913896830878,
         "children": [
           {
             "name": "SpineOpt.jl",
@@ -17020,7 +17020,7 @@
             "url": "https://github.com/spine-tools/SpineOpt.jl",
             "category": "Energy Systems",
             "sub_category": "Energy System Modeling Frameworks",
-            "total_score_combined": 1.3549786466756755
+            "total_score_combined": 1.3551127818803994
           },
           {
             "name": "Spine-Toolbox",
@@ -17029,7 +17029,7 @@
             "url": "https://github.com/spine-tools/Spine-Toolbox",
             "category": "Energy Systems",
             "sub_category": "Energy System Modeling Frameworks",
-            "total_score_combined": 1.1971251793659585
+            "total_score_combined": 1.1983786078026881
           }
         ]
       },
@@ -17173,7 +17173,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/eWaterCycle",
-        "total_score": 2.289502227345565,
+        "total_score": 2.2895442896679183,
         "children": [
           {
             "name": "era5cli",
@@ -17182,7 +17182,7 @@
             "url": "https://github.com/eWaterCycle/era5cli",
             "category": "Climate Change",
             "sub_category": "Climate Data Processing and Analysis",
-            "total_score_combined": 1.3645786554668322
+            "total_score_combined": 1.3646207177891854
           },
           {
             "name": "eWaterCycle",
@@ -17578,7 +17578,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/ec-jrc",
-        "total_score": 2.0812170893567976,
+        "total_score": 2.0814177149035324,
         "children": [
           {
             "name": "LISFLOOD",
@@ -17596,7 +17596,7 @@
             "url": "https://github.com/ec-jrc/nrt",
             "category": "Biosphere",
             "sub_category": "Forest Remote Sensing",
-            "total_score_combined": 0.776371611403154
+            "total_score_combined": 0.7765722369498889
           }
         ]
       },
@@ -17979,33 +17979,6 @@
         ]
       },
       {
-        "name": "OpenGHG",
-        "kind": "organization",
-        "value": 2,
-        "url": "https://github.com/openghg",
-        "total_score": 1.88571441388539,
-        "children": [
-          {
-            "name": "OpenGHG",
-            "kind": "project",
-            "value": 1,
-            "url": "https://github.com/openghg/openghg",
-            "category": "Emissions",
-            "sub_category": "Emission Observation and Modeling",
-            "total_score_combined": 1.2455027571706319
-          },
-          {
-            "name": "OpenGHG Inversions",
-            "kind": "project",
-            "value": 1,
-            "url": "https://github.com/openghg/openghg_inversions",
-            "category": "Emissions",
-            "sub_category": "Emission Observation and Modeling",
-            "total_score_combined": 0.6402116567147582
-          }
-        ]
-      },
-      {
         "name": "EnergySystemsModellingLab",
         "kind": "organization",
         "value": 2,
@@ -18029,6 +18002,33 @@
             "category": "Energy Systems",
             "sub_category": "Energy System Modeling Frameworks",
             "total_score_combined": 0.8357207646108383
+          }
+        ]
+      },
+      {
+        "name": "OpenGHG",
+        "kind": "organization",
+        "value": 2,
+        "url": "https://github.com/openghg",
+        "total_score": 1.8785059084000615,
+        "children": [
+          {
+            "name": "OpenGHG",
+            "kind": "project",
+            "value": 1,
+            "url": "https://github.com/openghg/openghg",
+            "category": "Emissions",
+            "sub_category": "Emission Observation and Modeling",
+            "total_score_combined": 1.2382942516853033
+          },
+          {
+            "name": "OpenGHG Inversions",
+            "kind": "project",
+            "value": 1,
+            "url": "https://github.com/openghg/openghg_inversions",
+            "category": "Emissions",
+            "sub_category": "Emission Observation and Modeling",
+            "total_score_combined": 0.6402116567147582
           }
         ]
       },
@@ -18172,7 +18172,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/Parcels-code",
-        "total_score": 1.783259281566345,
+        "total_score": 1.7838036922756393,
         "children": [
           {
             "name": "parcels",
@@ -18181,7 +18181,7 @@
             "url": "https://github.com/parcels-code/parcels",
             "category": "Hydrosphere",
             "sub_category": "Waves and Currents",
-            "total_score_combined": 1.365343269719841
+            "total_score_combined": 1.3658876804291356
           },
           {
             "name": "plasticparcels",
@@ -18253,7 +18253,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/UW-Hydro",
-        "total_score": 1.743344157183397,
+        "total_score": 1.743346437118113,
         "children": [
           {
             "name": "VIC",
@@ -18271,7 +18271,7 @@
             "url": "https://github.com/UW-Hydro/MetSim",
             "category": "Climate Change",
             "sub_category": "Earth and Climate Modeling",
-            "total_score_combined": 0.8705929195355225
+            "total_score_combined": 0.8705951994702386
           }
         ]
       },
@@ -18280,7 +18280,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/ecoverseR",
-        "total_score": 1.7431685805790489,
+        "total_score": 1.7426738322224342,
         "children": [
           {
             "name": "unmarked",
@@ -18298,7 +18298,7 @@
             "url": "https://github.com/ecoverseR/spOccupancy",
             "category": "Biosphere",
             "sub_category": "Species Distribution Modeling",
-            "total_score_combined": 0.47673992733595605
+            "total_score_combined": 0.47624517897934143
           }
         ]
       },
@@ -18415,7 +18415,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/IAMconsortium",
-        "total_score": 1.7075521456905165,
+        "total_score": 1.707628818160485,
         "children": [
           {
             "name": "pyam",
@@ -18424,7 +18424,7 @@
             "url": "https://github.com/iamconsortium/pyam",
             "category": "Climate Change",
             "sub_category": "Integrated Assessment and Climate Policy",
-            "total_score_combined": 1.076167026294495
+            "total_score_combined": 1.0762436987644635
           },
           {
             "name": "nomenclature",
@@ -18442,7 +18442,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/openair-project",
-        "total_score": 1.6977057766100878,
+        "total_score": 1.6974826187180745,
         "children": [
           {
             "name": "openair",
@@ -18451,7 +18451,7 @@
             "url": "https://github.com/openair-project/openair",
             "category": "Natural Resources",
             "sub_category": "Air Quality",
-            "total_score_combined": 1.1896733017626775
+            "total_score_combined": 1.1896907979771885
           },
           {
             "name": "openairmaps",
@@ -18460,7 +18460,7 @@
             "url": "https://github.com/openair-project/openairmaps",
             "category": "Natural Resources",
             "sub_category": "Air Quality",
-            "total_score_combined": 0.5080324748474103
+            "total_score_combined": 0.5077918207408859
           }
         ]
       },
@@ -18523,7 +18523,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/UMR-CNRM",
-        "total_score": 1.6593190683925305,
+        "total_score": 1.6588760480439773,
         "children": [
           {
             "name": "Snowtools",
@@ -18532,7 +18532,7 @@
             "url": "https://github.com/umr-cnrm/snowtools",
             "category": "Cryosphere",
             "sub_category": "Snow and Permafrost",
-            "total_score_combined": 1.064070168190734
+            "total_score_combined": 1.0636271478421808
           },
           {
             "name": "EPyGrAM",
@@ -19333,7 +19333,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/openaq",
-        "total_score": 1.3878714423550293,
+        "total_score": 1.387953699490836,
         "children": [
           {
             "name": "OpenAQ Data Ingest Pipeline",
@@ -19351,7 +19351,7 @@
             "url": "https://github.com/openaq/openaq-api",
             "category": "Natural Resources",
             "sub_category": "Air Quality",
-            "total_score_combined": 0.576397621897927
+            "total_score_combined": 0.5764798790337335
           }
         ]
       },
@@ -19522,7 +19522,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/meteostat",
-        "total_score": 1.3226436697887287,
+        "total_score": 1.3222657152403712,
         "children": [
           {
             "name": "Meteostat Python",
@@ -19531,7 +19531,7 @@
             "url": "https://github.com/meteostat/meteostat",
             "category": "Climate Change",
             "sub_category": "Climate Data Access and Visualization",
-            "total_score_combined": 0.7850537490131593
+            "total_score_combined": 0.7846757944648017
           },
           {
             "name": "Weather Stations",
@@ -19684,7 +19684,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/EMODnet",
-        "total_score": 1.2858444813755043,
+        "total_score": 1.2862068900574724,
         "children": [
           {
             "name": "EMODnetWFS",
@@ -19693,7 +19693,7 @@
             "url": "https://github.com/EMODnet/emodnet.wfs",
             "category": "Hydrosphere",
             "sub_category": "Ocean and Hydrology Data Access",
-            "total_score_combined": 0.7318134737664296
+            "total_score_combined": 0.7321758824483977
           },
           {
             "name": "EMODnetWCS",
@@ -20494,7 +20494,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/UMEP-dev",
-        "total_score": 0.9970111332600954,
+        "total_score": 0.9938194984799886,
         "children": [
           {
             "name": "SUEWS",
@@ -20503,7 +20503,7 @@
             "url": "https://github.com/UMEP-dev/SUEWS",
             "category": "Climate Change",
             "sub_category": "Earth and Climate Modeling",
-            "total_score_combined": 0.5807324896717636
+            "total_score_combined": 0.5775408548916569
           },
           {
             "name": "Urban Multi-scale Environmental Predictor",
