@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:48:51.897229+00:00",
+  "generated_at": "2026-11-30T16:42:40.139927+00:00",
   "subcategories": [
     {
       "sub_category": "Energy System Modeling Frameworks",
@@ -5001,13 +5001,19 @@
     },
     {
       "sub_category": "Energy Data Accessibility and Integration",
-      "organization_count": 30,
+      "organization_count": 31,
       "organizations": [
         {
           "organization_name": "Catalyst Cooperative",
           "organization_url": "https://github.com/catalyst-cooperative",
           "location_country": "USA",
           "form_of_organization": "for-profit"
+        },
+        {
+          "organization_name": "Chair of Renewable and Sustainable Energy Systems",
+          "organization_url": "https://github.com/tum-ens",
+          "location_country": "Germany",
+          "form_of_organization": "academia"
         },
         {
           "organization_name": "EnAccess Foundation",
@@ -5941,9 +5947,9 @@
         },
         {
           "organization_name": "Natural Solutions",
-          "organization_url": "https://github.com/naturalsolutions",
-          "location_country": "Global",
-          "form_of_organization": "for-profit"
+          "organization_url": "https://gitlab.com/natural-solutions",
+          "location_country": "",
+          "form_of_organization": ""
         },
         {
           "organization_name": "OBIS",
@@ -7010,6 +7016,132 @@
       ]
     },
     {
+      "sub_category": "Ocean Models",
+      "organization_count": 20,
+      "organizations": [
+        {
+          "organization_name": "Clawpack Repositories",
+          "organization_url": "https://github.com/clawpack",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "Climate Modeling Alliance",
+          "organization_url": "https://github.com/CliMA",
+          "location_country": "USA",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "ESMG",
+          "organization_url": "https://github.com/ESMG",
+          "location_country": "Canada",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "GOTM",
+          "organization_url": "https://github.com/gotm-model",
+          "location_country": "Germany",
+          "form_of_organization": "government agency"
+        },
+        {
+          "organization_name": "HYCOM.org",
+          "organization_url": "https://github.com/HYCOM",
+          "location_country": "USA",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "MEOM Research Group",
+          "organization_url": "https://github.com/meom-group",
+          "location_country": "France",
+          "form_of_organization": "collaboration"
+        },
+        {
+          "organization_name": "MITgcm",
+          "organization_url": "https://github.com/MITgcm",
+          "location_country": "USA",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "MOHID Water Modelling System",
+          "organization_url": "https://github.com/Mohid-Water-Modelling-System",
+          "location_country": "Portugal",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "Modular Ocean Model (Community Supported Version)",
+          "organization_url": "https://github.com/mom-ocean",
+          "location_country": "Global",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "NOAA - Geophysical Fluid Dynamics Laboratory",
+          "organization_url": "https://github.com/NOAA-GFDL",
+          "location_country": "USA",
+          "form_of_organization": "government agency"
+        },
+        {
+          "organization_name": "NSF National Center for Atmospheric Research",
+          "organization_url": "https://github.com/NCAR",
+          "location_country": "USA",
+          "form_of_organization": "government agency"
+        },
+        {
+          "organization_name": "Norwegian Earth System Modeling hub",
+          "organization_url": "https://github.com/NorESMhub",
+          "location_country": "Norway",
+          "form_of_organization": "collaboration"
+        },
+        {
+          "organization_name": "Regional Ocean Modeling System (ROMS)",
+          "organization_url": "https://github.com/myroms",
+          "location_country": "Global",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "SalishSeaCast",
+          "organization_url": "https://github.com/SalishSeaCast",
+          "location_country": "Canada",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "Shom",
+          "organization_url": "https://github.com/shom-fr",
+          "location_country": "France",
+          "form_of_organization": "government agency"
+        },
+        {
+          "organization_name": "TeamOcean",
+          "organization_url": "https://github.com/team-ocean",
+          "location_country": "Denmark",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "U.S. Environmental Protection Agency",
+          "organization_url": "https://github.com/USEPA",
+          "location_country": "USA",
+          "form_of_organization": "government agency"
+        },
+        {
+          "organization_name": "croco-ocean",
+          "organization_url": "https://gitlab.inria.fr/croco-ocean",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "fabm-model",
+          "organization_url": "https://github.com/fabm-model",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "xoceanmodel",
+          "organization_url": "https://github.com/xoceanmodel",
+          "location_country": "Global",
+          "form_of_organization": "community"
+        }
+      ]
+    },
+    {
       "sub_category": "Plants and Vegetation",
       "organization_count": 20,
       "organizations": [
@@ -7195,9 +7327,9 @@
         },
         {
           "organization_name": "Natural Solutions",
-          "organization_url": "https://github.com/naturalsolutions",
-          "location_country": "Global",
-          "form_of_organization": "for-profit"
+          "organization_url": "https://gitlab.com/natural-solutions",
+          "location_country": "",
+          "form_of_organization": ""
         },
         {
           "organization_name": "PADAS",
@@ -7618,126 +7750,6 @@
           "organization_url": "https://github.com/ecoinvent",
           "location_country": "Switzerland",
           "form_of_organization": "for-profit"
-        }
-      ]
-    },
-    {
-      "sub_category": "Ocean Models",
-      "organization_count": 19,
-      "organizations": [
-        {
-          "organization_name": "Clawpack Repositories",
-          "organization_url": "https://github.com/clawpack",
-          "location_country": "",
-          "form_of_organization": ""
-        },
-        {
-          "organization_name": "Climate Modeling Alliance",
-          "organization_url": "https://github.com/CliMA",
-          "location_country": "USA",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "ESMG",
-          "organization_url": "https://github.com/ESMG",
-          "location_country": "Canada",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "GOTM",
-          "organization_url": "https://github.com/gotm-model",
-          "location_country": "Germany",
-          "form_of_organization": "government agency"
-        },
-        {
-          "organization_name": "HYCOM.org",
-          "organization_url": "https://github.com/HYCOM",
-          "location_country": "USA",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "MEOM Research Group",
-          "organization_url": "https://github.com/meom-group",
-          "location_country": "France",
-          "form_of_organization": "collaboration"
-        },
-        {
-          "organization_name": "MITgcm",
-          "organization_url": "https://github.com/MITgcm",
-          "location_country": "USA",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "MOHID Water Modelling System",
-          "organization_url": "https://github.com/Mohid-Water-Modelling-System",
-          "location_country": "Portugal",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "Modular Ocean Model (Community Supported Version)",
-          "organization_url": "https://github.com/mom-ocean",
-          "location_country": "Global",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "NOAA - Geophysical Fluid Dynamics Laboratory",
-          "organization_url": "https://github.com/NOAA-GFDL",
-          "location_country": "USA",
-          "form_of_organization": "government agency"
-        },
-        {
-          "organization_name": "NSF National Center for Atmospheric Research",
-          "organization_url": "https://github.com/NCAR",
-          "location_country": "USA",
-          "form_of_organization": "government agency"
-        },
-        {
-          "organization_name": "Norwegian Earth System Modeling hub",
-          "organization_url": "https://github.com/NorESMhub",
-          "location_country": "Norway",
-          "form_of_organization": "collaboration"
-        },
-        {
-          "organization_name": "Regional Ocean Modeling System (ROMS)",
-          "organization_url": "https://github.com/myroms",
-          "location_country": "Global",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "SalishSeaCast",
-          "organization_url": "https://github.com/SalishSeaCast",
-          "location_country": "Canada",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "Shom",
-          "organization_url": "https://github.com/shom-fr",
-          "location_country": "France",
-          "form_of_organization": "government agency"
-        },
-        {
-          "organization_name": "TeamOcean",
-          "organization_url": "https://github.com/team-ocean",
-          "location_country": "Denmark",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "U.S. Environmental Protection Agency",
-          "organization_url": "https://github.com/USEPA",
-          "location_country": "USA",
-          "form_of_organization": "government agency"
-        },
-        {
-          "organization_name": "croco-ocean",
-          "organization_url": "https://gitlab.inria.fr/croco-ocean",
-          "location_country": "",
-          "form_of_organization": ""
-        },
-        {
-          "organization_name": "xoceanmodel",
-          "organization_url": "https://github.com/xoceanmodel",
-          "location_country": "Global",
-          "form_of_organization": "community"
         }
       ]
     },
@@ -16046,13 +16058,19 @@
       {
         "name": "Energy Data Accessibility and Integration",
         "kind": "sub_category",
-        "value": 30,
+        "value": 31,
         "children": [
           {
             "name": "Catalyst Cooperative",
             "kind": "organization",
             "value": 1,
             "url": "https://github.com/catalyst-cooperative"
+          },
+          {
+            "name": "Chair of Renewable and Sustainable Energy Systems",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/tum-ens"
           },
           {
             "name": "EnAccess Foundation",
@@ -16993,7 +17011,7 @@
             "name": "Natural Solutions",
             "kind": "organization",
             "value": 1,
-            "url": "https://github.com/naturalsolutions"
+            "url": "https://gitlab.com/natural-solutions"
           },
           {
             "name": "OBIS",
@@ -18067,6 +18085,133 @@
         ]
       },
       {
+        "name": "Ocean Models",
+        "kind": "sub_category",
+        "value": 20,
+        "children": [
+          {
+            "name": "Clawpack Repositories",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/clawpack"
+          },
+          {
+            "name": "Climate Modeling Alliance",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/CliMA"
+          },
+          {
+            "name": "ESMG",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/ESMG"
+          },
+          {
+            "name": "GOTM",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/gotm-model"
+          },
+          {
+            "name": "HYCOM.org",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/HYCOM"
+          },
+          {
+            "name": "MEOM Research Group",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/meom-group"
+          },
+          {
+            "name": "MITgcm",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/MITgcm"
+          },
+          {
+            "name": "MOHID Water Modelling System",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/Mohid-Water-Modelling-System"
+          },
+          {
+            "name": "Modular Ocean Model (Community Supported Version)",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/mom-ocean"
+          },
+          {
+            "name": "NOAA - Geophysical Fluid Dynamics Laboratory",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/NOAA-GFDL"
+          },
+          {
+            "name": "NSF National Center for Atmospheric Research",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/NCAR"
+          },
+          {
+            "name": "Norwegian Earth System Modeling hub",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/NorESMhub"
+          },
+          {
+            "name": "Regional Ocean Modeling System (ROMS)",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/myroms"
+          },
+          {
+            "name": "SalishSeaCast",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/SalishSeaCast"
+          },
+          {
+            "name": "Shom",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/shom-fr"
+          },
+          {
+            "name": "TeamOcean",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/team-ocean"
+          },
+          {
+            "name": "U.S. Environmental Protection Agency",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/USEPA"
+          },
+          {
+            "name": "croco-ocean",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://gitlab.inria.fr/croco-ocean"
+          },
+          {
+            "name": "fabm-model",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/fabm-model"
+          },
+          {
+            "name": "xoceanmodel",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/xoceanmodel"
+          }
+        ]
+      },
+      {
         "name": "Plants and Vegetation",
         "kind": "sub_category",
         "value": 20,
@@ -18256,7 +18401,7 @@
             "name": "Natural Solutions",
             "kind": "organization",
             "value": 1,
-            "url": "https://github.com/naturalsolutions"
+            "url": "https://gitlab.com/natural-solutions"
           },
           {
             "name": "PADAS",
@@ -18680,127 +18825,6 @@
             "kind": "organization",
             "value": 1,
             "url": "https://github.com/ecoinvent"
-          }
-        ]
-      },
-      {
-        "name": "Ocean Models",
-        "kind": "sub_category",
-        "value": 19,
-        "children": [
-          {
-            "name": "Clawpack Repositories",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/clawpack"
-          },
-          {
-            "name": "Climate Modeling Alliance",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/CliMA"
-          },
-          {
-            "name": "ESMG",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/ESMG"
-          },
-          {
-            "name": "GOTM",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/gotm-model"
-          },
-          {
-            "name": "HYCOM.org",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/HYCOM"
-          },
-          {
-            "name": "MEOM Research Group",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/meom-group"
-          },
-          {
-            "name": "MITgcm",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/MITgcm"
-          },
-          {
-            "name": "MOHID Water Modelling System",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/Mohid-Water-Modelling-System"
-          },
-          {
-            "name": "Modular Ocean Model (Community Supported Version)",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/mom-ocean"
-          },
-          {
-            "name": "NOAA - Geophysical Fluid Dynamics Laboratory",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/NOAA-GFDL"
-          },
-          {
-            "name": "NSF National Center for Atmospheric Research",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/NCAR"
-          },
-          {
-            "name": "Norwegian Earth System Modeling hub",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/NorESMhub"
-          },
-          {
-            "name": "Regional Ocean Modeling System (ROMS)",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/myroms"
-          },
-          {
-            "name": "SalishSeaCast",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/SalishSeaCast"
-          },
-          {
-            "name": "Shom",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/shom-fr"
-          },
-          {
-            "name": "TeamOcean",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/team-ocean"
-          },
-          {
-            "name": "U.S. Environmental Protection Agency",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/USEPA"
-          },
-          {
-            "name": "croco-ocean",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://gitlab.inria.fr/croco-ocean"
-          },
-          {
-            "name": "xoceanmodel",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/xoceanmodel"
           }
         ]
       },
