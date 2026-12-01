@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-30T16:42:40.139927+00:00",
+  "generated_at": "2026-12-01T23:37:36.392662+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1919
+      "count": 1917
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 789
+      "count": 791
     }
   ],
   "fields": {
@@ -29,11 +29,11 @@
     "contributing_guide": [
       {
         "label": "False",
-        "count": 1723
+        "count": 1722
       },
       {
         "label": "True",
-        "count": 901
+        "count": 902
       },
       {
         "label": "Unknown",
@@ -165,7 +165,7 @@
       },
       {
         "label": "C++",
-        "count": 113
+        "count": 114
       },
       {
         "label": "HTML",
@@ -252,28 +252,24 @@
         "count": 5
       },
       {
-        "label": "CSS",
-        "count": 4
-      },
-      {
         "label": "Scala",
         "count": 4
       },
       {
-        "label": "Swift",
-        "count": 3
+        "label": "CSS",
+        "count": 4
       },
       {
         "label": "Groovy",
         "count": 3
       },
       {
-        "label": "SCSS",
+        "label": "Swift",
         "count": 3
       },
       {
-        "label": "Perl",
-        "count": 2
+        "label": "SCSS",
+        "count": 3
       },
       {
         "label": "NCL",
@@ -296,15 +292,11 @@
         "count": 2
       },
       {
-        "label": "TSQL",
-        "count": 1
+        "label": "Perl",
+        "count": 2
       },
       {
         "label": "Haml",
-        "count": 1
-      },
-      {
-        "label": "Fluent",
         "count": 1
       },
       {
@@ -312,19 +304,23 @@
         "count": 1
       },
       {
+        "label": "Fluent",
+        "count": 1
+      },
+      {
         "label": "Standard ML",
         "count": 1
       },
       {
-        "label": "CMake",
+        "label": "F#",
+        "count": 1
+      },
+      {
+        "label": "TSQL",
         "count": 1
       },
       {
         "label": "Smalltalk",
-        "count": 1
-      },
-      {
-        "label": "F#",
         "count": 1
       },
       {
@@ -411,11 +407,11 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7208
+        "count": 7212
       },
       {
         "label": "pypi",
-        "count": 3293
+        "count": 3292
       },
       {
         "label": "Unknown",
@@ -423,7 +419,7 @@
       },
       {
         "label": "docker",
-        "count": 1574
+        "count": 1576
       },
       {
         "label": "npm",
@@ -431,11 +427,11 @@
       },
       {
         "label": "maven",
-        "count": 720
+        "count": 673
       },
       {
         "label": "cran",
-        "count": 500
+        "count": 502
       },
       {
         "label": "nuget",
@@ -451,7 +447,7 @@
       },
       {
         "label": "cargo",
-        "count": 281
+        "count": 283
       },
       {
         "label": "packagist",
@@ -459,7 +455,7 @@
       },
       {
         "label": "rpm",
-        "count": 118
+        "count": 119
       },
       {
         "label": "rubygems",
@@ -483,7 +479,7 @@
       },
       {
         "label": "nix",
-        "count": 20
+        "count": 22
       },
       {
         "label": "cocoapods",

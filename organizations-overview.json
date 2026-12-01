@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:42:40.139927+00:00",
+  "generated_at": "2026-12-01T23:37:36.392662+00:00",
   "countries": [
     {
       "iso_alpha": "USA",
@@ -9210,7 +9210,7 @@
       "total_listed_projects_in_organization": 1
     },
     {
-      "organization_name": "SEAPATH - (S)oftware (E)nabled (A)utomation (P)latform and (A)rtifacts (TH)erein",
+      "organization_name": "SEAPATH - (S)ecure (E)dge (A)utomation (P)latform (A)nd (T)rusted (H)ypervisor",
       "organization_url": "https://github.com/seapath",
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/70589345?v=4",
