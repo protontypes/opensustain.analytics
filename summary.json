@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-01T23:37:36.392662+00:00",
-  "as_of": "2026-12-01T23:37:36.392621+00:00",
+  "generated_at": "2026-12-03T04:44:51.665425+00:00",
+  "as_of": "2026-12-03T04:44:51.665375+00:00",
   "totals": {
     "projects": 2708,
-    "active_projects": 1917,
-    "organizations": 1362,
-    "contributors": 55875
+    "active_projects": 1915,
+    "organizations": 1363,
+    "contributors": 55911
   },
   "medians": {
-    "project_age_years": 6.78,
+    "project_age_years": 6.79,
     "stars": 44,
-    "dds": 0.382,
+    "dds": 0.383,
     "contributors": 10.0,
-    "total_commits": 561.0
+    "total_commits": 562.0
   },
   "source": {
     "projects_rows": 2708,
-    "organizations_rows": 1362
+    "organizations_rows": 1363
   }
 }

@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01T23:37:36.392662+00:00",
+  "generated_at": "2026-12-03T04:44:51.665425+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1917
+      "count": 1915
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 791
+      "count": 793
     }
   ],
   "fields": {
@@ -149,7 +149,7 @@
     "language": [
       {
         "label": "Python",
-        "count": 987
+        "count": 986
       },
       {
         "label": "R",
@@ -185,7 +185,7 @@
       },
       {
         "label": "JavaScript",
-        "count": 76
+        "count": 77
       },
       {
         "label": "Java",
@@ -407,11 +407,11 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7212
+        "count": 7222
       },
       {
         "label": "pypi",
-        "count": 3292
+        "count": 3306
       },
       {
         "label": "Unknown",
@@ -419,11 +419,11 @@
       },
       {
         "label": "docker",
-        "count": 1576
+        "count": 1577
       },
       {
         "label": "npm",
-        "count": 1490
+        "count": 1505
       },
       {
         "label": "maven",
@@ -443,7 +443,7 @@
       },
       {
         "label": "conda",
-        "count": 332
+        "count": 334
       },
       {
         "label": "cargo",

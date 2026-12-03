@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:37:36.392662+00:00",
+  "generated_at": "2026-12-03T04:44:51.665425+00:00",
   "subcategories": [
     {
       "sub_category": "Energy System Modeling Frameworks",
@@ -2186,6 +2186,300 @@
       ]
     },
     {
+      "sub_category": "Buildings and Heating",
+      "organization_count": 48,
+      "organizations": [
+        {
+          "organization_name": "Architecture and Building Systems",
+          "organization_url": "https://github.com/architecture-building-systems",
+          "location_country": "Switzerland",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "Arup",
+          "organization_url": "https://github.com/arup-group",
+          "location_country": "Global",
+          "form_of_organization": "for-profit"
+        },
+        {
+          "organization_name": "BETALAB",
+          "organization_url": "https://github.com/BETALAB-team",
+          "location_country": "Italy",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "Berkeley Lab - Modeling & Simulation",
+          "organization_url": "https://github.com/lbl-srg",
+          "location_country": "USA",
+          "form_of_organization": "government agency"
+        },
+        {
+          "organization_name": "Big Ladder Software",
+          "organization_url": "https://github.com/bigladder",
+          "location_country": "USA",
+          "form_of_organization": "for-profit"
+        },
+        {
+          "organization_name": "Brick Schema",
+          "organization_url": "https://github.com/BrickSchema",
+          "location_country": "Global",
+          "form_of_organization": "collaboration"
+        },
+        {
+          "organization_name": "Building and Urban Data Science (BUDS) Group",
+          "organization_url": "https://github.com/buds-lab",
+          "location_country": "Singapore",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "CEA-Liten",
+          "organization_url": "https://github.com/CEA-Liten",
+          "location_country": "France",
+          "form_of_organization": "government agency"
+        },
+        {
+          "organization_name": "Center for the Built Environment",
+          "organization_url": "https://github.com/CenterForTheBuiltEnvironment",
+          "location_country": "USA",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "Climate Cooperative",
+          "organization_url": "https://github.com/climate-cooperative",
+          "location_country": "USA",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "Code for Boston",
+          "organization_url": "https://github.com/codeforboston",
+          "location_country": "USA",
+          "form_of_organization": "non-profit"
+        },
+        {
+          "organization_name": "DSMR-reader",
+          "organization_url": "https://github.com/dsmrreader",
+          "location_country": "Netherlands",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "EDF-Lab",
+          "organization_url": "https://github.com/EDF-Lab",
+          "location_country": "France",
+          "form_of_organization": "for-profit"
+        },
+        {
+          "organization_name": "Energy Efficient Buildings @EURAC",
+          "organization_url": "https://github.com/EURAC-EEBgroup",
+          "location_country": "Italy",
+          "form_of_organization": "for-profit"
+        },
+        {
+          "organization_name": "European Centre for Medium-Range Weather Forecasts",
+          "organization_url": "https://github.com/ecmwf",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "Forschungszentrum Jülich - Jülich Systems Analysis (ICE-2)",
+          "organization_url": "https://github.com/FZJ-IEK3-VSA",
+          "location_country": "Germany",
+          "form_of_organization": "government agency"
+        },
+        {
+          "organization_name": "GridWorks",
+          "organization_url": "https://github.com/thegridelectric",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "HIT2GAP",
+          "organization_url": "https://github.com/HIT2GAP-EU-PROJECT",
+          "location_country": "France",
+          "form_of_organization": "for-profit"
+        },
+        {
+          "organization_name": "Hoare Lea",
+          "organization_url": "https://github.com/HoareLea",
+          "location_country": "UK",
+          "form_of_organization": "for-profit"
+        },
+        {
+          "organization_name": "HotMaps",
+          "organization_url": "https://github.com/HotMaps",
+          "location_country": "Global",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "IBPSA",
+          "organization_url": "https://github.com/ibpsa",
+          "location_country": "Global",
+          "form_of_organization": "collaboration"
+        },
+        {
+          "organization_name": "Institut Wohnen und Umwelt GmbH",
+          "organization_url": "https://github.com/IWUGERMANY",
+          "location_country": "Germany",
+          "form_of_organization": "government agency"
+        },
+        {
+          "organization_name": "LBNL Energy Technologies Area",
+          "organization_url": "https://github.com/LBNL-ETA",
+          "location_country": "USA",
+          "form_of_organization": "government agency"
+        },
+        {
+          "organization_name": "LBNL-JCI-ICF",
+          "organization_url": "https://github.com/LBNL-JCI-ICF",
+          "location_country": "USA",
+          "form_of_organization": "collaboration"
+        },
+        {
+          "organization_name": "Meirim",
+          "organization_url": "https://github.com/meirim-org",
+          "location_country": "Israel",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "Meta Research",
+          "organization_url": "https://github.com/facebookresearch",
+          "location_country": "USA",
+          "form_of_organization": "for-profit"
+        },
+        {
+          "organization_name": "MyEMS",
+          "organization_url": "https://github.com/MyEMS",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "National Laboratory of the Rockies",
+          "organization_url": "https://github.com/NatLabRockies",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "OpenEnergyMonitor",
+          "organization_url": "https://github.com/openenergymonitor",
+          "location_country": "UK",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "OpenIDEAS",
+          "organization_url": "https://github.com/open-ideas",
+          "location_country": "Global",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "OpenStudio Coalition",
+          "organization_url": "https://github.com/openstudiocoalition",
+          "location_country": "USA",
+          "form_of_organization": "government agency"
+        },
+        {
+          "organization_name": "Pacific Northwest National Laboratory (Public)",
+          "organization_url": "https://github.com/pnnl",
+          "location_country": "USA",
+          "form_of_organization": "government agency"
+        },
+        {
+          "organization_name": "People Powered Retrofit (PPR)",
+          "organization_url": "https://gitlab.com/retrofitcoop",
+          "location_country": "UK",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "Polito Edyce-Prelude",
+          "organization_url": "https://gitlab.com/polito-edyce-prelude",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "RWTH Aachen University - E.ON Energy Research Center - Institute for Energy Efficient Buildings and Indoor Climate",
+          "organization_url": "https://github.com/RWTH-EBC",
+          "location_country": "Germany",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "Scout",
+          "organization_url": "https://github.com/scout-bto",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "Standard Energy Efficiency Data Platform™",
+          "organization_url": "https://github.com/SEED-platform",
+          "location_country": "USA",
+          "form_of_organization": "government agency"
+        },
+        {
+          "organization_name": "TEB-model",
+          "organization_url": "https://github.com/TEB-model",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "UGR-SAIL",
+          "organization_url": "https://github.com/ugr-sail",
+          "location_country": "Spain",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "UMEP-dev",
+          "organization_url": "https://github.com/UMEP-dev",
+          "location_country": "Global",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "URBANopt",
+          "organization_url": "https://github.com/urbanopt",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "UdK-VPT",
+          "organization_url": "https://github.com/UdK-VPT",
+          "location_country": "Germany",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "energyincities",
+          "organization_url": "https://gitlab.com/energyincities",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "kW Labs",
+          "organization_url": "https://github.com/kW-Labs",
+          "location_country": "USA",
+          "form_of_organization": "for-profit"
+        },
+        {
+          "organization_name": "nilmtk",
+          "organization_url": "https://github.com/nilmtk",
+          "location_country": "Global",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "oemof community",
+          "organization_url": "https://github.com/oemof",
+          "location_country": "Germany",
+          "form_of_organization": "non-profit"
+        },
+        {
+          "organization_name": "pythermalcomfort",
+          "organization_url": "https://github.com/pythermalcomfort",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "volkszaehler.org project",
+          "organization_url": "https://github.com/volkszaehler",
+          "location_country": "Germany",
+          "form_of_organization": "community"
+        }
+      ]
+    },
+    {
       "sub_category": "Earth and Climate Modeling",
       "organization_count": 48,
       "organizations": [
@@ -2475,294 +2769,6 @@
           "organization_name": "uDALES",
           "organization_url": "https://github.com/uDALES",
           "location_country": "Netherlands",
-          "form_of_organization": "community"
-        }
-      ]
-    },
-    {
-      "sub_category": "Buildings and Heating",
-      "organization_count": 47,
-      "organizations": [
-        {
-          "organization_name": "Architecture and Building Systems",
-          "organization_url": "https://github.com/architecture-building-systems",
-          "location_country": "Switzerland",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "Arup",
-          "organization_url": "https://github.com/arup-group",
-          "location_country": "Global",
-          "form_of_organization": "for-profit"
-        },
-        {
-          "organization_name": "BETALAB",
-          "organization_url": "https://github.com/BETALAB-team",
-          "location_country": "Italy",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "Berkeley Lab - Modeling & Simulation",
-          "organization_url": "https://github.com/lbl-srg",
-          "location_country": "USA",
-          "form_of_organization": "government agency"
-        },
-        {
-          "organization_name": "Big Ladder Software",
-          "organization_url": "https://github.com/bigladder",
-          "location_country": "USA",
-          "form_of_organization": "for-profit"
-        },
-        {
-          "organization_name": "Brick Schema",
-          "organization_url": "https://github.com/BrickSchema",
-          "location_country": "Global",
-          "form_of_organization": "collaboration"
-        },
-        {
-          "organization_name": "Building and Urban Data Science (BUDS) Group",
-          "organization_url": "https://github.com/buds-lab",
-          "location_country": "Singapore",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "CEA-Liten",
-          "organization_url": "https://github.com/CEA-Liten",
-          "location_country": "France",
-          "form_of_organization": "government agency"
-        },
-        {
-          "organization_name": "Center for the Built Environment",
-          "organization_url": "https://github.com/CenterForTheBuiltEnvironment",
-          "location_country": "USA",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "Climate Cooperative",
-          "organization_url": "https://github.com/climate-cooperative",
-          "location_country": "USA",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "Code for Boston",
-          "organization_url": "https://github.com/codeforboston",
-          "location_country": "USA",
-          "form_of_organization": "non-profit"
-        },
-        {
-          "organization_name": "DSMR-reader",
-          "organization_url": "https://github.com/dsmrreader",
-          "location_country": "Netherlands",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "EDF-Lab",
-          "organization_url": "https://github.com/EDF-Lab",
-          "location_country": "France",
-          "form_of_organization": "for-profit"
-        },
-        {
-          "organization_name": "Energy Efficient Buildings @EURAC",
-          "organization_url": "https://github.com/EURAC-EEBgroup",
-          "location_country": "Italy",
-          "form_of_organization": "for-profit"
-        },
-        {
-          "organization_name": "European Centre for Medium-Range Weather Forecasts",
-          "organization_url": "https://github.com/ecmwf",
-          "location_country": "",
-          "form_of_organization": ""
-        },
-        {
-          "organization_name": "Forschungszentrum Jülich - Jülich Systems Analysis (ICE-2)",
-          "organization_url": "https://github.com/FZJ-IEK3-VSA",
-          "location_country": "Germany",
-          "form_of_organization": "government agency"
-        },
-        {
-          "organization_name": "GridWorks",
-          "organization_url": "https://github.com/thegridelectric",
-          "location_country": "",
-          "form_of_organization": ""
-        },
-        {
-          "organization_name": "HIT2GAP",
-          "organization_url": "https://github.com/HIT2GAP-EU-PROJECT",
-          "location_country": "France",
-          "form_of_organization": "for-profit"
-        },
-        {
-          "organization_name": "Hoare Lea",
-          "organization_url": "https://github.com/HoareLea",
-          "location_country": "UK",
-          "form_of_organization": "for-profit"
-        },
-        {
-          "organization_name": "HotMaps",
-          "organization_url": "https://github.com/HotMaps",
-          "location_country": "Global",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "IBPSA",
-          "organization_url": "https://github.com/ibpsa",
-          "location_country": "Global",
-          "form_of_organization": "collaboration"
-        },
-        {
-          "organization_name": "Institut Wohnen und Umwelt GmbH",
-          "organization_url": "https://github.com/IWUGERMANY",
-          "location_country": "Germany",
-          "form_of_organization": "government agency"
-        },
-        {
-          "organization_name": "LBNL Energy Technologies Area",
-          "organization_url": "https://github.com/LBNL-ETA",
-          "location_country": "USA",
-          "form_of_organization": "government agency"
-        },
-        {
-          "organization_name": "LBNL-JCI-ICF",
-          "organization_url": "https://github.com/LBNL-JCI-ICF",
-          "location_country": "USA",
-          "form_of_organization": "collaboration"
-        },
-        {
-          "organization_name": "Meirim",
-          "organization_url": "https://github.com/meirim-org",
-          "location_country": "Israel",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "Meta Research",
-          "organization_url": "https://github.com/facebookresearch",
-          "location_country": "USA",
-          "form_of_organization": "for-profit"
-        },
-        {
-          "organization_name": "MyEMS",
-          "organization_url": "https://github.com/MyEMS",
-          "location_country": "",
-          "form_of_organization": ""
-        },
-        {
-          "organization_name": "National Laboratory of the Rockies",
-          "organization_url": "https://github.com/NatLabRockies",
-          "location_country": "",
-          "form_of_organization": ""
-        },
-        {
-          "organization_name": "OpenEnergyMonitor",
-          "organization_url": "https://github.com/openenergymonitor",
-          "location_country": "UK",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "OpenIDEAS",
-          "organization_url": "https://github.com/open-ideas",
-          "location_country": "Global",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "OpenStudio Coalition",
-          "organization_url": "https://github.com/openstudiocoalition",
-          "location_country": "USA",
-          "form_of_organization": "government agency"
-        },
-        {
-          "organization_name": "Pacific Northwest National Laboratory (Public)",
-          "organization_url": "https://github.com/pnnl",
-          "location_country": "USA",
-          "form_of_organization": "government agency"
-        },
-        {
-          "organization_name": "People Powered Retrofit (PPR)",
-          "organization_url": "https://gitlab.com/retrofitcoop",
-          "location_country": "UK",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "RWTH Aachen University - E.ON Energy Research Center - Institute for Energy Efficient Buildings and Indoor Climate",
-          "organization_url": "https://github.com/RWTH-EBC",
-          "location_country": "Germany",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "Scout",
-          "organization_url": "https://github.com/scout-bto",
-          "location_country": "",
-          "form_of_organization": ""
-        },
-        {
-          "organization_name": "Standard Energy Efficiency Data Platform™",
-          "organization_url": "https://github.com/SEED-platform",
-          "location_country": "USA",
-          "form_of_organization": "government agency"
-        },
-        {
-          "organization_name": "TEB-model",
-          "organization_url": "https://github.com/TEB-model",
-          "location_country": "",
-          "form_of_organization": ""
-        },
-        {
-          "organization_name": "UGR-SAIL",
-          "organization_url": "https://github.com/ugr-sail",
-          "location_country": "Spain",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "UMEP-dev",
-          "organization_url": "https://github.com/UMEP-dev",
-          "location_country": "Global",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "URBANopt",
-          "organization_url": "https://github.com/urbanopt",
-          "location_country": "",
-          "form_of_organization": ""
-        },
-        {
-          "organization_name": "UdK-VPT",
-          "organization_url": "https://github.com/UdK-VPT",
-          "location_country": "Germany",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "energyincities",
-          "organization_url": "https://gitlab.com/energyincities",
-          "location_country": "",
-          "form_of_organization": ""
-        },
-        {
-          "organization_name": "kW Labs",
-          "organization_url": "https://github.com/kW-Labs",
-          "location_country": "USA",
-          "form_of_organization": "for-profit"
-        },
-        {
-          "organization_name": "nilmtk",
-          "organization_url": "https://github.com/nilmtk",
-          "location_country": "Global",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "oemof community",
-          "organization_url": "https://github.com/oemof",
-          "location_country": "Germany",
-          "form_of_organization": "non-profit"
-        },
-        {
-          "organization_name": "pythermalcomfort",
-          "organization_url": "https://github.com/pythermalcomfort",
-          "location_country": "",
-          "form_of_organization": ""
-        },
-        {
-          "organization_name": "volkszaehler.org project",
-          "organization_url": "https://github.com/volkszaehler",
-          "location_country": "Germany",
           "form_of_organization": "community"
         }
       ]
@@ -13231,6 +13237,301 @@
         ]
       },
       {
+        "name": "Buildings and Heating",
+        "kind": "sub_category",
+        "value": 48,
+        "children": [
+          {
+            "name": "Architecture and Building Systems",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/architecture-building-systems"
+          },
+          {
+            "name": "Arup",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/arup-group"
+          },
+          {
+            "name": "BETALAB",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/BETALAB-team"
+          },
+          {
+            "name": "Berkeley Lab - Modeling & Simulation",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/lbl-srg"
+          },
+          {
+            "name": "Big Ladder Software",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/bigladder"
+          },
+          {
+            "name": "Brick Schema",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/BrickSchema"
+          },
+          {
+            "name": "Building and Urban Data Science (BUDS) Group",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/buds-lab"
+          },
+          {
+            "name": "CEA-Liten",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/CEA-Liten"
+          },
+          {
+            "name": "Center for the Built Environment",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/CenterForTheBuiltEnvironment"
+          },
+          {
+            "name": "Climate Cooperative",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/climate-cooperative"
+          },
+          {
+            "name": "Code for Boston",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/codeforboston"
+          },
+          {
+            "name": "DSMR-reader",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/dsmrreader"
+          },
+          {
+            "name": "EDF-Lab",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/EDF-Lab"
+          },
+          {
+            "name": "Energy Efficient Buildings @EURAC",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/EURAC-EEBgroup"
+          },
+          {
+            "name": "European Centre for Medium-Range Weather Forecasts",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/ecmwf"
+          },
+          {
+            "name": "Forschungszentrum Jülich - Jülich Systems Analysis (ICE-2)",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/FZJ-IEK3-VSA"
+          },
+          {
+            "name": "GridWorks",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/thegridelectric"
+          },
+          {
+            "name": "HIT2GAP",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/HIT2GAP-EU-PROJECT"
+          },
+          {
+            "name": "Hoare Lea",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/HoareLea"
+          },
+          {
+            "name": "HotMaps",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/HotMaps"
+          },
+          {
+            "name": "IBPSA",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/ibpsa"
+          },
+          {
+            "name": "Institut Wohnen und Umwelt GmbH",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/IWUGERMANY"
+          },
+          {
+            "name": "LBNL Energy Technologies Area",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/LBNL-ETA"
+          },
+          {
+            "name": "LBNL-JCI-ICF",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/LBNL-JCI-ICF"
+          },
+          {
+            "name": "Meirim",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/meirim-org"
+          },
+          {
+            "name": "Meta Research",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/facebookresearch"
+          },
+          {
+            "name": "MyEMS",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/MyEMS"
+          },
+          {
+            "name": "National Laboratory of the Rockies",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/NatLabRockies"
+          },
+          {
+            "name": "OpenEnergyMonitor",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/openenergymonitor"
+          },
+          {
+            "name": "OpenIDEAS",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/open-ideas"
+          },
+          {
+            "name": "OpenStudio Coalition",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/openstudiocoalition"
+          },
+          {
+            "name": "Pacific Northwest National Laboratory (Public)",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/pnnl"
+          },
+          {
+            "name": "People Powered Retrofit (PPR)",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://gitlab.com/retrofitcoop"
+          },
+          {
+            "name": "Polito Edyce-Prelude",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://gitlab.com/polito-edyce-prelude"
+          },
+          {
+            "name": "RWTH Aachen University - E.ON Energy Research Center - Institute for Energy Efficient Buildings and Indoor Climate",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/RWTH-EBC"
+          },
+          {
+            "name": "Scout",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/scout-bto"
+          },
+          {
+            "name": "Standard Energy Efficiency Data Platform™",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/SEED-platform"
+          },
+          {
+            "name": "TEB-model",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/TEB-model"
+          },
+          {
+            "name": "UGR-SAIL",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/ugr-sail"
+          },
+          {
+            "name": "UMEP-dev",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/UMEP-dev"
+          },
+          {
+            "name": "URBANopt",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/urbanopt"
+          },
+          {
+            "name": "UdK-VPT",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/UdK-VPT"
+          },
+          {
+            "name": "energyincities",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://gitlab.com/energyincities"
+          },
+          {
+            "name": "kW Labs",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/kW-Labs"
+          },
+          {
+            "name": "nilmtk",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/nilmtk"
+          },
+          {
+            "name": "oemof community",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/oemof"
+          },
+          {
+            "name": "pythermalcomfort",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/pythermalcomfort"
+          },
+          {
+            "name": "volkszaehler.org project",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/volkszaehler"
+          }
+        ]
+      },
+      {
         "name": "Earth and Climate Modeling",
         "kind": "sub_category",
         "value": 48,
@@ -13522,295 +13823,6 @@
             "kind": "organization",
             "value": 1,
             "url": "https://github.com/uDALES"
-          }
-        ]
-      },
-      {
-        "name": "Buildings and Heating",
-        "kind": "sub_category",
-        "value": 47,
-        "children": [
-          {
-            "name": "Architecture and Building Systems",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/architecture-building-systems"
-          },
-          {
-            "name": "Arup",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/arup-group"
-          },
-          {
-            "name": "BETALAB",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/BETALAB-team"
-          },
-          {
-            "name": "Berkeley Lab - Modeling & Simulation",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/lbl-srg"
-          },
-          {
-            "name": "Big Ladder Software",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/bigladder"
-          },
-          {
-            "name": "Brick Schema",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/BrickSchema"
-          },
-          {
-            "name": "Building and Urban Data Science (BUDS) Group",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/buds-lab"
-          },
-          {
-            "name": "CEA-Liten",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/CEA-Liten"
-          },
-          {
-            "name": "Center for the Built Environment",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/CenterForTheBuiltEnvironment"
-          },
-          {
-            "name": "Climate Cooperative",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/climate-cooperative"
-          },
-          {
-            "name": "Code for Boston",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/codeforboston"
-          },
-          {
-            "name": "DSMR-reader",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/dsmrreader"
-          },
-          {
-            "name": "EDF-Lab",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/EDF-Lab"
-          },
-          {
-            "name": "Energy Efficient Buildings @EURAC",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/EURAC-EEBgroup"
-          },
-          {
-            "name": "European Centre for Medium-Range Weather Forecasts",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/ecmwf"
-          },
-          {
-            "name": "Forschungszentrum Jülich - Jülich Systems Analysis (ICE-2)",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/FZJ-IEK3-VSA"
-          },
-          {
-            "name": "GridWorks",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/thegridelectric"
-          },
-          {
-            "name": "HIT2GAP",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/HIT2GAP-EU-PROJECT"
-          },
-          {
-            "name": "Hoare Lea",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/HoareLea"
-          },
-          {
-            "name": "HotMaps",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/HotMaps"
-          },
-          {
-            "name": "IBPSA",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/ibpsa"
-          },
-          {
-            "name": "Institut Wohnen und Umwelt GmbH",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/IWUGERMANY"
-          },
-          {
-            "name": "LBNL Energy Technologies Area",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/LBNL-ETA"
-          },
-          {
-            "name": "LBNL-JCI-ICF",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/LBNL-JCI-ICF"
-          },
-          {
-            "name": "Meirim",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/meirim-org"
-          },
-          {
-            "name": "Meta Research",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/facebookresearch"
-          },
-          {
-            "name": "MyEMS",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/MyEMS"
-          },
-          {
-            "name": "National Laboratory of the Rockies",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/NatLabRockies"
-          },
-          {
-            "name": "OpenEnergyMonitor",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/openenergymonitor"
-          },
-          {
-            "name": "OpenIDEAS",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/open-ideas"
-          },
-          {
-            "name": "OpenStudio Coalition",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/openstudiocoalition"
-          },
-          {
-            "name": "Pacific Northwest National Laboratory (Public)",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/pnnl"
-          },
-          {
-            "name": "People Powered Retrofit (PPR)",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://gitlab.com/retrofitcoop"
-          },
-          {
-            "name": "RWTH Aachen University - E.ON Energy Research Center - Institute for Energy Efficient Buildings and Indoor Climate",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/RWTH-EBC"
-          },
-          {
-            "name": "Scout",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/scout-bto"
-          },
-          {
-            "name": "Standard Energy Efficiency Data Platform™",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/SEED-platform"
-          },
-          {
-            "name": "TEB-model",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/TEB-model"
-          },
-          {
-            "name": "UGR-SAIL",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/ugr-sail"
-          },
-          {
-            "name": "UMEP-dev",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/UMEP-dev"
-          },
-          {
-            "name": "URBANopt",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/urbanopt"
-          },
-          {
-            "name": "UdK-VPT",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/UdK-VPT"
-          },
-          {
-            "name": "energyincities",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://gitlab.com/energyincities"
-          },
-          {
-            "name": "kW Labs",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/kW-Labs"
-          },
-          {
-            "name": "nilmtk",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/nilmtk"
-          },
-          {
-            "name": "oemof community",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/oemof"
-          },
-          {
-            "name": "pythermalcomfort",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/pythermalcomfort"
-          },
-          {
-            "name": "volkszaehler.org project",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/volkszaehler"
           }
         ]
       },
