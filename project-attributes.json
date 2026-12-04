@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-03T04:44:51.665425+00:00",
+  "generated_at": "2026-12-04T05:49:30.181691+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1915
+      "count": 1913
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 793
+      "count": 795
     }
   ],
   "fields": {
@@ -47,7 +47,7 @@
       },
       {
         "label": "other",
-        "count": 506
+        "count": 505
       },
       {
         "label": "gpl-3.0",
@@ -55,7 +55,7 @@
       },
       {
         "label": "apache-2.0",
-        "count": 327
+        "count": 328
       },
       {
         "label": "Unknown",
@@ -407,11 +407,11 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7222
+        "count": 7221
       },
       {
         "label": "pypi",
-        "count": 3306
+        "count": 3324
       },
       {
         "label": "Unknown",
@@ -423,7 +423,7 @@
       },
       {
         "label": "npm",
-        "count": 1505
+        "count": 1507
       },
       {
         "label": "maven",
@@ -439,11 +439,11 @@
       },
       {
         "label": "julia",
-        "count": 340
+        "count": 344
       },
       {
         "label": "conda",
-        "count": 334
+        "count": 336
       },
       {
         "label": "cargo",
@@ -459,7 +459,7 @@
       },
       {
         "label": "rubygems",
-        "count": 110
+        "count": 112
       },
       {
         "label": "go",
