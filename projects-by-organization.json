@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:49:30.181691+00:00",
+  "generated_at": "2026-12-04T09:04:25.607978+00:00",
   "minimum_project_count": 2,
   "default_top_n": 150,
   "organizations": [
@@ -9,7 +9,7 @@
       "organization_description": "Tools and R Packages for Open Science",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/1200269?v=4",
       "project_count": 48,
-      "total_score": 30.703354865743833,
+      "total_score": 30.702712032409,
       "projects": [
         {
           "name": "rinat",
@@ -226,7 +226,7 @@
           "url": "https://github.com/ropensci/baRulho",
           "category": "Biosphere",
           "sub_category": "Bioacoustics and Acoustic Data Analysis",
-          "total_score_combined": 0.6152260333103466
+          "total_score_combined": 0.6145831999755164
         },
         {
           "name": "rsat",
@@ -355,14 +355,14 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/1906800?v=4",
       "project_count": 43,
-      "total_score": 36.11973217933197,
+      "total_score": 36.11958681768415,
       "projects": [
         {
           "name": "EnergyPlus",
           "url": "https://github.com/NatLabRockies/EnergyPlus",
           "category": "Consumption",
           "sub_category": "Buildings and Heating",
-          "total_score_combined": 1.8323215793665026
+          "total_score_combined": 1.8330151720194383
         },
         {
           "name": "H2Integrate",
@@ -397,7 +397,7 @@
           "url": "https://github.com/natlabrockies/floris",
           "category": "Renewable Energy",
           "sub_category": "Wind Energy",
-          "total_score_combined": 1.232816425515328
+          "total_score_combined": 1.2329028550033465
         },
         {
           "name": "ComStock",
@@ -460,7 +460,7 @@
           "url": "https://github.com/NatLabRockies/OpenStudio-HPXML",
           "category": "Consumption",
           "sub_category": "Buildings and Heating",
-          "total_score_combined": 0.9747868659697055
+          "total_score_combined": 0.9746496090110074
         },
         {
           "name": "resstock",
@@ -481,7 +481,7 @@
           "url": "https://github.com/NatLabRockies/ThermalNetwork",
           "category": "Renewable Energy",
           "sub_category": "Geothermal Energy",
-          "total_score_combined": 0.89989972889625
+          "total_score_combined": 0.8983259525653351
         },
         {
           "name": "InSPIRE",
@@ -495,7 +495,7 @@
           "url": "https://github.com/NatLabRockies/turbine-models",
           "category": "Renewable Energy",
           "sub_category": "Wind Energy",
-          "total_score_combined": 0.8558519536532381
+          "total_score_combined": 0.856555783484628
         },
         {
           "name": "REopt_API",
@@ -614,7 +614,7 @@
           "url": "https://github.com/NatLabRockies/OCHRE",
           "category": "Consumption",
           "sub_category": "Buildings and Heating",
-          "total_score_combined": 0.4487126558084626
+          "total_score_combined": 0.4487944754779111
         },
         {
           "name": "BiRD",
@@ -1947,7 +1947,7 @@
       "organization_description": "Non-profit that accelerates the energy transition with open data and open source software solutions.",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/131007753?v=4",
       "project_count": 8,
-      "total_score": 5.735180087779568,
+      "total_score": 5.735708092799251,
       "projects": [
         {
           "name": "PyPSA-Wal",
@@ -2003,7 +2003,7 @@
           "url": "https://github.com/open-energy-transition/earthpv",
           "category": "Renewable Energy",
           "sub_category": "Photovoltaics and Solar Energy",
-          "total_score_combined": 0.24212979872387388
+          "total_score_combined": 0.24265780374355606
         }
       ]
     },
@@ -2249,21 +2249,21 @@
       "organization_description": "The home of wind energy systems models developed, released, and maintained by the National Laboratory of the Rockies, formerly named NREL",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/5444272?v=4",
       "project_count": 6,
-      "total_score": 5.980333317353547,
+      "total_score": 5.983023277029699,
       "projects": [
         {
           "name": "WISDEM",
           "url": "https://github.com/nlrwindsystems/wisdem",
           "category": "Renewable Energy",
           "sub_category": "Wind Energy",
-          "total_score_combined": 1.4009549977098357
+          "total_score_combined": 1.4012228713989552
         },
         {
           "name": "ORBIT",
           "url": "https://github.com/nlrwindsystems/orbit",
           "category": "Renewable Energy",
           "sub_category": "Wind Energy",
-          "total_score_combined": 1.1572402726990536
+          "total_score_combined": 1.1581060872929703
         },
         {
           "name": "WEIS",
@@ -2284,14 +2284,14 @@
           "url": "https://github.com/nlrwindsystems/landbosse",
           "category": "Renewable Energy",
           "sub_category": "Wind Energy",
-          "total_score_combined": 0.852143349053026
+          "total_score_combined": 0.8529692560746485
         },
         {
           "name": "WOMBAT",
           "url": "https://github.com/nlrwindsystems/wombat",
           "category": "Renewable Energy",
           "sub_category": "Wind Energy",
-          "total_score_combined": 0.672503422593402
+          "total_score_combined": 0.6732337869648956
         }
       ]
     },
@@ -2644,14 +2644,14 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/8121773?v=4",
       "project_count": 5,
-      "total_score": 5.312811572279727,
+      "total_score": 5.310534530087877,
       "projects": [
         {
           "name": "TEASER",
           "url": "https://github.com/rwth-ebc/teaser",
           "category": "Consumption",
           "sub_category": "Buildings and Heating",
-          "total_score_combined": 1.3615522893693695
+          "total_score_combined": 1.35927524717752
         },
         {
           "name": "DistrictGenerator",
@@ -4336,14 +4336,14 @@
       "organization_description": "The AI toolkit for conservation",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/118534182?v=4",
       "project_count": 3,
-      "total_score": 2.718738661279671,
+      "total_score": 2.721775186352307,
       "projects": [
         {
           "name": "BirdNET-Analyzer",
           "url": "https://github.com/birdnet-team/birdnet-analyzer",
           "category": "Biosphere",
           "sub_category": "Avian Monitoring and Analysis",
-          "total_score_combined": 1.4778949963492825
+          "total_score_combined": 1.480931521421918
         },
         {
           "name": "birdnet",
@@ -6256,14 +6256,14 @@
       "organization_description": "Suite of open-source computational fluid dynamics and structural dynamics codes.",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/230028768?v=4",
       "project_count": 2,
-      "total_score": 2.2264950971216924,
+      "total_score": 2.2265818784088043,
       "projects": [
         {
           "name": "amr-wind",
           "url": "https://github.com/kynema/kynema-sgf",
           "category": "Renewable Energy",
           "sub_category": "Wind Energy",
-          "total_score_combined": 1.2407702835487422
+          "total_score_combined": 1.2408570648358541
         },
         {
           "name": "nalu-wind",
@@ -9836,7 +9836,7 @@
         "kind": "organization",
         "value": 48,
         "url": "https://github.com/ropensci",
-        "total_score": 30.703354865743833,
+        "total_score": 30.702712032409,
         "children": [
           {
             "name": "rinat",
@@ -10115,7 +10115,7 @@
             "url": "https://github.com/ropensci/baRulho",
             "category": "Biosphere",
             "sub_category": "Bioacoustics and Acoustic Data Analysis",
-            "total_score_combined": 0.6152260333103466
+            "total_score_combined": 0.6145831999755164
           },
           {
             "name": "rsat",
@@ -10277,7 +10277,7 @@
         "kind": "organization",
         "value": 43,
         "url": "https://github.com/NatLabRockies",
-        "total_score": 36.11973217933197,
+        "total_score": 36.11958681768415,
         "children": [
           {
             "name": "EnergyPlus",
@@ -10286,7 +10286,7 @@
             "url": "https://github.com/NatLabRockies/EnergyPlus",
             "category": "Consumption",
             "sub_category": "Buildings and Heating",
-            "total_score_combined": 1.8323215793665026
+            "total_score_combined": 1.8330151720194383
           },
           {
             "name": "H2Integrate",
@@ -10331,7 +10331,7 @@
             "url": "https://github.com/natlabrockies/floris",
             "category": "Renewable Energy",
             "sub_category": "Wind Energy",
-            "total_score_combined": 1.232816425515328
+            "total_score_combined": 1.2329028550033465
           },
           {
             "name": "ComStock",
@@ -10412,7 +10412,7 @@
             "url": "https://github.com/NatLabRockies/OpenStudio-HPXML",
             "category": "Consumption",
             "sub_category": "Buildings and Heating",
-            "total_score_combined": 0.9747868659697055
+            "total_score_combined": 0.9746496090110074
           },
           {
             "name": "resstock",
@@ -10439,7 +10439,7 @@
             "url": "https://github.com/NatLabRockies/ThermalNetwork",
             "category": "Renewable Energy",
             "sub_category": "Geothermal Energy",
-            "total_score_combined": 0.89989972889625
+            "total_score_combined": 0.8983259525653351
           },
           {
             "name": "InSPIRE",
@@ -10457,7 +10457,7 @@
             "url": "https://github.com/NatLabRockies/turbine-models",
             "category": "Renewable Energy",
             "sub_category": "Wind Energy",
-            "total_score_combined": 0.8558519536532381
+            "total_score_combined": 0.856555783484628
           },
           {
             "name": "REopt_API",
@@ -10610,7 +10610,7 @@
             "url": "https://github.com/NatLabRockies/OCHRE",
             "category": "Consumption",
             "sub_category": "Buildings and Heating",
-            "total_score_combined": 0.4487126558084626
+            "total_score_combined": 0.4487944754779111
           },
           {
             "name": "BiRD",
@@ -12266,7 +12266,7 @@
         "kind": "organization",
         "value": 8,
         "url": "https://github.com/open-energy-transition",
-        "total_score": 5.735180087779568,
+        "total_score": 5.735708092799251,
         "children": [
           {
             "name": "PyPSA-Wal",
@@ -12338,7 +12338,7 @@
             "url": "https://github.com/open-energy-transition/earthpv",
             "category": "Renewable Energy",
             "sub_category": "Photovoltaics and Solar Energy",
-            "total_score_combined": 0.24212979872387388
+            "total_score_combined": 0.24265780374355606
           }
         ]
       },
@@ -12635,7 +12635,7 @@
         "kind": "organization",
         "value": 6,
         "url": "https://github.com/NLRWindSystems",
-        "total_score": 5.980333317353547,
+        "total_score": 5.983023277029699,
         "children": [
           {
             "name": "WISDEM",
@@ -12644,7 +12644,7 @@
             "url": "https://github.com/nlrwindsystems/wisdem",
             "category": "Renewable Energy",
             "sub_category": "Wind Energy",
-            "total_score_combined": 1.4009549977098357
+            "total_score_combined": 1.4012228713989552
           },
           {
             "name": "ORBIT",
@@ -12653,7 +12653,7 @@
             "url": "https://github.com/nlrwindsystems/orbit",
             "category": "Renewable Energy",
             "sub_category": "Wind Energy",
-            "total_score_combined": 1.1572402726990536
+            "total_score_combined": 1.1581060872929703
           },
           {
             "name": "WEIS",
@@ -12680,7 +12680,7 @@
             "url": "https://github.com/nlrwindsystems/landbosse",
             "category": "Renewable Energy",
             "sub_category": "Wind Energy",
-            "total_score_combined": 0.852143349053026
+            "total_score_combined": 0.8529692560746485
           },
           {
             "name": "WOMBAT",
@@ -12689,7 +12689,7 @@
             "url": "https://github.com/nlrwindsystems/wombat",
             "category": "Renewable Energy",
             "sub_category": "Wind Energy",
-            "total_score_combined": 0.672503422593402
+            "total_score_combined": 0.6732337869648956
           }
         ]
       },
@@ -13112,7 +13112,7 @@
         "kind": "organization",
         "value": 5,
         "url": "https://github.com/RWTH-EBC",
-        "total_score": 5.312811572279727,
+        "total_score": 5.310534530087877,
         "children": [
           {
             "name": "TEASER",
@@ -13121,7 +13121,7 @@
             "url": "https://github.com/rwth-ebc/teaser",
             "category": "Consumption",
             "sub_category": "Buildings and Heating",
-            "total_score_combined": 1.3615522893693695
+            "total_score_combined": 1.35927524717752
           },
           {
             "name": "DistrictGenerator",
@@ -15110,7 +15110,7 @@
         "kind": "organization",
         "value": 3,
         "url": "https://github.com/birdnet-team",
-        "total_score": 2.718738661279671,
+        "total_score": 2.721775186352307,
         "children": [
           {
             "name": "BirdNET-Analyzer",
@@ -15119,7 +15119,7 @@
             "url": "https://github.com/birdnet-team/birdnet-analyzer",
             "category": "Biosphere",
             "sub_category": "Avian Monitoring and Analysis",
-            "total_score_combined": 1.4778949963492825
+            "total_score_combined": 1.480931521421918
           },
           {
             "name": "birdnet",
@@ -17324,7 +17324,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/kynema",
-        "total_score": 2.2264950971216924,
+        "total_score": 2.2265818784088043,
         "children": [
           {
             "name": "amr-wind",
@@ -17333,7 +17333,7 @@
             "url": "https://github.com/kynema/kynema-sgf",
             "category": "Renewable Energy",
             "sub_category": "Wind Energy",
-            "total_score_combined": 1.2407702835487422
+            "total_score_combined": 1.2408570648358541
           },
           {
             "name": "nalu-wind",

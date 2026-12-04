@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:49:30.181691+00:00",
+  "generated_at": "2026-12-04T09:04:25.607978+00:00",
   "default_metric": "total_score_combined",
   "metric_labels": {
     "score": "Ecosyste.ms Score",
@@ -4073,10 +4073,10 @@
                   "total_commits": 970.0,
                   "total_number_of_dependencies": 36.0,
                   "stars": 1767.0,
-                  "score": 18.55652622700311,
+                  "score": 18.656204242507076,
                   "dds": 0.6639175257731951,
-                  "downloads_last_month": 1251,
-                  "total_score_combined": 1.4778949963492825
+                  "downloads_last_month": 1383,
+                  "total_score_combined": 1.480931521421918
                 }
               },
               {
@@ -4654,10 +4654,10 @@
                   "total_commits": 335.0,
                   "total_number_of_dependencies": 39.0,
                   "stars": 10.0,
-                  "score": 11.034760623443786,
+                  "score": 11.01363307701791,
                   "dds": 0.253731343283582,
-                  "downloads_last_month": 860,
-                  "total_score_combined": 0.6152260333103466
+                  "downloads_last_month": 842,
+                  "total_score_combined": 0.6145831999755164
                 }
               },
               {
@@ -4890,10 +4890,10 @@
                   "total_commits": 1133.0,
                   "total_number_of_dependencies": 44.0,
                   "stars": 47.0,
-                  "score": 19.2227053426125,
+                  "score": 19.24446242519421,
                   "dds": 0.668137687555163,
-                  "downloads_last_month": 55126,
-                  "total_score_combined": 1.333050239408519
+                  "downloads_last_month": 56168,
+                  "total_score_combined": 1.3337924607823268
                 }
               },
               {
@@ -7236,7 +7236,7 @@
                 "category": "Biosphere",
                 "sub_category": "Conservation and Restoration",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-01T17:42:36+00:00",
+                "latest_commit_activity": "2026-12-03T22:01:24+00:00",
                 "metrics": {
                   "contributors": 31.0,
                   "citations": 0,
@@ -9199,10 +9199,10 @@
                   "total_commits": 466.0,
                   "total_number_of_dependencies": 26.0,
                   "stars": 64.0,
-                  "score": 13.200934233204356,
+                  "score": 13.198246059542557,
                   "dds": 0.1652360515021459,
-                  "downloads_last_month": 744,
-                  "total_score_combined": 0.596717870075773
+                  "downloads_last_month": 742,
+                  "total_score_combined": 0.5966361016162839
                 }
               },
               {
@@ -23487,17 +23487,17 @@
                 "category": "Consumption",
                 "sub_category": "Buildings and Heating",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-03T04:35:46+00:00",
+                "latest_commit_activity": "2026-12-04T00:26:12+00:00",
                 "metrics": {
                   "contributors": 138.0,
                   "citations": 0,
-                  "total_commits": 31921.0,
+                  "total_commits": 31990.0,
                   "total_number_of_dependencies": 70.0,
                   "stars": 1638.0,
                   "score": 12.756088212745292,
-                  "dds": 0.8812693837912341,
+                  "dds": 0.881462957174116,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.8323215793665026
+                  "total_score_combined": 1.8330151720194383
                 }
               },
               {
@@ -23540,10 +23540,10 @@
                   "total_commits": 2442.0,
                   "total_number_of_dependencies": 8.0,
                   "stars": 148.0,
-                  "score": 17.421603742194037,
+                  "score": 17.34725705217115,
                   "dds": 0.705159705159705,
-                  "downloads_last_month": 3532,
-                  "total_score_combined": 1.3615522893693695
+                  "downloads_last_month": 3278,
+                  "total_score_combined": 1.35927524717752
                 }
               },
               {
@@ -23625,7 +23625,7 @@
                 "category": "Consumption",
                 "sub_category": "Buildings and Heating",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-03T00:17:05+00:00",
+                "latest_commit_activity": "2026-12-03T22:38:23+00:00",
                 "metrics": {
                   "contributors": 22.0,
                   "citations": 0,
@@ -23855,17 +23855,17 @@
                 "category": "Consumption",
                 "sub_category": "Buildings and Heating",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-03T03:50:41+00:00",
+                "latest_commit_activity": "2026-12-04T02:07:34+00:00",
                 "metrics": {
                   "contributors": 23.0,
                   "citations": 0,
-                  "total_commits": 14186.0,
+                  "total_commits": 14190.0,
                   "total_number_of_dependencies": 8.0,
                   "stars": 70.0,
                   "score": 8.542665987389269,
-                  "dds": 0.547934583392076,
+                  "dds": 0.5477801268498941,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.9747868659697055
+                  "total_score_combined": 0.9746496090110074
                 }
               },
               {
@@ -23878,7 +23878,7 @@
                 "category": "Consumption",
                 "sub_category": "Buildings and Heating",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-02T21:38:04+00:00",
+                "latest_commit_activity": "2026-12-04T02:18:44+00:00",
                 "metrics": {
                   "contributors": 43.0,
                   "citations": 0,
@@ -24154,17 +24154,17 @@
                 "category": "Consumption",
                 "sub_category": "Buildings and Heating",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-02T23:06:27+00:00",
+                "latest_commit_activity": "2026-12-03T22:17:54+00:00",
                 "metrics": {
-                  "contributors": 22.0,
+                  "contributors": 23.0,
                   "citations": 0,
-                  "total_commits": 1153.0,
+                  "total_commits": 1155.0,
                   "total_number_of_dependencies": 30.0,
                   "stars": 69.0,
                   "score": 8.333991247194977,
-                  "dds": 0.4570685169124024,
+                  "dds": 0.458008658008658,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.7781573479009685
+                  "total_score_combined": 0.7802158131094076
                 }
               },
               {
@@ -24637,7 +24637,7 @@
                 "category": "Consumption",
                 "sub_category": "Buildings and Heating",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-03T04:16:26+00:00",
+                "latest_commit_activity": "2026-12-04T04:56:57+00:00",
                 "metrics": {
                   "contributors": 20.0,
                   "citations": 0,
@@ -24804,11 +24804,11 @@
                   "citations": 0,
                   "total_commits": 475.0,
                   "total_number_of_dependencies": 19.0,
-                  "stars": 75.0,
+                  "stars": 76.0,
                   "score": 7.017506142941256,
                   "dds": 0.2063157894736842,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.4487126558084626
+                  "total_score_combined": 0.4487944754779111
                 }
               },
               {
@@ -40396,17 +40396,17 @@
                 "category": "Energy Systems",
                 "sub_category": "Grid Analysis and Planning",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-11-04T23:34:33+00:00",
+                "latest_commit_activity": "2026-12-04T02:33:10+00:00",
                 "metrics": {
                   "contributors": 9.0,
                   "citations": 0,
                   "total_commits": 200.0,
                   "total_number_of_dependencies": 26.0,
                   "stars": 27.0,
-                  "score": 11.06676335452996,
+                  "score": 10.984750202869126,
                   "dds": 0.25,
-                  "downloads_last_month": 251,
-                  "total_score_combined": 0.6157046857222942
+                  "downloads_last_month": 231,
+                  "total_score_combined": 0.6132132376427968
                 }
               },
               {
@@ -41190,17 +41190,17 @@
                 "category": "Energy Systems",
                 "sub_category": "Load and Demand Forecasting",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-01T02:39:01+00:00",
+                "latest_commit_activity": "2026-12-04T00:57:56+00:00",
                 "metrics": {
                   "contributors": 16.0,
                   "citations": 0,
-                  "total_commits": 1679.0,
+                  "total_commits": 1686.0,
                   "total_number_of_dependencies": 16.0,
                   "stars": 664.0,
                   "score": 17.90777295398205,
-                  "dds": 0.475282906491959,
+                  "dds": 0.4774614472123368,
                   "downloads_last_month": 5541,
-                  "total_score_combined": 1.1349228116057266
+                  "total_score_combined": 1.137305672317997
                 }
               },
               {
@@ -42244,17 +42244,17 @@
                 "category": "Hydrosphere",
                 "sub_category": "Coastal and Reefs",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-02T20:42:23+00:00",
+                "latest_commit_activity": "2026-12-03T11:57:56+00:00",
                 "metrics": {
                   "contributors": 8.0,
                   "citations": 0,
-                  "total_commits": 616.0,
+                  "total_commits": 617.0,
                   "total_number_of_dependencies": 30.0,
                   "stars": 21.0,
                   "score": 6.4982821494764345,
-                  "dds": 0.36525974025974,
+                  "dds": 0.364667747163695,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.6018512157934973
+                  "total_score_combined": 0.601224152894039
                 }
               },
               {
@@ -54362,10 +54362,10 @@
                   "total_commits": 274.0,
                   "total_number_of_dependencies": 22.0,
                   "stars": 6.0,
-                  "score": 8.977146484808472,
+                  "score": 8.925321416943886,
                   "dds": 0.5766423357664231,
-                  "downloads_last_month": 96,
-                  "total_score_combined": 0.89989972889625
+                  "downloads_last_month": 91,
+                  "total_score_combined": 0.8983259525653351
                 }
               },
               {
@@ -56720,10 +56720,10 @@
                   "total_commits": 602.0,
                   "total_number_of_dependencies": 5.0,
                   "stars": 22.0,
-                  "score": 5.988961416889864,
+                  "score": 6.006353159601732,
                   "dds": 0.04485049833887,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.24212979872387388
+                  "total_score_combined": 0.24265780374355606
                 }
               },
               {
@@ -56956,10 +56956,10 @@
                   "total_commits": 4012.0,
                   "total_number_of_dependencies": 61.0,
                   "stars": 188.0,
-                  "score": 23.568504257325028,
+                  "score": 23.569973553029172,
                   "dds": 0.5538384845463601,
-                  "downloads_last_month": 10368,
-                  "total_score_combined": 1.4009549977098357
+                  "downloads_last_month": 13216,
+                  "total_score_combined": 1.4012228713989552
                 }
               },
               {
@@ -56999,13 +56999,13 @@
                 "metrics": {
                   "contributors": 58.0,
                   "citations": 0,
-                  "total_commits": 2617.0,
+                  "total_commits": 2618.0,
                   "total_number_of_dependencies": 15.0,
                   "stars": 191.0,
                   "score": 9.393161803811788,
-                  "dds": 0.8051203668322501,
+                  "dds": 0.805194805194805,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.2407702835487422
+                  "total_score_combined": 1.2408570648358541
                 }
               },
               {
@@ -57018,17 +57018,17 @@
                 "category": "Renewable Energy",
                 "sub_category": "Wind Energy",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-11-25T20:01:48+00:00",
+                "latest_commit_activity": "2026-12-03T20:46:30+00:00",
                 "metrics": {
                   "contributors": 49.0,
                   "citations": 0,
                   "total_commits": 1994.0,
                   "total_number_of_dependencies": 25.0,
                   "stars": 303.0,
-                  "score": 19.43805694287195,
+                  "score": 19.440787609940852,
                   "dds": 0.516048144433299,
-                  "downloads_last_month": 16437,
-                  "total_score_combined": 1.232816425515328
+                  "downloads_last_month": 16482,
+                  "total_score_combined": 1.2329028550033465
                 }
               },
               {
@@ -57094,10 +57094,10 @@
                   "total_commits": 763.0,
                   "total_number_of_dependencies": 13.0,
                   "stars": 23.0,
-                  "score": 15.214524185172705,
+                  "score": 15.24263491357242,
                   "dds": 0.6264744429882041,
-                  "downloads_last_month": 5534,
-                  "total_score_combined": 1.1572402726990536
+                  "downloads_last_month": 5692,
+                  "total_score_combined": 1.1581060872929703
                 }
               },
               {
@@ -57278,10 +57278,10 @@
                   "total_commits": 105.0,
                   "total_number_of_dependencies": 0.0,
                   "stars": 96.0,
-                  "score": 14.987325289870904,
+                  "score": 15.01016760505261,
                   "dds": 0.3619047619047619,
-                  "downloads_last_month": 5711,
-                  "total_score_combined": 0.8558519536532381
+                  "downloads_last_month": 5843,
+                  "total_score_combined": 0.856555783484628
                 }
               },
               {
@@ -57301,10 +57301,10 @@
                   "total_commits": 536.0,
                   "total_number_of_dependencies": 28.0,
                   "stars": 17.0,
-                  "score": 11.52879881412652,
+                  "score": 11.555984954430675,
                   "dds": 0.455223880597014,
-                  "downloads_last_month": 253,
-                  "total_score_combined": 0.852143349053026
+                  "downloads_last_month": 260,
+                  "total_score_combined": 0.8529692560746485
                 }
               },
               {
@@ -57531,10 +57531,10 @@
                   "total_commits": 304.0,
                   "total_number_of_dependencies": 19.0,
                   "stars": 35.0,
-                  "score": 15.084548932013272,
+                  "score": 15.108185209629358,
                   "dds": 0.1875,
-                  "downloads_last_month": 5095,
-                  "total_score_combined": 0.672503422593402
+                  "downloads_last_month": 5258,
+                  "total_score_combined": 0.6732337869648956
                 }
               },
               {

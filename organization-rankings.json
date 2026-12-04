@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:49:30.181691+00:00",
+  "generated_at": "2026-12-04T09:04:25.607978+00:00",
   "default_top_n": 60,
   "default_category": "All Categories",
   "records": [
@@ -12,11 +12,11 @@
       "form_of_organization": "",
       "listed_project_count": 43,
       "matched_project_count": 43,
-      "total_score": 36.119732179331976,
+      "total_score": 36.11958681768415,
       "category_breakdown": [
         {
           "category": "Renewable Energy",
-          "total_score": 15.520292312226704,
+          "total_score": 15.519508795215197,
           "project_count": 19
         },
         {
@@ -26,7 +26,7 @@
         },
         {
           "category": "Consumption",
-          "total_score": 7.222386896058584,
+          "total_score": 7.22302505142227,
           "project_count": 9
         },
         {
@@ -55,11 +55,11 @@
       "form_of_organization": "non-profit",
       "listed_project_count": 48,
       "matched_project_count": 48,
-      "total_score": 30.703354865743833,
+      "total_score": 30.702712032409,
       "category_breakdown": [
         {
           "category": "Biosphere",
-          "total_score": 15.980487277671157,
+          "total_score": 15.979844444336328,
           "project_count": 20
         },
         {
@@ -608,11 +608,11 @@
       "form_of_organization": "",
       "listed_project_count": 6,
       "matched_project_count": 6,
-      "total_score": 5.980333317353547,
+      "total_score": 5.983023277029699,
       "category_breakdown": [
         {
           "category": "Renewable Energy",
-          "total_score": 5.980333317353547,
+          "total_score": 5.983023277029699,
           "project_count": 6
         }
       ]
@@ -720,7 +720,7 @@
       "form_of_organization": "non-profit",
       "listed_project_count": 9,
       "matched_project_count": 8,
-      "total_score": 5.735180087779568,
+      "total_score": 5.735708092799251,
       "category_breakdown": [
         {
           "category": "Energy Systems",
@@ -734,7 +734,7 @@
         },
         {
           "category": "Renewable Energy",
-          "total_score": 0.24212979872387388,
+          "total_score": 0.24265780374355606,
           "project_count": 1
         }
       ]
@@ -799,11 +799,11 @@
       "form_of_organization": "academia",
       "listed_project_count": 5,
       "matched_project_count": 5,
-      "total_score": 5.312811572279727,
+      "total_score": 5.310534530087877,
       "category_breakdown": [
         {
           "category": "Consumption",
-          "total_score": 5.312811572279726,
+          "total_score": 5.310534530087876,
           "project_count": 5
         }
       ]
@@ -1957,11 +1957,11 @@
       "form_of_organization": "community",
       "listed_project_count": 3,
       "matched_project_count": 3,
-      "total_score": 2.718738661279671,
+      "total_score": 2.721775186352307,
       "category_breakdown": [
         {
           "category": "Biosphere",
-          "total_score": 2.718738661279671,
+          "total_score": 2.721775186352307,
           "project_count": 3
         }
       ]
@@ -2705,11 +2705,11 @@
       "form_of_organization": "",
       "listed_project_count": 2,
       "matched_project_count": 2,
-      "total_score": 2.2264950971216924,
+      "total_score": 2.2265818784088043,
       "category_breakdown": [
         {
           "category": "Renewable Energy",
-          "total_score": 2.2264950971216924,
+          "total_score": 2.2265818784088043,
           "project_count": 2
         }
       ]
@@ -6182,6 +6182,24 @@
       ]
     },
     {
+      "organization_name": "In the ade universe",
+      "organization_url": "https://github.com/adeverse",
+      "organization_description": "",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/156308556?v=4",
+      "location_country": "Global",
+      "form_of_organization": "government agency",
+      "listed_project_count": 1,
+      "matched_project_count": 1,
+      "total_score": 1.3337924607823268,
+      "category_breakdown": [
+        {
+          "category": "Biosphere",
+          "total_score": 1.3337924607823268,
+          "project_count": 1
+        }
+      ]
+    },
+    {
       "organization_name": "copan",
       "organization_url": "https://github.com/pik-copan",
       "organization_description": "Coevolutionary Pathways – collaboration at Potsdam Institute for Climate Impact Research (PIK)",
@@ -6195,24 +6213,6 @@
         {
           "category": "Climate Change",
           "total_score": 1.3332485779044005,
-          "project_count": 1
-        }
-      ]
-    },
-    {
-      "organization_name": "In the ade universe",
-      "organization_url": "https://github.com/adeverse",
-      "organization_description": "",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/156308556?v=4",
-      "location_country": "Global",
-      "form_of_organization": "government agency",
-      "listed_project_count": 1,
-      "matched_project_count": 1,
-      "total_score": 1.333050239408519,
-      "category_breakdown": [
-        {
-          "category": "Biosphere",
-          "total_score": 1.333050239408519,
           "project_count": 1
         }
       ]
@@ -8066,11 +8066,11 @@
       "form_of_organization": "",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 1.1349228116057266,
+      "total_score": 1.137305672317997,
       "category_breakdown": [
         {
           "category": "Energy Systems",
-          "total_score": 1.1349228116057266,
+          "total_score": 1.137305672317997,
           "project_count": 1
         }
       ]
@@ -14166,6 +14166,24 @@
       ]
     },
     {
+      "organization_name": "Scout",
+      "organization_url": "https://github.com/scout-bto",
+      "organization_description": "",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/50632608?v=4",
+      "location_country": "",
+      "form_of_organization": "",
+      "listed_project_count": 1,
+      "matched_project_count": 1,
+      "total_score": 0.7802158131094076,
+      "category_breakdown": [
+        {
+          "category": "Consumption",
+          "total_score": 0.7802158131094076,
+          "project_count": 1
+        }
+      ]
+    },
+    {
       "organization_name": "AWST GmbH",
       "organization_url": "https://github.com/awst-austria",
       "organization_description": "",
@@ -14215,24 +14233,6 @@
         {
           "category": "Atmosphere",
           "total_score": 0.7791051887820561,
-          "project_count": 1
-        }
-      ]
-    },
-    {
-      "organization_name": "Scout",
-      "organization_url": "https://github.com/scout-bto",
-      "organization_description": "",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/50632608?v=4",
-      "location_country": "",
-      "form_of_organization": "",
-      "listed_project_count": 1,
-      "matched_project_count": 1,
-      "total_score": 0.7781573479009685,
-      "category_breakdown": [
-        {
-          "category": "Consumption",
-          "total_score": 0.7781573479009685,
           "project_count": 1
         }
       ]
@@ -17313,24 +17313,6 @@
       ]
     },
     {
-      "organization_name": "NLR distribution suite",
-      "organization_url": "https://github.com/NLR-Distribution-Suite",
-      "organization_description": "A unified software ecosystem for modern distribution grid research. Welcome to the next generation of AI-driven power systems modeling.",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/165042207?v=4",
-      "location_country": "",
-      "form_of_organization": "",
-      "listed_project_count": 1,
-      "matched_project_count": 1,
-      "total_score": 0.6157046857222942,
-      "category_breakdown": [
-        {
-          "category": "Energy Systems",
-          "total_score": 0.6157046857222942,
-          "project_count": 1
-        }
-      ]
-    },
-    {
       "organization_name": "SAP",
       "organization_url": "https://github.com/SAP",
       "organization_description": "As a global leader in enterprise applications and business AI, SAP stands at the nexus of business and technology.",
@@ -17380,6 +17362,24 @@
         {
           "category": "Atmosphere",
           "total_score": 0.6143826266946529,
+          "project_count": 1
+        }
+      ]
+    },
+    {
+      "organization_name": "NLR distribution suite",
+      "organization_url": "https://github.com/NLR-Distribution-Suite",
+      "organization_description": "A unified software ecosystem for modern distribution grid research. Welcome to the next generation of AI-driven power systems modeling.",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/165042207?v=4",
+      "location_country": "",
+      "form_of_organization": "",
+      "listed_project_count": 1,
+      "matched_project_count": 1,
+      "total_score": 0.6132132376427968,
+      "category_breakdown": [
+        {
+          "category": "Energy Systems",
+          "total_score": 0.6132132376427968,
           "project_count": 1
         }
       ]
@@ -17601,24 +17601,6 @@
       ]
     },
     {
-      "organization_name": "marola.dev",
-      "organization_url": "https://github.com/marola-dev",
-      "organization_description": "BR water super app",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/334596585?v=4",
-      "location_country": "",
-      "form_of_organization": "",
-      "listed_project_count": 1,
-      "matched_project_count": 1,
-      "total_score": 0.6018512157934973,
-      "category_breakdown": [
-        {
-          "category": "Hydrosphere",
-          "total_score": 0.6018512157934973,
-          "project_count": 1
-        }
-      ]
-    },
-    {
       "organization_name": "Green Software Lab",
       "organization_url": "https://github.com/greensoftwarelab",
       "organization_description": "",
@@ -17632,6 +17614,24 @@
         {
           "category": "Consumption",
           "total_score": 0.6014077865003454,
+          "project_count": 1
+        }
+      ]
+    },
+    {
+      "organization_name": "marola.dev",
+      "organization_url": "https://github.com/marola-dev",
+      "organization_description": "BR water super app",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/334596585?v=4",
+      "location_country": "",
+      "form_of_organization": "",
+      "listed_project_count": 1,
+      "matched_project_count": 1,
+      "total_score": 0.601224152894039,
+      "category_breakdown": [
+        {
+          "category": "Hydrosphere",
+          "total_score": 0.601224152894039,
           "project_count": 1
         }
       ]
