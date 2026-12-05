@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:04:25.607978+00:00",
+  "generated_at": "2026-12-05T14:07:31.297391+00:00",
   "countries": [
     {
       "iso_alpha": "USA",
@@ -9545,7 +9545,7 @@
     {
       "organization_name": "Skyborn",
       "organization_url": "https://github.com/skyborn-org",
-      "organization_description": "High-performance Python, C, and Fortran ecosystem for atmospheric & climate science",
+      "organization_description": "High-performance Python and Pure-Rust ecosystem for atmospheric & climate science",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/361482228?v=4",
       "location_country": "",
       "form_of_organization": "",

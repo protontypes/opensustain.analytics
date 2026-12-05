@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-04T09:04:25.607978+00:00",
+  "generated_at": "2026-12-05T14:07:31.297391+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1913
+      "count": 1914
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 795
+      "count": 796
     }
   ],
   "fields": {
     "code_of_conduct": [
       {
         "label": "False",
-        "count": 2156
+        "count": 2157
       },
       {
         "label": "True",
@@ -23,7 +23,7 @@
       },
       {
         "label": "Unknown",
-        "count": 84
+        "count": 85
       }
     ],
     "contributing_guide": [
@@ -33,11 +33,11 @@
       },
       {
         "label": "True",
-        "count": 902
+        "count": 903
       },
       {
         "label": "Unknown",
-        "count": 84
+        "count": 85
       }
     ],
     "license": [
@@ -59,7 +59,7 @@
       },
       {
         "label": "Unknown",
-        "count": 307
+        "count": 308
       },
       {
         "label": "bsd-3-clause",
@@ -67,7 +67,7 @@
       },
       {
         "label": "agpl-3.0",
-        "count": 86
+        "count": 87
       },
       {
         "label": "gpl-2.0",
@@ -149,7 +149,7 @@
     "language": [
       {
         "label": "Python",
-        "count": 986
+        "count": 987
       },
       {
         "label": "R",
@@ -161,7 +161,7 @@
       },
       {
         "label": "Unknown",
-        "count": 223
+        "count": 224
       },
       {
         "label": "C++",
@@ -407,19 +407,19 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7221
+        "count": 7223
       },
       {
         "label": "pypi",
-        "count": 3324
+        "count": 3328
       },
       {
         "label": "Unknown",
-        "count": 2708
+        "count": 2710
       },
       {
         "label": "docker",
-        "count": 1577
+        "count": 1576
       },
       {
         "label": "npm",
@@ -447,7 +447,7 @@
       },
       {
         "label": "cargo",
-        "count": 283
+        "count": 284
       },
       {
         "label": "packagist",
@@ -455,11 +455,11 @@
       },
       {
         "label": "rpm",
-        "count": 119
+        "count": 120
       },
       {
         "label": "rubygems",
-        "count": 112
+        "count": 113
       },
       {
         "label": "go",
@@ -533,11 +533,11 @@
     "platform": [
       {
         "label": "GitHub",
-        "count": 2558
+        "count": 2559
       },
       {
         "label": "Unknown",
-        "count": 84
+        "count": 85
       },
       {
         "label": "gitlab.com",
