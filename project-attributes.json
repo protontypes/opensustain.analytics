@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-05T14:07:31.297391+00:00",
+  "generated_at": "2026-12-06T14:17:07.944939+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1914
+      "count": 1912
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 796
+      "count": 798
     }
   ],
   "fields": {
@@ -29,11 +29,11 @@
     "contributing_guide": [
       {
         "label": "False",
-        "count": 1722
+        "count": 1721
       },
       {
         "label": "True",
-        "count": 903
+        "count": 904
       },
       {
         "label": "Unknown",
@@ -149,7 +149,7 @@
     "language": [
       {
         "label": "Python",
-        "count": 987
+        "count": 988
       },
       {
         "label": "R",
@@ -193,7 +193,7 @@
       },
       {
         "label": "C",
-        "count": 32
+        "count": 31
       },
       {
         "label": "MATLAB",
@@ -407,11 +407,11 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7223
+        "count": 7230
       },
       {
         "label": "pypi",
-        "count": 3328
+        "count": 3332
       },
       {
         "label": "Unknown",
@@ -419,11 +419,11 @@
       },
       {
         "label": "docker",
-        "count": 1576
+        "count": 1577
       },
       {
         "label": "npm",
-        "count": 1507
+        "count": 1513
       },
       {
         "label": "maven",
@@ -467,7 +467,7 @@
       },
       {
         "label": "hackage",
-        "count": 40
+        "count": 41
       },
       {
         "label": "cpan",
