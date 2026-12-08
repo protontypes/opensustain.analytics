@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-07T16:46:45.404311+00:00",
+  "generated_at": "2026-12-08T16:26:21.836290+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1911
+      "count": 1914
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 799
+      "count": 795
     }
   ],
   "fields": {
     "code_of_conduct": [
       {
         "label": "False",
-        "count": 2156
+        "count": 2157
       },
       {
         "label": "True",
@@ -23,13 +23,13 @@
       },
       {
         "label": "Unknown",
-        "count": 86
+        "count": 84
       }
     ],
     "contributing_guide": [
       {
         "label": "False",
-        "count": 1720
+        "count": 1721
       },
       {
         "label": "True",
@@ -37,7 +37,7 @@
       },
       {
         "label": "Unknown",
-        "count": 86
+        "count": 84
       }
     ],
     "license": [
@@ -59,7 +59,7 @@
       },
       {
         "label": "Unknown",
-        "count": 309
+        "count": 307
       },
       {
         "label": "bsd-3-clause",
@@ -98,7 +98,7 @@
         "count": 18
       },
       {
-        "label": "lgpl-2.1",
+        "label": "gpl-3.0+",
         "count": 7
       },
       {
@@ -106,8 +106,8 @@
         "count": 7
       },
       {
-        "label": "gpl-3.0+",
-        "count": 6
+        "label": "lgpl-2.1",
+        "count": 7
       },
       {
         "label": "unlicense",
@@ -161,7 +161,7 @@
       },
       {
         "label": "Unknown",
-        "count": 224
+        "count": 223
       },
       {
         "label": "C++",
@@ -407,19 +407,19 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7231
+        "count": 7238
       },
       {
         "label": "pypi",
-        "count": 3331
+        "count": 3337
       },
       {
         "label": "Unknown",
-        "count": 2710
+        "count": 2709
       },
       {
         "label": "docker",
-        "count": 1577
+        "count": 1579
       },
       {
         "label": "npm",
@@ -431,7 +431,7 @@
       },
       {
         "label": "cran",
-        "count": 501
+        "count": 502
       },
       {
         "label": "nuget",
@@ -455,11 +455,11 @@
       },
       {
         "label": "rpm",
-        "count": 120
+        "count": 121
       },
       {
         "label": "rubygems",
-        "count": 112
+        "count": 113
       },
       {
         "label": "go",
@@ -537,11 +537,11 @@
       },
       {
         "label": "Unknown",
-        "count": 86
+        "count": 84
       },
       {
         "label": "gitlab.com",
-        "count": 45
+        "count": 46
       },
       {
         "label": "git.rwth-aachen.de",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:46:45.404311+00:00",
+  "generated_at": "2026-12-08T16:26:21.836290+00:00",
   "countries": [
     {
       "iso_alpha": "USA",
@@ -333,7 +333,7 @@
     },
     {
       "form_of_organization": "unknown",
-      "count": 236
+      "count": 237
     },
     {
       "form_of_organization": "government agency",
@@ -5160,6 +5160,15 @@
       "total_listed_projects_in_organization": 1
     },
     {
+      "organization_name": "EV-Fleet",
+      "organization_url": "https://gitlab.com/ev-fleet",
+      "organization_description": "This group includes a series of projects which will be used for electric vehicle analyses. The focus of the projects will be on fleet transitioning planning.",
+      "organization_icon_url": "https://gitlab.com/uploads/-/system/group/avatar/7613473/EV-Fleet-Logo-FA-04.png?v=1784100510",
+      "location_country": "",
+      "form_of_organization": "",
+      "total_listed_projects_in_organization": 1
+    },
+    {
       "organization_name": "EVMap",
       "organization_url": "https://github.com/ev-map",
       "organization_description": "Android app to find electric vehicle charging stations - compatible with community databases such as GoingElectric.de and OpenChargeMap.org.",
@@ -5693,7 +5702,7 @@
     {
       "organization_name": "Fields of The World (FTW)",
       "organization_url": "https://github.com/fieldsoftheworld",
-      "organization_description": "A novel ML benchmark dataset for agricultural field instance segmentation spanning countries on four continents (Europe, Africa, Asia, and South America).",
+      "organization_description": "An open ecosystem for agricultural field boundary detection — combining a global benchmark dataset, baseline ML models, inference tools, and web applications.",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/179528260?v=4",
       "location_country": "Global",
       "form_of_organization": "community",
