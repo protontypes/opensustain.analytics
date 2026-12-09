@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:26:21.836290+00:00",
+  "generated_at": "2026-12-09T18:46:01.568660+00:00",
   "countries": [
     {
       "iso_alpha": "USA",
@@ -12,8 +12,8 @@
       "iso_alpha": "Global",
       "country_name": "Global",
       "map_eligible": false,
-      "organization_count": 301,
-      "total_projects": 425
+      "organization_count": 302,
+      "total_projects": 426
     },
     {
       "iso_alpha": "DEU",
@@ -307,7 +307,7 @@
     },
     {
       "continent": "Global",
-      "count": 301
+      "count": 302
     },
     {
       "continent": "Oceania",
@@ -333,7 +333,7 @@
     },
     {
       "form_of_organization": "unknown",
-      "count": 237
+      "count": 236
     },
     {
       "form_of_organization": "government agency",
@@ -341,7 +341,7 @@
     },
     {
       "form_of_organization": "for-profit",
-      "count": 141
+      "count": 142
     },
     {
       "form_of_organization": "non-profit",
@@ -792,15 +792,6 @@
       "organization_icon_url": "https://avatars.githubusercontent.com/u/29039634?v=4",
       "location_country": "Germany",
       "form_of_organization": "non-profit",
-      "total_listed_projects_in_organization": 4
-    },
-    {
-      "organization_name": "PowSyBl",
-      "organization_url": "https://github.com/powsybl",
-      "organization_description": "Power System Blocks",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/29916668?v=4",
-      "location_country": "Global",
-      "form_of_organization": "collaboration",
       "total_listed_projects_in_organization": 4
     },
     {
@@ -1368,6 +1359,15 @@
       "organization_icon_url": "https://avatars.githubusercontent.com/u/6512301?v=4",
       "location_country": "Germany",
       "form_of_organization": "non-profit",
+      "total_listed_projects_in_organization": 3
+    },
+    {
+      "organization_name": "PowSyBl",
+      "organization_url": "https://github.com/powsybl",
+      "organization_description": "Power System Blocks",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/29916668?v=4",
+      "location_country": "Global",
+      "form_of_organization": "collaboration",
       "total_listed_projects_in_organization": 3
     },
     {
@@ -2416,11 +2416,11 @@
     },
     {
       "organization_name": "Natural Solutions",
-      "organization_url": "https://gitlab.com/natural-solutions",
-      "organization_description": "# NATURAL SOLUTIONS Biodiversity data and software\r\n\r\nMarseille\r\n[https://natural-solutions.world](https://natural-solutions.world)\r\n[@Nat_Solutions](https://twitter.com/Nat_Solutions)",
-      "organization_icon_url": "https://gitlab.com/uploads/-/system/group/avatar/7726340/NS_interne.png?v=1739828241",
-      "location_country": "",
-      "form_of_organization": "",
+      "organization_url": "https://github.com/naturalsolutions",
+      "organization_description": "Biodiversity data and software",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/2242739?v=4",
+      "location_country": "Global",
+      "form_of_organization": "for-profit",
       "total_listed_projects_in_organization": 2
     },
     {
@@ -9158,7 +9158,7 @@
     {
       "organization_name": "Rewiring America",
       "organization_url": "https://github.com/rewiringamerica",
-      "organization_description": "Rewiring America is the leading electrification nonprofit, focused on electrifying everything in our communities.",
+      "organization_description": "Rewiring America puts American households at the center of an affordable, resilient, all-electric future.",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/74219987?v=4",
       "location_country": "",
       "form_of_organization": "",
@@ -11166,7 +11166,7 @@
       "organization_name": "croco-ocean",
       "organization_url": "https://gitlab.inria.fr/croco-ocean",
       "organization_description": "CROCO is a modeling platform to study the regional, coastal and nearshore ocean (ocean dynamics, sedimentary dynamics, biogeochemistry) on time scales ranging from event to multi-decadal, and spatial scales ranging from kilometric to metric resolutions. CROCO’s flexible equation system, including non-hydrostatic capabilities, and its computational efficiency enable it to simulate very fine scales (especially in the coastal area up to individual waves), and their interactions with larger scales.",
-      "organization_icon_url": "https://gitlab.inria.fr/uploads/-/system/group/avatar/2367/logo_Croco2.png",
+      "organization_icon_url": "https://gitlab.inria.fr/uploads/-/system/group/avatar/2367/logo_Croco2.png?v=1780304223",
       "location_country": "",
       "form_of_organization": "",
       "total_listed_projects_in_organization": 1
