@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:46:01.568660+00:00",
+  "generated_at": "2026-12-10T20:42:02.292343+00:00",
   "countries": [
     {
       "iso_alpha": "USA",
@@ -12,8 +12,8 @@
       "iso_alpha": "Global",
       "country_name": "Global",
       "map_eligible": false,
-      "organization_count": 302,
-      "total_projects": 426
+      "organization_count": 301,
+      "total_projects": 425
     },
     {
       "iso_alpha": "DEU",
@@ -307,7 +307,7 @@
     },
     {
       "continent": "Global",
-      "count": 302
+      "count": 301
     },
     {
       "continent": "Oceania",
@@ -333,7 +333,7 @@
     },
     {
       "form_of_organization": "unknown",
-      "count": 236
+      "count": 239
     },
     {
       "form_of_organization": "government agency",
@@ -341,7 +341,7 @@
     },
     {
       "form_of_organization": "for-profit",
-      "count": 142
+      "count": 141
     },
     {
       "form_of_organization": "non-profit",
@@ -792,6 +792,15 @@
       "organization_icon_url": "https://avatars.githubusercontent.com/u/29039634?v=4",
       "location_country": "Germany",
       "form_of_organization": "non-profit",
+      "total_listed_projects_in_organization": 4
+    },
+    {
+      "organization_name": "PowSyBl",
+      "organization_url": "https://github.com/powsybl",
+      "organization_description": "Power System Blocks",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/29916668?v=4",
+      "location_country": "Global",
+      "form_of_organization": "collaboration",
       "total_listed_projects_in_organization": 4
     },
     {
@@ -1359,15 +1368,6 @@
       "organization_icon_url": "https://avatars.githubusercontent.com/u/6512301?v=4",
       "location_country": "Germany",
       "form_of_organization": "non-profit",
-      "total_listed_projects_in_organization": 3
-    },
-    {
-      "organization_name": "PowSyBl",
-      "organization_url": "https://github.com/powsybl",
-      "organization_description": "Power System Blocks",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/29916668?v=4",
-      "location_country": "Global",
-      "form_of_organization": "collaboration",
       "total_listed_projects_in_organization": 3
     },
     {
@@ -2416,11 +2416,11 @@
     },
     {
       "organization_name": "Natural Solutions",
-      "organization_url": "https://github.com/naturalsolutions",
-      "organization_description": "Biodiversity data and software",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/2242739?v=4",
-      "location_country": "Global",
-      "form_of_organization": "for-profit",
+      "organization_url": "https://gitlab.com/natural-solutions",
+      "organization_description": "# NATURAL SOLUTIONS Biodiversity data and software\r\n\r\nMarseille\r\n[https://natural-solutions.world](https://natural-solutions.world)\r\n[@Nat_Solutions](https://twitter.com/Nat_Solutions)",
+      "organization_icon_url": "https://gitlab.com/uploads/-/system/group/avatar/7726340/NS_interne.png?v=1739828241",
+      "location_country": "",
+      "form_of_organization": "",
       "total_listed_projects_in_organization": 2
     },
     {
@@ -6276,6 +6276,15 @@
       "total_listed_projects_in_organization": 1
     },
     {
+      "organization_name": "Growing Data Foundation Ltd",
+      "organization_url": "https://github.com/growingdatafoundation",
+      "organization_description": "GDF supports open projects and systems and, in particular, the development of sustainable open solutions for community improvement and social good.",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/11472503?v=4",
+      "location_country": "",
+      "form_of_organization": "",
+      "total_listed_projects_in_organization": 1
+    },
+    {
       "organization_name": "Growstuff",
       "organization_url": "https://github.com/Growstuff",
       "organization_description": "",
@@ -9340,6 +9349,15 @@
       "organization_url": "https://github.com/swat-model",
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/141062884?v=4",
+      "location_country": "",
+      "form_of_organization": "",
+      "total_listed_projects_in_organization": 1
+    },
+    {
+      "organization_name": "SWATiverse",
+      "organization_url": "https://github.com/swativerse",
+      "organization_description": "R tools for SWAT+ modelling",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/364776714?v=4",
       "location_country": "",
       "form_of_organization": "",
       "total_listed_projects_in_organization": 1

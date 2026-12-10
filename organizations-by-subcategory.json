@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:46:01.568660+00:00",
+  "generated_at": "2026-12-10T20:42:02.292343+00:00",
   "subcategories": [
     {
       "sub_category": "Energy System Modeling Frameworks",
@@ -1197,7 +1197,7 @@
     },
     {
       "sub_category": "Freshwater and Hydrology",
-      "organization_count": 57,
+      "organization_count": 58,
       "organizations": [
         {
           "organization_name": "Amanzi",
@@ -1412,6 +1412,12 @@
         {
           "organization_name": "SWAT: Soil & Water Assessment Tool",
           "organization_url": "https://github.com/swat-model",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "SWATiverse",
+          "organization_url": "https://github.com/swativerse",
           "location_country": "",
           "form_of_organization": ""
         },
@@ -5953,9 +5959,9 @@
         },
         {
           "organization_name": "Natural Solutions",
-          "organization_url": "https://github.com/naturalsolutions",
-          "location_country": "Global",
-          "form_of_organization": "for-profit"
+          "organization_url": "https://gitlab.com/natural-solutions",
+          "location_country": "",
+          "form_of_organization": ""
         },
         {
           "organization_name": "OBIS",
@@ -7333,9 +7339,9 @@
         },
         {
           "organization_name": "Natural Solutions",
-          "organization_url": "https://github.com/naturalsolutions",
-          "location_country": "Global",
-          "form_of_organization": "for-profit"
+          "organization_url": "https://gitlab.com/natural-solutions",
+          "location_country": "",
+          "form_of_organization": ""
         },
         {
           "organization_name": "PADAS",
@@ -7516,6 +7522,126 @@
           "organization_url": "https://github.com/uncscode",
           "location_country": "Global",
           "form_of_organization": "community"
+        }
+      ]
+    },
+    {
+      "sub_category": "Curated Lists",
+      "organization_count": 19,
+      "organizations": [
+        {
+          "organization_name": "APA Technology Division",
+          "organization_url": "https://github.com/APA-Technology-Division",
+          "location_country": "USA",
+          "form_of_organization": "for-profit"
+        },
+        {
+          "organization_name": "Agri-Hub",
+          "organization_url": "https://github.com/Agri-Hub",
+          "location_country": "Greece",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "Arctic Basecamp's Arctic Risk",
+          "organization_url": "https://github.com/arctic-risk",
+          "location_country": "Global",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "Awesome Cryosphere",
+          "organization_url": "https://github.com/awesome-cryosphere",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "Awesome Spectral Indices",
+          "organization_url": "https://github.com/awesome-spectral-indices",
+          "location_country": "Global",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "ESIP",
+          "organization_url": "https://github.com/ESIPFed",
+          "location_country": "USA",
+          "form_of_organization": "collaboration"
+        },
+        {
+          "organization_name": "GECO",
+          "organization_url": "https://github.com/geco-bern",
+          "location_country": "Switzerland",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "GitHub",
+          "organization_url": "https://github.com/github",
+          "location_country": "USA",
+          "form_of_organization": "for-profit"
+        },
+        {
+          "organization_name": "Green Software Foundation",
+          "organization_url": "https://github.com/Green-Software-Foundation",
+          "location_country": "USA",
+          "form_of_organization": "non-profit"
+        },
+        {
+          "organization_name": "Growing Data Foundation Ltd",
+          "organization_url": "https://github.com/growingdatafoundation",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "Industrial Ecology",
+          "organization_url": "https://github.com/IndEcol",
+          "location_country": "Global",
+          "form_of_organization": "non-profit"
+        },
+        {
+          "organization_name": "Irish Marine Institute",
+          "organization_url": "https://github.com/IrishMarineInstitute",
+          "location_country": "Ireland",
+          "form_of_organization": "government agency"
+        },
+        {
+          "organization_name": "LF Energy",
+          "organization_url": "https://github.com/lf-energy",
+          "location_country": "Global",
+          "form_of_organization": "collaboration"
+        },
+        {
+          "organization_name": "MobilityData IO",
+          "organization_url": "https://github.com/MobilityData",
+          "location_country": "Global",
+          "form_of_organization": "collaboration"
+        },
+        {
+          "organization_name": "Open Energy Transition",
+          "organization_url": "https://github.com/open-energy-transition",
+          "location_country": "Berlin",
+          "form_of_organization": "non-profit"
+        },
+        {
+          "organization_name": "Open Geospatial Solutions",
+          "organization_url": "https://github.com/opengeos",
+          "location_country": "Global",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "Pangeo",
+          "organization_url": "https://github.com/pangeo-data",
+          "location_country": "Global",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "RolnickLab",
+          "organization_url": "https://github.com/RolnickLab",
+          "location_country": "Canada",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "Software Underground",
+          "organization_url": "https://github.com/softwareunderground",
+          "location_country": "Canada",
+          "form_of_organization": "non-profit"
         }
       ]
     },
@@ -7756,120 +7882,6 @@
           "organization_url": "https://github.com/ecoinvent",
           "location_country": "Switzerland",
           "form_of_organization": "for-profit"
-        }
-      ]
-    },
-    {
-      "sub_category": "Curated Lists",
-      "organization_count": 18,
-      "organizations": [
-        {
-          "organization_name": "APA Technology Division",
-          "organization_url": "https://github.com/APA-Technology-Division",
-          "location_country": "USA",
-          "form_of_organization": "for-profit"
-        },
-        {
-          "organization_name": "Agri-Hub",
-          "organization_url": "https://github.com/Agri-Hub",
-          "location_country": "Greece",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "Arctic Basecamp's Arctic Risk",
-          "organization_url": "https://github.com/arctic-risk",
-          "location_country": "Global",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "Awesome Cryosphere",
-          "organization_url": "https://github.com/awesome-cryosphere",
-          "location_country": "",
-          "form_of_organization": ""
-        },
-        {
-          "organization_name": "Awesome Spectral Indices",
-          "organization_url": "https://github.com/awesome-spectral-indices",
-          "location_country": "Global",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "ESIP",
-          "organization_url": "https://github.com/ESIPFed",
-          "location_country": "USA",
-          "form_of_organization": "collaboration"
-        },
-        {
-          "organization_name": "GECO",
-          "organization_url": "https://github.com/geco-bern",
-          "location_country": "Switzerland",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "GitHub",
-          "organization_url": "https://github.com/github",
-          "location_country": "USA",
-          "form_of_organization": "for-profit"
-        },
-        {
-          "organization_name": "Green Software Foundation",
-          "organization_url": "https://github.com/Green-Software-Foundation",
-          "location_country": "USA",
-          "form_of_organization": "non-profit"
-        },
-        {
-          "organization_name": "Industrial Ecology",
-          "organization_url": "https://github.com/IndEcol",
-          "location_country": "Global",
-          "form_of_organization": "non-profit"
-        },
-        {
-          "organization_name": "Irish Marine Institute",
-          "organization_url": "https://github.com/IrishMarineInstitute",
-          "location_country": "Ireland",
-          "form_of_organization": "government agency"
-        },
-        {
-          "organization_name": "LF Energy",
-          "organization_url": "https://github.com/lf-energy",
-          "location_country": "Global",
-          "form_of_organization": "collaboration"
-        },
-        {
-          "organization_name": "MobilityData IO",
-          "organization_url": "https://github.com/MobilityData",
-          "location_country": "Global",
-          "form_of_organization": "collaboration"
-        },
-        {
-          "organization_name": "Open Energy Transition",
-          "organization_url": "https://github.com/open-energy-transition",
-          "location_country": "Berlin",
-          "form_of_organization": "non-profit"
-        },
-        {
-          "organization_name": "Open Geospatial Solutions",
-          "organization_url": "https://github.com/opengeos",
-          "location_country": "Global",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "Pangeo",
-          "organization_url": "https://github.com/pangeo-data",
-          "location_country": "Global",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "RolnickLab",
-          "organization_url": "https://github.com/RolnickLab",
-          "location_country": "Canada",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "Software Underground",
-          "organization_url": "https://github.com/softwareunderground",
-          "location_country": "Canada",
-          "form_of_organization": "non-profit"
         }
       ]
     },
@@ -12246,7 +12258,7 @@
       {
         "name": "Freshwater and Hydrology",
         "kind": "sub_category",
-        "value": 57,
+        "value": 58,
         "children": [
           {
             "name": "Amanzi",
@@ -12463,6 +12475,12 @@
             "kind": "organization",
             "value": 1,
             "url": "https://github.com/swat-model"
+          },
+          {
+            "name": "SWATiverse",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/swativerse"
           },
           {
             "name": "SWOT Community",
@@ -17023,7 +17041,7 @@
             "name": "Natural Solutions",
             "kind": "organization",
             "value": 1,
-            "url": "https://github.com/naturalsolutions"
+            "url": "https://gitlab.com/natural-solutions"
           },
           {
             "name": "OBIS",
@@ -18413,7 +18431,7 @@
             "name": "Natural Solutions",
             "kind": "organization",
             "value": 1,
-            "url": "https://github.com/naturalsolutions"
+            "url": "https://gitlab.com/natural-solutions"
           },
           {
             "name": "PADAS",
@@ -18595,6 +18613,127 @@
             "kind": "organization",
             "value": 1,
             "url": "https://github.com/uncscode"
+          }
+        ]
+      },
+      {
+        "name": "Curated Lists",
+        "kind": "sub_category",
+        "value": 19,
+        "children": [
+          {
+            "name": "APA Technology Division",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/APA-Technology-Division"
+          },
+          {
+            "name": "Agri-Hub",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/Agri-Hub"
+          },
+          {
+            "name": "Arctic Basecamp's Arctic Risk",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/arctic-risk"
+          },
+          {
+            "name": "Awesome Cryosphere",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/awesome-cryosphere"
+          },
+          {
+            "name": "Awesome Spectral Indices",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/awesome-spectral-indices"
+          },
+          {
+            "name": "ESIP",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/ESIPFed"
+          },
+          {
+            "name": "GECO",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/geco-bern"
+          },
+          {
+            "name": "GitHub",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/github"
+          },
+          {
+            "name": "Green Software Foundation",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/Green-Software-Foundation"
+          },
+          {
+            "name": "Growing Data Foundation Ltd",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/growingdatafoundation"
+          },
+          {
+            "name": "Industrial Ecology",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/IndEcol"
+          },
+          {
+            "name": "Irish Marine Institute",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/IrishMarineInstitute"
+          },
+          {
+            "name": "LF Energy",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/lf-energy"
+          },
+          {
+            "name": "MobilityData IO",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/MobilityData"
+          },
+          {
+            "name": "Open Energy Transition",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/open-energy-transition"
+          },
+          {
+            "name": "Open Geospatial Solutions",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/opengeos"
+          },
+          {
+            "name": "Pangeo",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/pangeo-data"
+          },
+          {
+            "name": "RolnickLab",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/RolnickLab"
+          },
+          {
+            "name": "Software Underground",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/softwareunderground"
           }
         ]
       },
@@ -18837,121 +18976,6 @@
             "kind": "organization",
             "value": 1,
             "url": "https://github.com/ecoinvent"
-          }
-        ]
-      },
-      {
-        "name": "Curated Lists",
-        "kind": "sub_category",
-        "value": 18,
-        "children": [
-          {
-            "name": "APA Technology Division",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/APA-Technology-Division"
-          },
-          {
-            "name": "Agri-Hub",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/Agri-Hub"
-          },
-          {
-            "name": "Arctic Basecamp's Arctic Risk",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/arctic-risk"
-          },
-          {
-            "name": "Awesome Cryosphere",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/awesome-cryosphere"
-          },
-          {
-            "name": "Awesome Spectral Indices",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/awesome-spectral-indices"
-          },
-          {
-            "name": "ESIP",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/ESIPFed"
-          },
-          {
-            "name": "GECO",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/geco-bern"
-          },
-          {
-            "name": "GitHub",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/github"
-          },
-          {
-            "name": "Green Software Foundation",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/Green-Software-Foundation"
-          },
-          {
-            "name": "Industrial Ecology",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/IndEcol"
-          },
-          {
-            "name": "Irish Marine Institute",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/IrishMarineInstitute"
-          },
-          {
-            "name": "LF Energy",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/lf-energy"
-          },
-          {
-            "name": "MobilityData IO",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/MobilityData"
-          },
-          {
-            "name": "Open Energy Transition",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/open-energy-transition"
-          },
-          {
-            "name": "Open Geospatial Solutions",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/opengeos"
-          },
-          {
-            "name": "Pangeo",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/pangeo-data"
-          },
-          {
-            "name": "RolnickLab",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/RolnickLab"
-          },
-          {
-            "name": "Software Underground",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/softwareunderground"
           }
         ]
       },
