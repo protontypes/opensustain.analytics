@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:42:02.292343+00:00",
+  "generated_at": "2026-12-11T21:49:17.247375+00:00",
   "subcategories": [
     {
       "sub_category": "Energy System Modeling Frameworks",
@@ -5013,7 +5013,7 @@
     },
     {
       "sub_category": "Energy Data Accessibility and Integration",
-      "organization_count": 31,
+      "organization_count": 32,
       "organizations": [
         {
           "organization_name": "Catalyst Cooperative",
@@ -5109,6 +5109,12 @@
           "organization_name": "Our World in Data",
           "organization_url": "https://github.com/owid",
           "location_country": "UK",
+          "form_of_organization": "non-profit"
+        },
+        {
+          "organization_name": "Potsdam Integrated Assessment Modelling (PIAM)",
+          "organization_url": "https://github.com/pik-piam",
+          "location_country": "Germany",
           "form_of_organization": "non-profit"
         },
         {
@@ -16088,7 +16094,7 @@
       {
         "name": "Energy Data Accessibility and Integration",
         "kind": "sub_category",
-        "value": 31,
+        "value": 32,
         "children": [
           {
             "name": "Catalyst Cooperative",
@@ -16185,6 +16191,12 @@
             "kind": "organization",
             "value": 1,
             "url": "https://github.com/owid"
+          },
+          {
+            "name": "Potsdam Integrated Assessment Modelling (PIAM)",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/pik-piam"
           },
           {
             "name": "PowerGenome",

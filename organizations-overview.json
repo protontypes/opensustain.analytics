@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:42:02.292343+00:00",
+  "generated_at": "2026-12-11T21:49:17.247375+00:00",
   "countries": [
     {
       "iso_alpha": "USA",
@@ -20,7 +20,7 @@
       "country_name": "Germany",
       "map_eligible": true,
       "organization_count": 122,
-      "total_projects": 201
+      "total_projects": 202
     },
     {
       "iso_alpha": "GBR",
@@ -651,6 +651,15 @@
       "total_listed_projects_in_organization": 5
     },
     {
+      "organization_name": "Potsdam Integrated Assessment Modelling (PIAM)",
+      "organization_url": "https://github.com/pik-piam",
+      "organization_description": "Tools developed for use with data and models related to PIK's research.",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/29039634?v=4",
+      "location_country": "Germany",
+      "form_of_organization": "non-profit",
+      "total_listed_projects_in_organization": 5
+    },
+    {
       "organization_name": "RWTH Aachen University - E.ON Energy Research Center - Institute for Energy Efficient Buildings and Indoor Climate",
       "organization_url": "https://github.com/RWTH-EBC",
       "organization_description": "",
@@ -783,15 +792,6 @@
       "organization_icon_url": "https://avatars.githubusercontent.com/u/758944?v=4",
       "location_country": "UK",
       "form_of_organization": "community",
-      "total_listed_projects_in_organization": 4
-    },
-    {
-      "organization_name": "Potsdam Integrated Assessment Modelling (PIAM)",
-      "organization_url": "https://github.com/pik-piam",
-      "organization_description": "Tools developed for use with data and models related to PIK's research.",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/29039634?v=4",
-      "location_country": "Germany",
-      "form_of_organization": "non-profit",
       "total_listed_projects_in_organization": 4
     },
     {

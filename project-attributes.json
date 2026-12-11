@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-10T20:42:02.292343+00:00",
+  "generated_at": "2026-12-11T21:49:17.247375+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1915
+      "count": 1914
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 794
+      "count": 795
     }
   ],
   "fields": {
     "code_of_conduct": [
       {
         "label": "False",
-        "count": 2156
+        "count": 2157
       },
       {
         "label": "True",
@@ -23,13 +23,13 @@
       },
       {
         "label": "Unknown",
-        "count": 85
+        "count": 84
       }
     ],
     "contributing_guide": [
       {
         "label": "False",
-        "count": 1720
+        "count": 1721
       },
       {
         "label": "True",
@@ -37,13 +37,13 @@
       },
       {
         "label": "Unknown",
-        "count": 85
+        "count": 84
       }
     ],
     "license": [
       {
         "label": "mit",
-        "count": 692
+        "count": 693
       },
       {
         "label": "other",
@@ -59,7 +59,7 @@
       },
       {
         "label": "Unknown",
-        "count": 308
+        "count": 307
       },
       {
         "label": "bsd-3-clause",
@@ -157,11 +157,11 @@
       },
       {
         "label": "Jupyter Notebook",
-        "count": 248
+        "count": 249
       },
       {
         "label": "Unknown",
-        "count": 223
+        "count": 222
       },
       {
         "label": "C++",
@@ -407,11 +407,11 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7254
+        "count": 7286
       },
       {
         "label": "pypi",
-        "count": 3349
+        "count": 3343
       },
       {
         "label": "Unknown",
@@ -419,15 +419,15 @@
       },
       {
         "label": "docker",
-        "count": 1583
+        "count": 1580
       },
       {
         "label": "npm",
-        "count": 1517
+        "count": 1515
       },
       {
         "label": "maven",
-        "count": 682
+        "count": 681
       },
       {
         "label": "cran",
@@ -439,7 +439,7 @@
       },
       {
         "label": "julia",
-        "count": 345
+        "count": 344
       },
       {
         "label": "conda",
@@ -447,7 +447,7 @@
       },
       {
         "label": "cargo",
-        "count": 285
+        "count": 286
       },
       {
         "label": "packagist",
@@ -463,7 +463,7 @@
       },
       {
         "label": "go",
-        "count": 61
+        "count": 60
       },
       {
         "label": "hackage",
@@ -479,7 +479,7 @@
       },
       {
         "label": "nix",
-        "count": 24
+        "count": 22
       },
       {
         "label": "cocoapods",
@@ -533,11 +533,11 @@
     "platform": [
       {
         "label": "GitHub",
-        "count": 2558
+        "count": 2559
       },
       {
         "label": "Unknown",
-        "count": 85
+        "count": 84
       },
       {
         "label": "gitlab.com",
