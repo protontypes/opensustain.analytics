@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11T21:49:17.247375+00:00",
+  "generated_at": "2026-12-12T20:31:58.193417+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1914
+      "count": 1913
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 795
+      "count": 796
     }
   ],
   "fields": {
@@ -47,7 +47,7 @@
       },
       {
         "label": "other",
-        "count": 506
+        "count": 505
       },
       {
         "label": "gpl-3.0",
@@ -59,7 +59,7 @@
       },
       {
         "label": "Unknown",
-        "count": 307
+        "count": 308
       },
       {
         "label": "bsd-3-clause",
@@ -407,11 +407,11 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7286
+        "count": 7278
       },
       {
         "label": "pypi",
-        "count": 3343
+        "count": 3358
       },
       {
         "label": "Unknown",
@@ -419,11 +419,11 @@
       },
       {
         "label": "docker",
-        "count": 1580
+        "count": 1604
       },
       {
         "label": "npm",
-        "count": 1515
+        "count": 1513
       },
       {
         "label": "maven",
@@ -443,7 +443,7 @@
       },
       {
         "label": "conda",
-        "count": 334
+        "count": 335
       },
       {
         "label": "cargo",
@@ -467,7 +467,7 @@
       },
       {
         "label": "hackage",
-        "count": 41
+        "count": 42
       },
       {
         "label": "cpan",
