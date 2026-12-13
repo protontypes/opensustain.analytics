@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-12T20:31:58.193417+00:00",
+  "generated_at": "2026-12-13T19:48:23.540023+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1913
+      "count": 1914
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 796
+      "count": 795
     }
   ],
   "fields": {
@@ -407,11 +407,11 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7278
+        "count": 7282
       },
       {
         "label": "pypi",
-        "count": 3358
+        "count": 3357
       },
       {
         "label": "Unknown",
@@ -419,11 +419,11 @@
       },
       {
         "label": "docker",
-        "count": 1604
+        "count": 1602
       },
       {
         "label": "npm",
-        "count": 1513
+        "count": 1516
       },
       {
         "label": "maven",
@@ -431,7 +431,7 @@
       },
       {
         "label": "cran",
-        "count": 502
+        "count": 501
       },
       {
         "label": "nuget",
