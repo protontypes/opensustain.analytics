@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-16T00:58:47.363370+00:00",
+  "generated_at": "2026-12-16T15:53:07.314660+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1912
+      "count": 1913
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 797
+      "count": 796
     }
   ],
   "fields": {
     "code_of_conduct": [
       {
         "label": "False",
-        "count": 2154
+        "count": 2156
       },
       {
         "label": "True",
@@ -23,27 +23,27 @@
       },
       {
         "label": "Unknown",
-        "count": 87
+        "count": 85
       }
     ],
     "contributing_guide": [
       {
         "label": "False",
-        "count": 1719
+        "count": 1720
       },
       {
         "label": "True",
-        "count": 903
+        "count": 904
       },
       {
         "label": "Unknown",
-        "count": 87
+        "count": 85
       }
     ],
     "license": [
       {
         "label": "mit",
-        "count": 692
+        "count": 693
       },
       {
         "label": "other",
@@ -59,7 +59,7 @@
       },
       {
         "label": "Unknown",
-        "count": 310
+        "count": 308
       },
       {
         "label": "bsd-3-clause",
@@ -71,7 +71,7 @@
       },
       {
         "label": "gpl-2.0",
-        "count": 45
+        "count": 46
       },
       {
         "label": "lgpl-3.0",
@@ -149,7 +149,7 @@
     "language": [
       {
         "label": "Python",
-        "count": 987
+        "count": 988
       },
       {
         "label": "R",
@@ -161,7 +161,7 @@
       },
       {
         "label": "Unknown",
-        "count": 225
+        "count": 223
       },
       {
         "label": "C++",
@@ -173,7 +173,7 @@
       },
       {
         "label": "Fortran",
-        "count": 93
+        "count": 94
       },
       {
         "label": "TypeScript",
@@ -407,11 +407,11 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7289
+        "count": 7305
       },
       {
         "label": "pypi",
-        "count": 3357
+        "count": 3366
       },
       {
         "label": "Unknown",
@@ -419,11 +419,11 @@
       },
       {
         "label": "docker",
-        "count": 1597
+        "count": 1599
       },
       {
         "label": "npm",
-        "count": 1521
+        "count": 1523
       },
       {
         "label": "maven",
@@ -443,11 +443,11 @@
       },
       {
         "label": "conda",
-        "count": 337
+        "count": 327
       },
       {
         "label": "cargo",
-        "count": 286
+        "count": 285
       },
       {
         "label": "packagist",
@@ -498,11 +498,11 @@
         "count": 8
       },
       {
-        "label": "pub",
-        "count": 7
+        "label": "meteor",
+        "count": 8
       },
       {
-        "label": "meteor",
+        "label": "pub",
         "count": 7
       },
       {
@@ -533,11 +533,11 @@
     "platform": [
       {
         "label": "GitHub",
-        "count": 2556
+        "count": 2558
       },
       {
         "label": "Unknown",
-        "count": 87
+        "count": 85
       },
       {
         "label": "gitlab.com",

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T00:58:47.363370+00:00",
+  "generated_at": "2026-12-16T15:53:07.314660+00:00",
   "countries": [
     {
       "iso_alpha": "USA",
       "country_name": "United States",
       "map_eligible": true,
-      "organization_count": 338,
-      "total_projects": 597
+      "organization_count": 337,
+      "total_projects": 596
     },
     {
       "iso_alpha": "Global",
@@ -299,7 +299,7 @@
   "continent_counts": [
     {
       "continent": "America",
-      "count": 384
+      "count": 383
     },
     {
       "continent": "Europe",
@@ -333,7 +333,7 @@
     },
     {
       "form_of_organization": "unknown",
-      "count": 238
+      "count": 239
     },
     {
       "form_of_organization": "government agency",
@@ -341,7 +341,7 @@
     },
     {
       "form_of_organization": "for-profit",
-      "count": 142
+      "count": 141
     },
     {
       "form_of_organization": "non-profit",
@@ -2822,7 +2822,7 @@
     {
       "organization_name": "TransitionZero",
       "organization_url": "https://github.com/transition-zero",
-      "organization_description": "Open software and data for energy transition planning",
+      "organization_description": "Creating the global standard for power system modelling. Home of Scenario Builder, plus open source Conductor and TZ-HiGHS, our prototype fork of HiGHS.",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/73114765?v=4",
       "location_country": "UK",
       "form_of_organization": "non-profit",
@@ -6546,6 +6546,15 @@
       "total_listed_projects_in_organization": 1
     },
     {
+      "organization_name": "IBM Labs",
+      "organization_url": "https://github.com/IBM-Labs",
+      "organization_description": "IBM's experimental code organization and code is declared \"AS IS.\"",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/359235071?v=4",
+      "location_country": "",
+      "form_of_organization": "",
+      "total_listed_projects_in_organization": 1
+    },
+    {
       "organization_name": "ICES tools (development area)",
       "organization_url": "https://github.com/ices-tools-dev",
       "organization_description": "Tools under development by ICES, or by other institutes and projects",
@@ -6802,15 +6811,6 @@
       "organization_url": "https://github.com/intake",
       "organization_description": "Taking the pain out of data access and distribution",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/1469464?v=4",
-      "location_country": "USA",
-      "form_of_organization": "for-profit",
-      "total_listed_projects_in_organization": 1
-    },
-    {
-      "organization_name": "International Business Machines",
-      "organization_url": "https://github.com/IBM",
-      "organization_description": "Open Source @ IBM",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/1459110?v=4",
       "location_country": "USA",
       "form_of_organization": "for-profit",
       "total_listed_projects_in_organization": 1

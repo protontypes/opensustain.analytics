@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:58:47.363370+00:00",
+  "generated_at": "2026-12-16T15:53:07.314660+00:00",
   "subcategories": [
     {
       "sub_category": "Energy System Modeling Frameworks",
@@ -180,6 +180,12 @@
           "form_of_organization": "government agency"
         },
         {
+          "organization_name": "IBM Labs",
+          "organization_url": "https://github.com/IBM-Labs",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
           "organization_name": "IDAES",
           "organization_url": "https://github.com/IDAES",
           "location_country": "USA",
@@ -202,12 +208,6 @@
           "organization_url": "https://github.com/ie3-institute",
           "location_country": "Germany",
           "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "International Business Machines",
-          "organization_url": "https://github.com/IBM",
-          "location_country": "USA",
-          "form_of_organization": "for-profit"
         },
         {
           "organization_name": "JuMP-dev",
@@ -11238,6 +11238,12 @@
             "url": "https://github.com/GMLC-TDC"
           },
           {
+            "name": "IBM Labs",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/IBM-Labs"
+          },
+          {
             "name": "IDAES",
             "kind": "organization",
             "value": 1,
@@ -11260,12 +11266,6 @@
             "kind": "organization",
             "value": 1,
             "url": "https://github.com/ie3-institute"
-          },
-          {
-            "name": "International Business Machines",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/IBM"
           },
           {
             "name": "JuMP-dev",
