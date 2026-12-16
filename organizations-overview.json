@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:09:37.400943+00:00",
+  "generated_at": "2026-12-16T00:58:47.363370+00:00",
   "countries": [
     {
       "iso_alpha": "USA",
@@ -62,7 +62,7 @@
       "country_name": "Switzerland",
       "map_eligible": true,
       "organization_count": 22,
-      "total_projects": 27
+      "total_projects": 26
     },
     {
       "iso_alpha": "EU",
@@ -2214,15 +2214,6 @@
       "organization_icon_url": "https://avatars.githubusercontent.com/u/42609159?v=4",
       "location_country": "Global",
       "form_of_organization": "community",
-      "total_listed_projects_in_organization": 2
-    },
-    {
-      "organization_name": "Kleis Technology",
-      "organization_url": "https://github.com/kleis-technology",
-      "organization_description": "",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/69863653?v=4",
-      "location_country": "Switzerland",
-      "form_of_organization": "for-profit",
       "total_listed_projects_in_organization": 2
     },
     {
@@ -6984,6 +6975,15 @@
       "organization_icon_url": "https://avatars.githubusercontent.com/u/45228888?v=4",
       "location_country": "Germany",
       "form_of_organization": "government agency",
+      "total_listed_projects_in_organization": 1
+    },
+    {
+      "organization_name": "Kleis Technology",
+      "organization_url": "https://github.com/kleis-technology",
+      "organization_description": "",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/69863653?v=4",
+      "location_country": "Switzerland",
+      "form_of_organization": "for-profit",
       "total_listed_projects_in_organization": 1
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:09:37.400943+00:00",
+  "generated_at": "2026-12-16T00:58:47.363370+00:00",
   "subcategories": [
     {
       "sub_category": "Energy System Modeling Frameworks",
@@ -2781,7 +2781,7 @@
     },
     {
       "sub_category": "Computation and Communication",
-      "organization_count": 46,
+      "organization_count": 45,
       "organizations": [
         {
           "organization_name": "AIWattch",
@@ -2914,12 +2914,6 @@
           "organization_url": "https://github.com/hubblo-org",
           "location_country": "France",
           "form_of_organization": "community"
-        },
-        {
-          "organization_name": "Kleis Technology",
-          "organization_url": "https://github.com/kleis-technology",
-          "location_country": "Switzerland",
-          "form_of_organization": "for-profit"
         },
         {
           "organization_name": "ML.ENERGY",
@@ -13853,7 +13847,7 @@
       {
         "name": "Computation and Communication",
         "kind": "sub_category",
-        "value": 46,
+        "value": 45,
         "children": [
           {
             "name": "AIWattch",
@@ -13986,12 +13980,6 @@
             "kind": "organization",
             "value": 1,
             "url": "https://github.com/hubblo-org"
-          },
-          {
-            "name": "Kleis Technology",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/kleis-technology"
           },
           {
             "name": "ML.ENERGY",
