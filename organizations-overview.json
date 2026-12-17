@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:53:07.314660+00:00",
+  "generated_at": "2026-12-17T11:31:40.707418+00:00",
   "countries": [
     {
       "iso_alpha": "USA",
@@ -333,7 +333,7 @@
     },
     {
       "form_of_organization": "unknown",
-      "count": 239
+      "count": 240
     },
     {
       "form_of_organization": "government agency",
@@ -9153,6 +9153,15 @@
       "organization_icon_url": "https://avatars.githubusercontent.com/u/11838260?v=4",
       "location_country": "Germany",
       "form_of_organization": "academia",
+      "total_listed_projects_in_organization": 1
+    },
+    {
+      "organization_name": "Resilio",
+      "organization_url": "https://github.com/resilio-tech",
+      "organization_description": "Solutions for a sustainable world.",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/93768400?v=4",
+      "location_country": "",
+      "form_of_organization": "",
       "total_listed_projects_in_organization": 1
     },
     {

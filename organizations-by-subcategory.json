@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:53:07.314660+00:00",
+  "generated_at": "2026-12-17T11:31:40.707418+00:00",
   "subcategories": [
     {
       "sub_category": "Energy System Modeling Frameworks",
@@ -2781,7 +2781,7 @@
     },
     {
       "sub_category": "Computation and Communication",
-      "organization_count": 45,
+      "organization_count": 46,
       "organizations": [
         {
           "organization_name": "AIWattch",
@@ -2950,6 +2950,12 @@
           "organization_url": "https://github.com/rollthecloudinc",
           "location_country": "USA",
           "form_of_organization": "non-profit"
+        },
+        {
+          "organization_name": "Resilio",
+          "organization_url": "https://github.com/resilio-tech",
+          "location_country": "",
+          "form_of_organization": ""
         },
         {
           "organization_name": "SAP",
@@ -13847,7 +13853,7 @@
       {
         "name": "Computation and Communication",
         "kind": "sub_category",
-        "value": 45,
+        "value": 46,
         "children": [
           {
             "name": "AIWattch",
@@ -14016,6 +14022,12 @@
             "kind": "organization",
             "value": 1,
             "url": "https://github.com/rollthecloudinc"
+          },
+          {
+            "name": "Resilio",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/resilio-tech"
           },
           {
             "name": "SAP",

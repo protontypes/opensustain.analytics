@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T15:53:07.314660+00:00",
+  "generated_at": "2026-12-17T11:31:40.707418+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1913
+      "count": 1914
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
@@ -15,7 +15,7 @@
     "code_of_conduct": [
       {
         "label": "False",
-        "count": 2156
+        "count": 2157
       },
       {
         "label": "True",
@@ -29,7 +29,7 @@
     "contributing_guide": [
       {
         "label": "False",
-        "count": 1720
+        "count": 1721
       },
       {
         "label": "True",
@@ -47,7 +47,7 @@
       },
       {
         "label": "other",
-        "count": 504
+        "count": 505
       },
       {
         "label": "gpl-3.0",
@@ -59,7 +59,7 @@
       },
       {
         "label": "Unknown",
-        "count": 308
+        "count": 309
       },
       {
         "label": "bsd-3-clause",
@@ -71,7 +71,7 @@
       },
       {
         "label": "gpl-2.0",
-        "count": 46
+        "count": 45
       },
       {
         "label": "lgpl-3.0",
@@ -153,11 +153,11 @@
       },
       {
         "label": "R",
-        "count": 395
+        "count": 396
       },
       {
         "label": "Jupyter Notebook",
-        "count": 248
+        "count": 249
       },
       {
         "label": "Unknown",
@@ -165,7 +165,7 @@
       },
       {
         "label": "C++",
-        "count": 114
+        "count": 113
       },
       {
         "label": "HTML",
@@ -407,15 +407,15 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7305
+        "count": 7307
       },
       {
         "label": "pypi",
-        "count": 3366
+        "count": 3372
       },
       {
         "label": "Unknown",
-        "count": 2709
+        "count": 2710
       },
       {
         "label": "docker",
@@ -423,7 +423,7 @@
       },
       {
         "label": "npm",
-        "count": 1523
+        "count": 1524
       },
       {
         "label": "maven",
@@ -455,7 +455,7 @@
       },
       {
         "label": "rpm",
-        "count": 121
+        "count": 122
       },
       {
         "label": "rubygems",
@@ -475,11 +475,11 @@
       },
       {
         "label": "deb",
-        "count": 27
+        "count": 28
       },
       {
         "label": "nix",
-        "count": 20
+        "count": 22
       },
       {
         "label": "cocoapods",
@@ -533,7 +533,7 @@
     "platform": [
       {
         "label": "GitHub",
-        "count": 2558
+        "count": 2559
       },
       {
         "label": "Unknown",
