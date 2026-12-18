@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T11:31:40.707418+00:00",
+  "generated_at": "2026-12-18T08:02:41.370898+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1914
+      "count": 1913
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
@@ -23,7 +23,7 @@
       },
       {
         "label": "Unknown",
-        "count": 85
+        "count": 84
       }
     ],
     "contributing_guide": [
@@ -37,7 +37,7 @@
       },
       {
         "label": "Unknown",
-        "count": 85
+        "count": 84
       }
     ],
     "license": [
@@ -59,7 +59,7 @@
       },
       {
         "label": "Unknown",
-        "count": 309
+        "count": 308
       },
       {
         "label": "bsd-3-clause",
@@ -161,7 +161,7 @@
       },
       {
         "label": "Unknown",
-        "count": 223
+        "count": 222
       },
       {
         "label": "C++",
@@ -407,7 +407,7 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7307
+        "count": 7309
       },
       {
         "label": "pypi",
@@ -415,7 +415,7 @@
       },
       {
         "label": "Unknown",
-        "count": 2710
+        "count": 2709
       },
       {
         "label": "docker",
@@ -537,7 +537,7 @@
       },
       {
         "label": "Unknown",
-        "count": 85
+        "count": 84
       },
       {
         "label": "gitlab.com",

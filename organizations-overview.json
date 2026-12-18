@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:31:40.707418+00:00",
+  "generated_at": "2026-12-18T08:02:41.370898+00:00",
   "countries": [
     {
       "iso_alpha": "USA",
@@ -1624,9 +1624,9 @@
     },
     {
       "organization_name": "BONSAI",
-      "organization_url": "https://github.com/BONSAMURAIS",
-      "organization_description": "An organisation dedicated to create and maintain a truly global Open Source Database for product footprinting",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/25032243?v=4",
+      "organization_url": "https://gitlab.com/bonsamurais",
+      "organization_description": "",
+      "organization_icon_url": "https://gitlab.com/uploads/-/system/group/avatar/77028262/BONSAI-logo.png?v=1732042489",
       "location_country": "",
       "form_of_organization": "",
       "total_listed_projects_in_organization": 2
