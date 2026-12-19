@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T11:02:12.857060+00:00",
+  "generated_at": "2026-12-19T10:32:52.271588+00:00",
   "countries": [
     {
       "iso_alpha": "USA",
       "country_name": "United States",
       "map_eligible": true,
-      "organization_count": 337,
-      "total_projects": 596
+      "organization_count": 336,
+      "total_projects": 593
     },
     {
       "iso_alpha": "Global",
@@ -299,7 +299,7 @@
   "continent_counts": [
     {
       "continent": "America",
-      "count": 383
+      "count": 382
     },
     {
       "continent": "Europe",
@@ -333,11 +333,11 @@
     },
     {
       "form_of_organization": "unknown",
-      "count": 240
+      "count": 241
     },
     {
       "form_of_organization": "government agency",
-      "count": 188
+      "count": 187
     },
     {
       "form_of_organization": "for-profit",
@@ -369,7 +369,7 @@
       "organization_icon_url": "https://avatars.githubusercontent.com/u/1906800?v=4",
       "location_country": "",
       "form_of_organization": "",
-      "total_listed_projects_in_organization": 43
+      "total_listed_projects_in_organization": 44
     },
     {
       "organization_name": "U.S. Environmental Protection Agency",
@@ -1228,11 +1228,11 @@
     },
     {
       "organization_name": "Office of Data Science and Informatics",
-      "organization_url": "https://github.com/NASA-IMPACT",
+      "organization_url": "https://github.com/team-odsi",
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/22798984?v=4",
-      "location_country": "USA",
-      "form_of_organization": "government agency",
+      "location_country": "",
+      "form_of_organization": "",
       "total_listed_projects_in_organization": 3
     },
     {

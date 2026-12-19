@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:02:12.857060+00:00",
+  "generated_at": "2026-12-19T10:32:52.271588+00:00",
   "subcategories": [
     {
       "sub_category": "Energy System Modeling Frameworks",
@@ -3199,9 +3199,9 @@
         },
         {
           "organization_name": "Office of Data Science and Informatics",
-          "organization_url": "https://github.com/NASA-IMPACT",
-          "location_country": "USA",
-          "form_of_organization": "government agency"
+          "organization_url": "https://github.com/team-odsi",
+          "location_country": "",
+          "form_of_organization": ""
         },
         {
           "organization_name": "Open Climate Fix",
@@ -4915,9 +4915,9 @@
         },
         {
           "organization_name": "Office of Data Science and Informatics",
-          "organization_url": "https://github.com/NASA-IMPACT",
-          "location_country": "USA",
-          "form_of_organization": "government agency"
+          "organization_url": "https://github.com/team-odsi",
+          "location_country": "",
+          "form_of_organization": ""
         },
         {
           "organization_name": "Open Geospatial Solutions",
@@ -6805,9 +6805,9 @@
         },
         {
           "organization_name": "Office of Data Science and Informatics",
-          "organization_url": "https://github.com/NASA-IMPACT",
-          "location_country": "USA",
-          "form_of_organization": "government agency"
+          "organization_url": "https://github.com/team-odsi",
+          "location_country": "",
+          "form_of_organization": ""
         },
         {
           "organization_name": "OpenLitterMap",
@@ -14274,7 +14274,7 @@
             "name": "Office of Data Science and Informatics",
             "kind": "organization",
             "value": 1,
-            "url": "https://github.com/NASA-IMPACT"
+            "url": "https://github.com/team-odsi"
           },
           {
             "name": "Open Climate Fix",
@@ -15997,7 +15997,7 @@
             "name": "Office of Data Science and Informatics",
             "kind": "organization",
             "value": 1,
-            "url": "https://github.com/NASA-IMPACT"
+            "url": "https://github.com/team-odsi"
           },
           {
             "name": "Open Geospatial Solutions",
@@ -17899,7 +17899,7 @@
             "name": "Office of Data Science and Informatics",
             "kind": "organization",
             "value": 1,
-            "url": "https://github.com/NASA-IMPACT"
+            "url": "https://github.com/team-odsi"
           },
           {
             "name": "OpenLitterMap",

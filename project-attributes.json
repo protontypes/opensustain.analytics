@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T11:02:12.857060+00:00",
+  "generated_at": "2026-12-19T10:32:52.271588+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1913
+      "count": 1914
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
@@ -15,7 +15,7 @@
     "code_of_conduct": [
       {
         "label": "False",
-        "count": 2157
+        "count": 2158
       },
       {
         "label": "True",
@@ -29,7 +29,7 @@
     "contributing_guide": [
       {
         "label": "False",
-        "count": 1721
+        "count": 1722
       },
       {
         "label": "True",
@@ -55,7 +55,7 @@
       },
       {
         "label": "apache-2.0",
-        "count": 328
+        "count": 329
       },
       {
         "label": "Unknown",
@@ -181,7 +181,7 @@
       },
       {
         "label": "Julia",
-        "count": 79
+        "count": 80
       },
       {
         "label": "JavaScript",
@@ -407,19 +407,19 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7311
+        "count": 7320
       },
       {
         "label": "pypi",
-        "count": 3373
+        "count": 3375
       },
       {
         "label": "Unknown",
-        "count": 2709
+        "count": 2710
       },
       {
         "label": "docker",
-        "count": 1599
+        "count": 1600
       },
       {
         "label": "npm",
@@ -439,7 +439,7 @@
       },
       {
         "label": "julia",
-        "count": 343
+        "count": 347
       },
       {
         "label": "conda",
@@ -447,7 +447,7 @@
       },
       {
         "label": "cargo",
-        "count": 285
+        "count": 283
       },
       {
         "label": "packagist",
@@ -510,12 +510,12 @@
         "count": 6
       },
       {
-        "label": "deno",
+        "label": "alpm",
         "count": 4
       },
       {
-        "label": "alpm",
-        "count": 3
+        "label": "deno",
+        "count": 4
       },
       {
         "label": "homebrew",
@@ -533,7 +533,7 @@
     "platform": [
       {
         "label": "GitHub",
-        "count": 2559
+        "count": 2560
       },
       {
         "label": "Unknown",
