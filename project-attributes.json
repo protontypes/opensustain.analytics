@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T10:32:52.271588+00:00",
+  "generated_at": "2026-12-20T10:41:10.034989+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1914
+      "count": 1912
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 796
+      "count": 798
     }
   ],
   "fields": {
@@ -149,7 +149,7 @@
     "language": [
       {
         "label": "Python",
-        "count": 988
+        "count": 990
       },
       {
         "label": "R",
@@ -157,7 +157,7 @@
       },
       {
         "label": "Jupyter Notebook",
-        "count": 249
+        "count": 248
       },
       {
         "label": "Unknown",
@@ -165,7 +165,7 @@
       },
       {
         "label": "C++",
-        "count": 113
+        "count": 112
       },
       {
         "label": "HTML",
@@ -173,7 +173,7 @@
       },
       {
         "label": "Fortran",
-        "count": 94
+        "count": 93
       },
       {
         "label": "TypeScript",
@@ -252,24 +252,28 @@
         "count": 5
       },
       {
-        "label": "Scala",
-        "count": 4
-      },
-      {
         "label": "CSS",
         "count": 4
       },
       {
-        "label": "Groovy",
-        "count": 3
+        "label": "Scala",
+        "count": 4
       },
       {
         "label": "Swift",
         "count": 3
       },
       {
+        "label": "Groovy",
+        "count": 3
+      },
+      {
         "label": "SCSS",
         "count": 3
+      },
+      {
+        "label": "Perl",
+        "count": 2
       },
       {
         "label": "NCL",
@@ -284,23 +288,19 @@
         "count": 2
       },
       {
-        "label": "Haskell",
-        "count": 2
-      },
-      {
         "label": "Dockerfile",
         "count": 2
       },
       {
-        "label": "Perl",
+        "label": "Haskell",
         "count": 2
       },
       {
-        "label": "Haml",
+        "label": "TSQL",
         "count": 1
       },
       {
-        "label": "PureBasic",
+        "label": "Haml",
         "count": 1
       },
       {
@@ -308,15 +308,15 @@
         "count": 1
       },
       {
+        "label": "PureBasic",
+        "count": 1
+      },
+      {
+        "label": "Clojure",
+        "count": 1
+      },
+      {
         "label": "Standard ML",
-        "count": 1
-      },
-      {
-        "label": "F#",
-        "count": 1
-      },
-      {
-        "label": "TSQL",
         "count": 1
       },
       {
@@ -324,11 +324,11 @@
         "count": 1
       },
       {
-        "label": "Propeller Spin",
+        "label": "F#",
         "count": 1
       },
       {
-        "label": "Clojure",
+        "label": "Propeller Spin",
         "count": 1
       },
       {
@@ -337,6 +337,10 @@
       },
       {
         "label": "ReScript",
+        "count": 1
+      },
+      {
+        "label": "EJS",
         "count": 1
       },
       {
@@ -352,7 +356,7 @@
         "count": 1
       },
       {
-        "label": "EJS",
+        "label": "Odin",
         "count": 1
       },
       {
@@ -407,7 +411,7 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7320
+        "count": 7323
       },
       {
         "label": "pypi",
