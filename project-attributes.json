@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:41:10.034989+00:00",
+  "generated_at": "2026-12-21T12:47:54.656876+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
@@ -8,7 +8,7 @@
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 798
+      "count": 799
     }
   ],
   "fields": {
@@ -23,21 +23,21 @@
       },
       {
         "label": "Unknown",
-        "count": 84
+        "count": 85
       }
     ],
     "contributing_guide": [
       {
         "label": "False",
-        "count": 1722
+        "count": 1721
       },
       {
         "label": "True",
-        "count": 904
+        "count": 905
       },
       {
         "label": "Unknown",
-        "count": 84
+        "count": 85
       }
     ],
     "license": [
@@ -59,7 +59,7 @@
       },
       {
         "label": "Unknown",
-        "count": 308
+        "count": 309
       },
       {
         "label": "bsd-3-clause",
@@ -161,7 +161,7 @@
       },
       {
         "label": "Unknown",
-        "count": 222
+        "count": 223
       },
       {
         "label": "C++",
@@ -411,7 +411,7 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7323
+        "count": 7325
       },
       {
         "label": "pypi",
@@ -419,7 +419,7 @@
       },
       {
         "label": "Unknown",
-        "count": 2710
+        "count": 2711
       },
       {
         "label": "docker",
@@ -431,7 +431,7 @@
       },
       {
         "label": "maven",
-        "count": 681
+        "count": 682
       },
       {
         "label": "cran",
@@ -447,7 +447,7 @@
       },
       {
         "label": "conda",
-        "count": 327
+        "count": 326
       },
       {
         "label": "cargo",
@@ -541,7 +541,7 @@
       },
       {
         "label": "Unknown",
-        "count": 84
+        "count": 85
       },
       {
         "label": "gitlab.com",
