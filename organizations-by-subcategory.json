@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:30:17.982052+00:00",
+  "generated_at": "2026-12-23T12:04:49.013549+00:00",
   "subcategories": [
     {
       "sub_category": "Energy System Modeling Frameworks",
@@ -4129,7 +4129,7 @@
         },
         {
           "organization_name": "BONSAI",
-          "organization_url": "https://gitlab.com/bonsamurais",
+          "organization_url": "https://github.com/BONSAMURAIS",
           "location_country": "",
           "form_of_organization": ""
         },
@@ -7777,7 +7777,7 @@
       "organizations": [
         {
           "organization_name": "BONSAI",
-          "organization_url": "https://gitlab.com/bonsamurais",
+          "organization_url": "https://github.com/BONSAMURAIS",
           "location_country": "",
           "form_of_organization": ""
         },
@@ -15208,7 +15208,7 @@
             "name": "BONSAI",
             "kind": "organization",
             "value": 1,
-            "url": "https://gitlab.com/bonsamurais"
+            "url": "https://github.com/BONSAMURAIS"
           },
           {
             "name": "C2SM-RCM",
@@ -18879,7 +18879,7 @@
             "name": "BONSAI",
             "kind": "organization",
             "value": 1,
-            "url": "https://gitlab.com/bonsamurais"
+            "url": "https://github.com/BONSAMURAIS"
           },
           {
             "name": "Brightway LCA Software Framework",

@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-22T12:30:17.982052+00:00",
+  "generated_at": "2026-12-23T12:04:49.013549+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1913
+      "count": 1914
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 797
+      "count": 798
     }
   ],
   "fields": {
     "code_of_conduct": [
       {
         "label": "False",
-        "count": 2158
+        "count": 2157
       },
       {
         "label": "True",
@@ -23,7 +23,7 @@
       },
       {
         "label": "Unknown",
-        "count": 84
+        "count": 87
       }
     ],
     "contributing_guide": [
@@ -33,11 +33,11 @@
       },
       {
         "label": "True",
-        "count": 905
+        "count": 904
       },
       {
         "label": "Unknown",
-        "count": 84
+        "count": 87
       }
     ],
     "license": [
@@ -59,7 +59,7 @@
       },
       {
         "label": "Unknown",
-        "count": 308
+        "count": 310
       },
       {
         "label": "bsd-3-clause",
@@ -161,7 +161,7 @@
       },
       {
         "label": "Unknown",
-        "count": 222
+        "count": 224
       },
       {
         "label": "C++",
@@ -411,23 +411,23 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7329
+        "count": 7337
       },
       {
         "label": "pypi",
-        "count": 3373
+        "count": 3377
       },
       {
         "label": "Unknown",
-        "count": 2710
+        "count": 2712
       },
       {
         "label": "docker",
-        "count": 1601
+        "count": 1602
       },
       {
         "label": "npm",
-        "count": 1526
+        "count": 1531
       },
       {
         "label": "maven",
@@ -537,11 +537,11 @@
     "platform": [
       {
         "label": "GitHub",
-        "count": 2560
+        "count": 2559
       },
       {
         "label": "Unknown",
-        "count": 84
+        "count": 87
       },
       {
         "label": "gitlab.com",
