@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:04:49.013549+00:00",
+  "generated_at": "2026-12-24T12:14:14.300030+00:00",
   "subcategories": [
     {
       "sub_category": "Energy System Modeling Frameworks",
@@ -4129,7 +4129,7 @@
         },
         {
           "organization_name": "BONSAI",
-          "organization_url": "https://github.com/BONSAMURAIS",
+          "organization_url": "https://gitlab.com/bonsamurais",
           "location_country": "",
           "form_of_organization": ""
         },
@@ -5965,9 +5965,9 @@
         },
         {
           "organization_name": "Natural Solutions",
-          "organization_url": "https://github.com/naturalsolutions",
-          "location_country": "Global",
-          "form_of_organization": "for-profit"
+          "organization_url": "https://gitlab.com/natural-solutions",
+          "location_country": "",
+          "form_of_organization": ""
         },
         {
           "organization_name": "OBIS",
@@ -7345,9 +7345,9 @@
         },
         {
           "organization_name": "Natural Solutions",
-          "organization_url": "https://github.com/naturalsolutions",
-          "location_country": "Global",
-          "form_of_organization": "for-profit"
+          "organization_url": "https://gitlab.com/natural-solutions",
+          "location_country": "",
+          "form_of_organization": ""
         },
         {
           "organization_name": "PADAS",
@@ -7777,7 +7777,7 @@
       "organizations": [
         {
           "organization_name": "BONSAI",
-          "organization_url": "https://github.com/BONSAMURAIS",
+          "organization_url": "https://gitlab.com/bonsamurais",
           "location_country": "",
           "form_of_organization": ""
         },
@@ -15208,7 +15208,7 @@
             "name": "BONSAI",
             "kind": "organization",
             "value": 1,
-            "url": "https://github.com/BONSAMURAIS"
+            "url": "https://gitlab.com/bonsamurais"
           },
           {
             "name": "C2SM-RCM",
@@ -17053,7 +17053,7 @@
             "name": "Natural Solutions",
             "kind": "organization",
             "value": 1,
-            "url": "https://github.com/naturalsolutions"
+            "url": "https://gitlab.com/natural-solutions"
           },
           {
             "name": "OBIS",
@@ -18443,7 +18443,7 @@
             "name": "Natural Solutions",
             "kind": "organization",
             "value": 1,
-            "url": "https://github.com/naturalsolutions"
+            "url": "https://gitlab.com/natural-solutions"
           },
           {
             "name": "PADAS",
@@ -18879,7 +18879,7 @@
             "name": "BONSAI",
             "kind": "organization",
             "value": 1,
-            "url": "https://github.com/BONSAMURAIS"
+            "url": "https://gitlab.com/bonsamurais"
           },
           {
             "name": "Brightway LCA Software Framework",
