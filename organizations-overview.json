@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T12:00:45.754703+00:00",
+  "generated_at": "2026-12-25T20:26:51.779324+00:00",
   "countries": [
     {
       "iso_alpha": "USA",
       "country_name": "United States",
       "map_eligible": true,
-      "organization_count": 336,
-      "total_projects": 593
+      "organization_count": 337,
+      "total_projects": 637
     },
     {
       "iso_alpha": "Global",
@@ -299,7 +299,7 @@
   "continent_counts": [
     {
       "continent": "America",
-      "count": 382
+      "count": 383
     },
     {
       "continent": "Europe",
@@ -333,11 +333,11 @@
     },
     {
       "form_of_organization": "unknown",
-      "count": 242
+      "count": 241
     },
     {
       "form_of_organization": "government agency",
-      "count": 187
+      "count": 188
     },
     {
       "form_of_organization": "for-profit",
@@ -364,11 +364,11 @@
     },
     {
       "organization_name": "National Laboratory of the Rockies",
-      "organization_url": "https://github.com/NatLabRockies",
-      "organization_description": "",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/1906800?v=4",
-      "location_country": "",
-      "form_of_organization": "",
+      "organization_url": "https://github.com/e-mission",
+      "organization_description": "Enables people to track their travel modes—by car, bus, bike or walking and measure their associated energy use and carbon footprint.",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/10713694?v=4",
+      "location_country": "USA",
+      "form_of_organization": "government agency",
       "total_listed_projects_in_organization": 44
     },
     {
