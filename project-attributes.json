@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-24T12:14:14.300030+00:00",
+  "generated_at": "2026-12-25T12:00:45.754703+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1918
+      "count": 1917
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 795
+      "count": 796
     }
   ],
   "fields": {
     "code_of_conduct": [
       {
         "label": "False",
-        "count": 2157
+        "count": 2156
       },
       {
         "label": "True",
-        "count": 468
+        "count": 469
       },
       {
         "label": "Unknown",
@@ -411,11 +411,11 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7345
+        "count": 7357
       },
       {
         "label": "pypi",
-        "count": 3380
+        "count": 3384
       },
       {
         "label": "Unknown",
@@ -443,7 +443,7 @@
       },
       {
         "label": "julia",
-        "count": 350
+        "count": 354
       },
       {
         "label": "conda",
@@ -451,7 +451,7 @@
       },
       {
         "label": "cargo",
-        "count": 283
+        "count": 284
       },
       {
         "label": "packagist",
