@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-25T20:33:58.051553+00:00",
+  "generated_at": "2026-12-26T11:32:11.483137+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1917
+      "count": 1920
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 796
+      "count": 797
     }
   ],
   "fields": {
     "code_of_conduct": [
       {
         "label": "False",
-        "count": 2156
+        "count": 2159
       },
       {
         "label": "True",
-        "count": 469
+        "count": 470
       },
       {
         "label": "Unknown",
@@ -29,11 +29,11 @@
     "contributing_guide": [
       {
         "label": "False",
-        "count": 1721
+        "count": 1722
       },
       {
         "label": "True",
-        "count": 904
+        "count": 907
       },
       {
         "label": "Unknown",
@@ -43,11 +43,11 @@
     "license": [
       {
         "label": "mit",
-        "count": 693
+        "count": 694
       },
       {
         "label": "other",
-        "count": 505
+        "count": 506
       },
       {
         "label": "gpl-3.0",
@@ -55,7 +55,7 @@
       },
       {
         "label": "apache-2.0",
-        "count": 329
+        "count": 330
       },
       {
         "label": "Unknown",
@@ -67,7 +67,7 @@
       },
       {
         "label": "agpl-3.0",
-        "count": 88
+        "count": 89
       },
       {
         "label": "gpl-2.0",
@@ -153,7 +153,7 @@
       },
       {
         "label": "R",
-        "count": 396
+        "count": 397
       },
       {
         "label": "Jupyter Notebook",
@@ -185,7 +185,7 @@
       },
       {
         "label": "JavaScript",
-        "count": 76
+        "count": 78
       },
       {
         "label": "Java",
@@ -212,12 +212,12 @@
         "count": 15
       },
       {
-        "label": "Modelica",
+        "label": "Rust",
         "count": 14
       },
       {
-        "label": "Rust",
-        "count": 13
+        "label": "Modelica",
+        "count": 14
       },
       {
         "label": "Kotlin",
@@ -411,7 +411,7 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7357
+        "count": 7393
       },
       {
         "label": "pypi",
@@ -419,7 +419,7 @@
       },
       {
         "label": "Unknown",
-        "count": 2713
+        "count": 2717
       },
       {
         "label": "docker",
@@ -427,7 +427,7 @@
       },
       {
         "label": "npm",
-        "count": 1531
+        "count": 1533
       },
       {
         "label": "maven",
@@ -435,7 +435,7 @@
       },
       {
         "label": "cran",
-        "count": 501
+        "count": 502
       },
       {
         "label": "nuget",
@@ -447,7 +447,7 @@
       },
       {
         "label": "conda",
-        "count": 326
+        "count": 327
       },
       {
         "label": "cargo",
@@ -459,7 +459,7 @@
       },
       {
         "label": "rpm",
-        "count": 122
+        "count": 121
       },
       {
         "label": "rubygems",
@@ -537,7 +537,7 @@
     "platform": [
       {
         "label": "GitHub",
-        "count": 2559
+        "count": 2563
       },
       {
         "label": "Unknown",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:33:58.051553+00:00",
+  "generated_at": "2026-12-26T11:32:11.483137+00:00",
   "countries": [
     {
       "iso_alpha": "USA",
@@ -13,7 +13,7 @@
       "country_name": "Global",
       "map_eligible": false,
       "organization_count": 301,
-      "total_projects": 425
+      "total_projects": 426
     },
     {
       "iso_alpha": "DEU",
@@ -27,7 +27,7 @@
       "country_name": "United Kingdom",
       "map_eligible": true,
       "organization_count": 58,
-      "total_projects": 94
+      "total_projects": 95
     },
     {
       "iso_alpha": "FRA",
@@ -1902,6 +1902,15 @@
       "total_listed_projects_in_organization": 2
     },
     {
+      "organization_name": "DigitalPebble Ltd",
+      "organization_url": "https://github.com/DigitalPebble",
+      "organization_description": "",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/1726647?v=4",
+      "location_country": "UK",
+      "form_of_organization": "non-profit",
+      "total_listed_projects_in_organization": 2
+    },
+    {
       "organization_name": "Dryland Ecology",
       "organization_url": "https://github.com/DrylandEcology",
       "organization_description": "",
@@ -2142,6 +2151,15 @@
       "organization_icon_url": "https://avatars.githubusercontent.com/u/97227681?v=4",
       "location_country": "",
       "form_of_organization": "",
+      "total_listed_projects_in_organization": 2
+    },
+    {
+      "organization_name": "Greenstand",
+      "organization_url": "https://github.com/Greenstand",
+      "organization_description": "Treetracker - Addressing Poverty and Climate Change through transparency in tree growing efforts",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/25363578?v=4",
+      "location_country": "Global",
+      "form_of_organization": "non-profit",
       "total_listed_projects_in_organization": 2
     },
     {
@@ -4998,15 +5016,6 @@
       "total_listed_projects_in_organization": 1
     },
     {
-      "organization_name": "DigitalPebble Ltd",
-      "organization_url": "https://github.com/DigitalPebble",
-      "organization_description": "",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/1726647?v=4",
-      "location_country": "UK",
-      "form_of_organization": "non-profit",
-      "total_listed_projects_in_organization": 1
-    },
-    {
       "organization_name": "Donald Danforth Plant Science Center",
       "organization_url": "https://github.com/danforthcenter",
       "organization_description": "Our Mission: Improve the Human Condition Through Plant Science",
@@ -6165,15 +6174,6 @@
       "organization_icon_url": "https://avatars.githubusercontent.com/u/148837355?v=4",
       "location_country": "Global",
       "form_of_organization": "community",
-      "total_listed_projects_in_organization": 1
-    },
-    {
-      "organization_name": "Greenstand",
-      "organization_url": "https://github.com/Greenstand",
-      "organization_description": "Treetracker - Addressing Poverty and Climate Change through transparency in tree growing efforts",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/25363578?v=4",
-      "location_country": "Global",
-      "form_of_organization": "non-profit",
       "total_listed_projects_in_organization": 1
     },
     {
