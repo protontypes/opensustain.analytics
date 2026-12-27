@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T11:32:11.483137+00:00",
+  "generated_at": "2026-12-27T11:40:46.577681+00:00",
   "countries": [
     {
       "iso_alpha": "USA",
       "country_name": "United States",
       "map_eligible": true,
-      "organization_count": 337,
-      "total_projects": 637
+      "organization_count": 336,
+      "total_projects": 593
     },
     {
       "iso_alpha": "Global",
@@ -299,7 +299,7 @@
   "continent_counts": [
     {
       "continent": "America",
-      "count": 383
+      "count": 382
     },
     {
       "continent": "Europe",
@@ -333,11 +333,11 @@
     },
     {
       "form_of_organization": "unknown",
-      "count": 241
+      "count": 242
     },
     {
       "form_of_organization": "government agency",
-      "count": 188
+      "count": 187
     },
     {
       "form_of_organization": "for-profit",
@@ -364,11 +364,11 @@
     },
     {
       "organization_name": "National Laboratory of the Rockies",
-      "organization_url": "https://github.com/e-mission",
-      "organization_description": "Enables people to track their travel modes—by car, bus, bike or walking and measure their associated energy use and carbon footprint.",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/10713694?v=4",
-      "location_country": "USA",
-      "form_of_organization": "government agency",
+      "organization_url": "https://github.com/NatLabRockies",
+      "organization_description": "",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/1906800?v=4",
+      "location_country": "",
+      "form_of_organization": "",
       "total_listed_projects_in_organization": 44
     },
     {
@@ -1624,9 +1624,9 @@
     },
     {
       "organization_name": "BONSAI",
-      "organization_url": "https://gitlab.com/bonsamurais",
-      "organization_description": "",
-      "organization_icon_url": "https://gitlab.com/uploads/-/system/group/avatar/77028262/BONSAI-logo.png?v=1732042489",
+      "organization_url": "https://github.com/BONSAMURAIS",
+      "organization_description": "An organisation dedicated to create and maintain a truly global Open Source Database for product footprinting",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/25032243?v=4",
       "location_country": "",
       "form_of_organization": "",
       "total_listed_projects_in_organization": 2
