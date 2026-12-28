@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-27T11:40:46.577681+00:00",
+  "generated_at": "2026-12-28T13:26:28.743044+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1920
+      "count": 1922
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 797
+      "count": 795
     }
   ],
   "fields": {
@@ -411,7 +411,7 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7409
+        "count": 7417
       },
       {
         "label": "pypi",
@@ -439,7 +439,7 @@
       },
       {
         "label": "nuget",
-        "count": 384
+        "count": 385
       },
       {
         "label": "julia",
@@ -451,7 +451,7 @@
       },
       {
         "label": "cargo",
-        "count": 286
+        "count": 287
       },
       {
         "label": "packagist",
