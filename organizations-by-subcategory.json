@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:18:28.959046+00:00",
+  "generated_at": "2026-12-29T13:24:07.917115+00:00",
   "subcategories": [
     {
       "sub_category": "Energy System Modeling Frameworks",
@@ -2781,7 +2781,7 @@
     },
     {
       "sub_category": "Computation and Communication",
-      "organization_count": 46,
+      "organization_count": 47,
       "organizations": [
         {
           "organization_name": "AIWattch",
@@ -2896,6 +2896,12 @@
           "organization_url": "https://github.com/greensoftwarelab",
           "location_country": "Portugal",
           "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "Green Web Foundation",
+          "organization_url": "https://github.com/thegreenwebfoundation",
+          "location_country": "Netherlands",
+          "form_of_organization": "non-profit"
         },
         {
           "organization_name": "Hawkins\\Brown Digital Design",
@@ -4129,7 +4135,7 @@
         },
         {
           "organization_name": "BONSAI",
-          "organization_url": "https://github.com/BONSAMURAIS",
+          "organization_url": "https://gitlab.com/bonsamurais",
           "location_country": "",
           "form_of_organization": ""
         },
@@ -7777,7 +7783,7 @@
       "organizations": [
         {
           "organization_name": "BONSAI",
-          "organization_url": "https://github.com/BONSAMURAIS",
+          "organization_url": "https://gitlab.com/bonsamurais",
           "location_country": "",
           "form_of_organization": ""
         },
@@ -13859,7 +13865,7 @@
       {
         "name": "Computation and Communication",
         "kind": "sub_category",
-        "value": 46,
+        "value": 47,
         "children": [
           {
             "name": "AIWattch",
@@ -13974,6 +13980,12 @@
             "kind": "organization",
             "value": 1,
             "url": "https://github.com/greensoftwarelab"
+          },
+          {
+            "name": "Green Web Foundation",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/thegreenwebfoundation"
           },
           {
             "name": "Hawkins\\Brown Digital Design",
@@ -15214,7 +15226,7 @@
             "name": "BONSAI",
             "kind": "organization",
             "value": 1,
-            "url": "https://github.com/BONSAMURAIS"
+            "url": "https://gitlab.com/bonsamurais"
           },
           {
             "name": "C2SM-RCM",
@@ -18885,7 +18897,7 @@
             "name": "BONSAI",
             "kind": "organization",
             "value": 1,
-            "url": "https://github.com/BONSAMURAIS"
+            "url": "https://gitlab.com/bonsamurais"
           },
           {
             "name": "Brightway LCA Software Framework",

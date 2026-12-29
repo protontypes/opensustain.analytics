@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:18:28.959046+00:00",
+  "generated_at": "2026-12-29T13:24:07.917115+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
@@ -411,11 +411,11 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7420
+        "count": 7424
       },
       {
         "label": "pypi",
-        "count": 3389
+        "count": 3390
       },
       {
         "label": "Unknown",
@@ -423,7 +423,7 @@
       },
       {
         "label": "docker",
-        "count": 1606
+        "count": 1610
       },
       {
         "label": "npm",
@@ -494,6 +494,10 @@
         "count": 15
       },
       {
+        "label": "pre-commit",
+        "count": 12
+      },
+      {
         "label": "swiftpm",
         "count": 10
       },
@@ -530,11 +534,15 @@
         "count": 2
       },
       {
+        "label": "helm",
+        "count": 1
+      },
+      {
         "label": "bazel",
         "count": 1
       },
       {
-        "label": "pre-commit",
+        "label": "git",
         "count": 1
       }
     ],

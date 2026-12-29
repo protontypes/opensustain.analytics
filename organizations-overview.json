@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:18:28.959046+00:00",
+  "generated_at": "2026-12-29T13:24:07.917115+00:00",
   "countries": [
     {
       "iso_alpha": "USA",
@@ -44,18 +44,18 @@
       "total_projects": 65
     },
     {
+      "iso_alpha": "NLD",
+      "country_name": "Netherlands",
+      "map_eligible": true,
+      "organization_count": 31,
+      "total_projects": 48
+    },
+    {
       "iso_alpha": "AUS",
       "country_name": "Australia",
       "map_eligible": true,
       "organization_count": 31,
       "total_projects": 46
-    },
-    {
-      "iso_alpha": "NLD",
-      "country_name": "Netherlands",
-      "map_eligible": true,
-      "organization_count": 30,
-      "total_projects": 48
     },
     {
       "iso_alpha": "CHE",
@@ -298,11 +298,11 @@
   ],
   "continent_counts": [
     {
-      "continent": "America",
-      "count": 382
+      "continent": "Europe",
+      "count": 383
     },
     {
-      "continent": "Europe",
+      "continent": "America",
       "count": 382
     },
     {
@@ -345,7 +345,7 @@
     },
     {
       "form_of_organization": "non-profit",
-      "count": 121
+      "count": 122
     },
     {
       "form_of_organization": "collaboration",
@@ -1425,15 +1425,6 @@
       "total_listed_projects_in_organization": 3
     },
     {
-      "organization_name": "The Green Web Foundation",
-      "organization_url": "https://github.com/thegreenwebfoundation",
-      "organization_description": "The Green Web Foundation - Let's make the web green",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/8995024?v=4",
-      "location_country": "Netherlands",
-      "form_of_organization": "non-profit",
-      "total_listed_projects_in_organization": 3
-    },
-    {
       "organization_name": "UMR AMAP",
       "organization_url": "https://github.com/umr-amap",
       "organization_description": "Botanique et modélisation de l'architecture des plantes et des végétations",
@@ -1633,9 +1624,9 @@
     },
     {
       "organization_name": "BONSAI",
-      "organization_url": "https://github.com/BONSAMURAIS",
-      "organization_description": "An organisation dedicated to create and maintain a truly global Open Source Database for product footprinting",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/25032243?v=4",
+      "organization_url": "https://gitlab.com/bonsamurais",
+      "organization_description": "",
+      "organization_icon_url": "https://gitlab.com/uploads/-/system/group/avatar/77028262/BONSAI-logo.png?v=1732042489",
       "location_country": "",
       "form_of_organization": "",
       "total_listed_projects_in_organization": 2
@@ -2808,6 +2799,15 @@
       "organization_icon_url": "https://avatars.githubusercontent.com/u/106666860?v=4",
       "location_country": "Germany",
       "form_of_organization": "community",
+      "total_listed_projects_in_organization": 2
+    },
+    {
+      "organization_name": "The Green Web Foundation",
+      "organization_url": "https://github.com/thegreenwebfoundation",
+      "organization_description": "The Green Web Foundation - Let's make the web green",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/8995024?v=4",
+      "location_country": "Netherlands",
+      "form_of_organization": "non-profit",
       "total_listed_projects_in_organization": 2
     },
     {
@@ -6156,6 +6156,15 @@
       "organization_icon_url": "https://avatars.githubusercontent.com/u/11410556?v=4",
       "location_country": "Portugal",
       "form_of_organization": "academia",
+      "total_listed_projects_in_organization": 1
+    },
+    {
+      "organization_name": "Green Web Foundation",
+      "organization_url": "https://github.com/thegreenwebfoundation",
+      "organization_description": "Green Web Foundation - Towards a fossil-free internet",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/8995024?v=4",
+      "location_country": "Netherlands",
+      "form_of_organization": "non-profit",
       "total_listed_projects_in_organization": 1
     },
     {
