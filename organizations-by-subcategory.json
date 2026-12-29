@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:59:56.680305+00:00",
+  "generated_at": "2026-12-29T07:18:28.959046+00:00",
   "subcategories": [
     {
       "sub_category": "Energy System Modeling Frameworks",
@@ -8330,6 +8330,108 @@
       ]
     },
     {
+      "sub_category": "Global and Regional Energy System Models",
+      "organization_count": 16,
+      "organizations": [
+        {
+          "organization_name": "AGGM-AG",
+          "organization_url": "https://github.com/AGGM-AG",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "Calliope",
+          "organization_url": "https://github.com/calliope-project",
+          "location_country": "Global",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "Centre for Net Zero",
+          "organization_url": "https://github.com/centrefornetzero",
+          "location_country": "UK",
+          "form_of_organization": "non-profit"
+        },
+        {
+          "organization_name": "Collaboration on Energy and Environmental Markets (CEEM)",
+          "organization_url": "https://github.com/UNSW-CEEM",
+          "location_country": "Australia",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "H2020 openENTRANCE",
+          "organization_url": "https://github.com/openENTRANCE",
+          "location_country": "Global",
+          "form_of_organization": "collaboration"
+        },
+        {
+          "organization_name": "Instrat",
+          "organization_url": "https://github.com/instrat-pl",
+          "location_country": "Poland",
+          "form_of_organization": "for-profit"
+        },
+        {
+          "organization_name": "KTH division of Energy Systems",
+          "organization_url": "https://github.com/KTH-dESA",
+          "location_country": "Sweden",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "MaREI-EPMG",
+          "organization_url": "https://github.com/MaREI-EPMG",
+          "location_country": "Ireland",
+          "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "National Laboratory of the Rockies",
+          "organization_url": "https://github.com/NatLabRockies",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "Natural Resources Canada",
+          "organization_url": "https://github.com/NRCan",
+          "location_country": "Canada",
+          "form_of_organization": "government agency"
+        },
+        {
+          "organization_name": "OSeMOSYS",
+          "organization_url": "https://github.com/OSeMOSYS",
+          "location_country": "Global",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "Open Energy Transition",
+          "organization_url": "https://github.com/open-energy-transition",
+          "location_country": "Berlin",
+          "form_of_organization": "non-profit"
+        },
+        {
+          "organization_name": "PyPSA",
+          "organization_url": "https://github.com/PyPSA",
+          "location_country": "Global",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "PyPSA meets Earth",
+          "organization_url": "https://github.com/pypsa-meets-earth",
+          "location_country": "Global",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "The Global Energy System Model (GENeSYS-MOD)",
+          "organization_url": "https://github.com/GENeSYS-MOD",
+          "location_country": "Germany",
+          "form_of_organization": "community"
+        },
+        {
+          "organization_name": "TransitionZero",
+          "organization_url": "https://github.com/transition-zero",
+          "location_country": "UK",
+          "form_of_organization": "non-profit"
+        }
+      ]
+    },
+    {
       "sub_category": "Grid Management and Microgrid",
       "organization_count": 16,
       "organizations": [
@@ -8728,102 +8830,6 @@
           "organization_url": "https://github.com/sentinelsat",
           "location_country": "Global",
           "form_of_organization": "community"
-        }
-      ]
-    },
-    {
-      "sub_category": "Global and Regional Energy System Models",
-      "organization_count": 15,
-      "organizations": [
-        {
-          "organization_name": "AGGM-AG",
-          "organization_url": "https://github.com/AGGM-AG",
-          "location_country": "",
-          "form_of_organization": ""
-        },
-        {
-          "organization_name": "Calliope",
-          "organization_url": "https://github.com/calliope-project",
-          "location_country": "Global",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "Centre for Net Zero",
-          "organization_url": "https://github.com/centrefornetzero",
-          "location_country": "UK",
-          "form_of_organization": "non-profit"
-        },
-        {
-          "organization_name": "Collaboration on Energy and Environmental Markets (CEEM)",
-          "organization_url": "https://github.com/UNSW-CEEM",
-          "location_country": "Australia",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "H2020 openENTRANCE",
-          "organization_url": "https://github.com/openENTRANCE",
-          "location_country": "Global",
-          "form_of_organization": "collaboration"
-        },
-        {
-          "organization_name": "Instrat",
-          "organization_url": "https://github.com/instrat-pl",
-          "location_country": "Poland",
-          "form_of_organization": "for-profit"
-        },
-        {
-          "organization_name": "KTH division of Energy Systems",
-          "organization_url": "https://github.com/KTH-dESA",
-          "location_country": "Sweden",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "MaREI-EPMG",
-          "organization_url": "https://github.com/MaREI-EPMG",
-          "location_country": "Ireland",
-          "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "National Laboratory of the Rockies",
-          "organization_url": "https://github.com/NatLabRockies",
-          "location_country": "",
-          "form_of_organization": ""
-        },
-        {
-          "organization_name": "OSeMOSYS",
-          "organization_url": "https://github.com/OSeMOSYS",
-          "location_country": "Global",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "Open Energy Transition",
-          "organization_url": "https://github.com/open-energy-transition",
-          "location_country": "Berlin",
-          "form_of_organization": "non-profit"
-        },
-        {
-          "organization_name": "PyPSA",
-          "organization_url": "https://github.com/PyPSA",
-          "location_country": "Global",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "PyPSA meets Earth",
-          "organization_url": "https://github.com/pypsa-meets-earth",
-          "location_country": "Global",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "The Global Energy System Model (GENeSYS-MOD)",
-          "organization_url": "https://github.com/GENeSYS-MOD",
-          "location_country": "Germany",
-          "form_of_organization": "community"
-        },
-        {
-          "organization_name": "TransitionZero",
-          "organization_url": "https://github.com/transition-zero",
-          "location_country": "UK",
-          "form_of_organization": "non-profit"
         }
       ]
     },
@@ -19434,6 +19440,109 @@
         ]
       },
       {
+        "name": "Global and Regional Energy System Models",
+        "kind": "sub_category",
+        "value": 16,
+        "children": [
+          {
+            "name": "AGGM-AG",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/AGGM-AG"
+          },
+          {
+            "name": "Calliope",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/calliope-project"
+          },
+          {
+            "name": "Centre for Net Zero",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/centrefornetzero"
+          },
+          {
+            "name": "Collaboration on Energy and Environmental Markets (CEEM)",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/UNSW-CEEM"
+          },
+          {
+            "name": "H2020 openENTRANCE",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/openENTRANCE"
+          },
+          {
+            "name": "Instrat",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/instrat-pl"
+          },
+          {
+            "name": "KTH division of Energy Systems",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/KTH-dESA"
+          },
+          {
+            "name": "MaREI-EPMG",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/MaREI-EPMG"
+          },
+          {
+            "name": "National Laboratory of the Rockies",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/NatLabRockies"
+          },
+          {
+            "name": "Natural Resources Canada",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/NRCan"
+          },
+          {
+            "name": "OSeMOSYS",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/OSeMOSYS"
+          },
+          {
+            "name": "Open Energy Transition",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/open-energy-transition"
+          },
+          {
+            "name": "PyPSA",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/PyPSA"
+          },
+          {
+            "name": "PyPSA meets Earth",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/pypsa-meets-earth"
+          },
+          {
+            "name": "The Global Energy System Model (GENeSYS-MOD)",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/GENeSYS-MOD"
+          },
+          {
+            "name": "TransitionZero",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/transition-zero"
+          }
+        ]
+      },
+      {
         "name": "Grid Management and Microgrid",
         "kind": "sub_category",
         "value": 16,
@@ -19836,103 +19945,6 @@
             "kind": "organization",
             "value": 1,
             "url": "https://github.com/sentinelsat"
-          }
-        ]
-      },
-      {
-        "name": "Global and Regional Energy System Models",
-        "kind": "sub_category",
-        "value": 15,
-        "children": [
-          {
-            "name": "AGGM-AG",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/AGGM-AG"
-          },
-          {
-            "name": "Calliope",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/calliope-project"
-          },
-          {
-            "name": "Centre for Net Zero",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/centrefornetzero"
-          },
-          {
-            "name": "Collaboration on Energy and Environmental Markets (CEEM)",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/UNSW-CEEM"
-          },
-          {
-            "name": "H2020 openENTRANCE",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/openENTRANCE"
-          },
-          {
-            "name": "Instrat",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/instrat-pl"
-          },
-          {
-            "name": "KTH division of Energy Systems",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/KTH-dESA"
-          },
-          {
-            "name": "MaREI-EPMG",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/MaREI-EPMG"
-          },
-          {
-            "name": "National Laboratory of the Rockies",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/NatLabRockies"
-          },
-          {
-            "name": "OSeMOSYS",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/OSeMOSYS"
-          },
-          {
-            "name": "Open Energy Transition",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/open-energy-transition"
-          },
-          {
-            "name": "PyPSA",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/PyPSA"
-          },
-          {
-            "name": "PyPSA meets Earth",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/pypsa-meets-earth"
-          },
-          {
-            "name": "The Global Energy System Model (GENeSYS-MOD)",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/GENeSYS-MOD"
-          },
-          {
-            "name": "TransitionZero",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/transition-zero"
           }
         ]
       },

@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T13:59:56.680305+00:00",
+  "generated_at": "2026-12-29T07:18:28.959046+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1922
+      "count": 1924
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 795
+      "count": 794
     }
   ],
   "fields": {
@@ -19,7 +19,7 @@
       },
       {
         "label": "True",
-        "count": 470
+        "count": 471
       },
       {
         "label": "Unknown",
@@ -29,11 +29,11 @@
     "contributing_guide": [
       {
         "label": "False",
-        "count": 1722
+        "count": 1721
       },
       {
         "label": "True",
-        "count": 907
+        "count": 909
       },
       {
         "label": "Unknown",
@@ -43,7 +43,7 @@
     "license": [
       {
         "label": "mit",
-        "count": 694
+        "count": 695
       },
       {
         "label": "other",
@@ -149,7 +149,7 @@
     "language": [
       {
         "label": "Python",
-        "count": 991
+        "count": 992
       },
       {
         "label": "R",
@@ -411,19 +411,19 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7417
+        "count": 7420
       },
       {
         "label": "pypi",
-        "count": 3384
+        "count": 3389
       },
       {
         "label": "Unknown",
-        "count": 2717
+        "count": 2718
       },
       {
         "label": "docker",
-        "count": 1602
+        "count": 1606
       },
       {
         "label": "npm",
@@ -443,7 +443,7 @@
       },
       {
         "label": "julia",
-        "count": 354
+        "count": 355
       },
       {
         "label": "conda",
@@ -499,7 +499,7 @@
       },
       {
         "label": "bower",
-        "count": 8
+        "count": 9
       },
       {
         "label": "meteor",
@@ -522,22 +522,26 @@
         "count": 4
       },
       {
-        "label": "homebrew",
-        "count": 2
-      },
-      {
         "label": "dvc",
         "count": 2
       },
       {
+        "label": "homebrew",
+        "count": 2
+      },
+      {
         "label": "bazel",
+        "count": 1
+      },
+      {
+        "label": "pre-commit",
         "count": 1
       }
     ],
     "platform": [
       {
         "label": "GitHub",
-        "count": 2563
+        "count": 2564
       },
       {
         "label": "Unknown",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:59:56.680305+00:00",
+  "generated_at": "2026-12-29T07:18:28.959046+00:00",
   "countries": [
     {
       "iso_alpha": "USA",
@@ -41,7 +41,7 @@
       "country_name": "Canada",
       "map_eligible": true,
       "organization_count": 36,
-      "total_projects": 64
+      "total_projects": 65
     },
     {
       "iso_alpha": "AUS",
@@ -374,7 +374,7 @@
     {
       "organization_name": "U.S. Environmental Protection Agency",
       "organization_url": "https://github.com/USEPA",
-      "organization_description": "",
+      "organization_description": "Protecting Human Health and the Environment",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/1304320?v=4",
       "location_country": "USA",
       "form_of_organization": "government agency",
@@ -1205,6 +1205,15 @@
       "organization_description": "The mission of the National Institute of Environmental Health Sciences is to discover how the environment affects people in order to promote healthier lives.",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/22938605?v=4",
       "location_country": "USA",
+      "form_of_organization": "government agency",
+      "total_listed_projects_in_organization": 3
+    },
+    {
+      "organization_name": "Natural Resources Canada",
+      "organization_url": "https://github.com/NRCan",
+      "organization_description": "",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/1929244?v=4",
+      "location_country": "Canada",
       "form_of_organization": "government agency",
       "total_listed_projects_in_organization": 3
     },
@@ -2411,15 +2420,6 @@
       "organization_description": "University of Colorado Boulder",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/1874284?v=4",
       "location_country": "USA",
-      "form_of_organization": "government agency",
-      "total_listed_projects_in_organization": 2
-    },
-    {
-      "organization_name": "Natural Resources Canada",
-      "organization_url": "https://github.com/NRCan",
-      "organization_description": "",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/1929244?v=4",
-      "location_country": "Canada",
       "form_of_organization": "government agency",
       "total_listed_projects_in_organization": 2
     },
