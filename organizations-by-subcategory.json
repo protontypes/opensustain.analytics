@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:24:07.917115+00:00",
+  "generated_at": "2026-12-30T12:39:41.618668+00:00",
   "subcategories": [
     {
       "sub_category": "Energy System Modeling Frameworks",
@@ -2781,7 +2781,7 @@
     },
     {
       "sub_category": "Computation and Communication",
-      "organization_count": 47,
+      "organization_count": 46,
       "organizations": [
         {
           "organization_name": "AIWattch",
@@ -2991,12 +2991,6 @@
           "organization_name": "Teams",
           "organization_url": "https://invent.kde.org/teams",
           "location_country": "USA",
-          "form_of_organization": "non-profit"
-        },
-        {
-          "organization_name": "The Green Web Foundation",
-          "organization_url": "https://github.com/thegreenwebfoundation",
-          "location_country": "Netherlands",
           "form_of_organization": "non-profit"
         },
         {
@@ -4812,7 +4806,7 @@
       "organization_count": 34,
       "organizations": [
         {
-          "organization_name": "AI2",
+          "organization_name": "Ai2",
           "organization_url": "https://github.com/allenai",
           "location_country": "USA",
           "form_of_organization": "non-profit"
@@ -9390,16 +9384,16 @@
           "form_of_organization": "academia"
         },
         {
-          "organization_name": "AI2",
-          "organization_url": "https://github.com/allenai",
-          "location_country": "USA",
-          "form_of_organization": "non-profit"
-        },
-        {
           "organization_name": "AWF",
           "organization_url": "https://github.com/AWF-GAUG",
           "location_country": "Germany",
           "form_of_organization": "academia"
+        },
+        {
+          "organization_name": "Ai2",
+          "organization_url": "https://github.com/allenai",
+          "location_country": "USA",
+          "form_of_organization": "non-profit"
         },
         {
           "organization_name": "Deadwood-ai",
@@ -13865,7 +13859,7 @@
       {
         "name": "Computation and Communication",
         "kind": "sub_category",
-        "value": 47,
+        "value": 46,
         "children": [
           {
             "name": "AIWattch",
@@ -14076,12 +14070,6 @@
             "kind": "organization",
             "value": 1,
             "url": "https://invent.kde.org/teams"
-          },
-          {
-            "name": "The Green Web Foundation",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/thegreenwebfoundation"
           },
           {
             "name": "The Joular Project",
@@ -15904,7 +15892,7 @@
         "value": 34,
         "children": [
           {
-            "name": "AI2",
+            "name": "Ai2",
             "kind": "organization",
             "value": 1,
             "url": "https://github.com/allenai"
@@ -20518,16 +20506,16 @@
             "url": "https://github.com/3dgeo-heidelberg"
           },
           {
-            "name": "AI2",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/allenai"
-          },
-          {
             "name": "AWF",
             "kind": "organization",
             "value": 1,
             "url": "https://github.com/AWF-GAUG"
+          },
+          {
+            "name": "Ai2",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/allenai"
           },
           {
             "name": "Deadwood-ai",

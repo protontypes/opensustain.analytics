@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T13:24:07.917115+00:00",
+  "generated_at": "2026-12-30T12:39:41.618668+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1924
+      "count": 1923
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 794
+      "count": 796
     }
   ],
   "fields": {
@@ -23,7 +23,7 @@
       },
       {
         "label": "Unknown",
-        "count": 88
+        "count": 89
       }
     ],
     "contributing_guide": [
@@ -37,7 +37,7 @@
       },
       {
         "label": "Unknown",
-        "count": 88
+        "count": 89
       }
     ],
     "license": [
@@ -47,7 +47,7 @@
       },
       {
         "label": "other",
-        "count": 506
+        "count": 507
       },
       {
         "label": "gpl-3.0",
@@ -59,7 +59,7 @@
       },
       {
         "label": "Unknown",
-        "count": 311
+        "count": 312
       },
       {
         "label": "bsd-3-clause",
@@ -102,12 +102,12 @@
         "count": 7
       },
       {
-        "label": "cc-by-sa-4.0",
+        "label": "lgpl-2.1",
         "count": 7
       },
       {
-        "label": "lgpl-2.1",
-        "count": 7
+        "label": "cc-by-sa-4.0",
+        "count": 6
       },
       {
         "label": "unlicense",
@@ -153,7 +153,7 @@
       },
       {
         "label": "R",
-        "count": 397
+        "count": 398
       },
       {
         "label": "Jupyter Notebook",
@@ -161,11 +161,11 @@
       },
       {
         "label": "Unknown",
-        "count": 225
+        "count": 226
       },
       {
         "label": "C++",
-        "count": 112
+        "count": 110
       },
       {
         "label": "HTML",
@@ -193,7 +193,7 @@
       },
       {
         "label": "C",
-        "count": 31
+        "count": 32
       },
       {
         "label": "MATLAB",
@@ -411,23 +411,23 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7424
+        "count": 7438
       },
       {
         "label": "pypi",
-        "count": 3390
+        "count": 3391
       },
       {
         "label": "Unknown",
-        "count": 2718
+        "count": 2719
       },
       {
         "label": "docker",
-        "count": 1610
+        "count": 1622
       },
       {
         "label": "npm",
-        "count": 1533
+        "count": 1535
       },
       {
         "label": "maven",
@@ -478,6 +478,10 @@
         "count": 35
       },
       {
+        "label": "pre-commit",
+        "count": 32
+      },
+      {
         "label": "deb",
         "count": 28
       },
@@ -494,7 +498,7 @@
         "count": 15
       },
       {
-        "label": "pre-commit",
+        "label": "helm",
         "count": 12
       },
       {
@@ -526,6 +530,10 @@
         "count": 4
       },
       {
+        "label": "git",
+        "count": 3
+      },
+      {
         "label": "dvc",
         "count": 2
       },
@@ -534,15 +542,11 @@
         "count": 2
       },
       {
-        "label": "helm",
-        "count": 1
-      },
-      {
         "label": "bazel",
         "count": 1
       },
       {
-        "label": "git",
+        "label": "asdf",
         "count": 1
       }
     ],
@@ -553,7 +557,7 @@
       },
       {
         "label": "Unknown",
-        "count": 88
+        "count": 89
       },
       {
         "label": "gitlab.com",

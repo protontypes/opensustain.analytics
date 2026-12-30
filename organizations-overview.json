@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:24:07.917115+00:00",
+  "generated_at": "2026-12-30T12:39:41.618668+00:00",
   "countries": [
     {
       "iso_alpha": "USA",
@@ -44,18 +44,18 @@
       "total_projects": 65
     },
     {
-      "iso_alpha": "NLD",
-      "country_name": "Netherlands",
-      "map_eligible": true,
-      "organization_count": 31,
-      "total_projects": 48
-    },
-    {
       "iso_alpha": "AUS",
       "country_name": "Australia",
       "map_eligible": true,
       "organization_count": 31,
       "total_projects": 46
+    },
+    {
+      "iso_alpha": "NLD",
+      "country_name": "Netherlands",
+      "map_eligible": true,
+      "organization_count": 30,
+      "total_projects": 48
     },
     {
       "iso_alpha": "CHE",
@@ -298,11 +298,11 @@
   ],
   "continent_counts": [
     {
-      "continent": "Europe",
-      "count": 383
+      "continent": "America",
+      "count": 382
     },
     {
-      "continent": "America",
+      "continent": "Europe",
       "count": 382
     },
     {
@@ -345,7 +345,7 @@
     },
     {
       "form_of_organization": "non-profit",
-      "count": 122
+      "count": 121
     },
     {
       "form_of_organization": "collaboration",
@@ -1092,6 +1092,15 @@
       "total_listed_projects_in_organization": 3
     },
     {
+      "organization_name": "Green Web Foundation",
+      "organization_url": "https://github.com/thegreenwebfoundation",
+      "organization_description": "Green Web Foundation - Towards a fossil-free internet",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/8995024?v=4",
+      "location_country": "Netherlands",
+      "form_of_organization": "non-profit",
+      "total_listed_projects_in_organization": 3
+    },
+    {
       "organization_name": "GreenDelta",
       "organization_url": "https://github.com/GreenDelta",
       "organization_description": "",
@@ -1533,15 +1542,6 @@
       "total_listed_projects_in_organization": 2
     },
     {
-      "organization_name": "AI2",
-      "organization_url": "https://github.com/allenai",
-      "organization_description": "",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/5667695?v=4",
-      "location_country": "USA",
-      "form_of_organization": "non-profit",
-      "total_listed_projects_in_organization": 2
-    },
-    {
       "organization_name": "ATMOSCHEM",
       "organization_url": "https://github.com/atmoschem",
       "organization_description": "",
@@ -1566,6 +1566,15 @@
       "organization_icon_url": "https://avatars.githubusercontent.com/u/78278195?v=4",
       "location_country": "Frace",
       "form_of_organization": "government agency",
+      "total_listed_projects_in_organization": 2
+    },
+    {
+      "organization_name": "Ai2",
+      "organization_url": "https://github.com/allenai",
+      "organization_description": "",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/5667695?v=4",
+      "location_country": "USA",
+      "form_of_organization": "non-profit",
       "total_listed_projects_in_organization": 2
     },
     {
@@ -2799,15 +2808,6 @@
       "organization_icon_url": "https://avatars.githubusercontent.com/u/106666860?v=4",
       "location_country": "Germany",
       "form_of_organization": "community",
-      "total_listed_projects_in_organization": 2
-    },
-    {
-      "organization_name": "The Green Web Foundation",
-      "organization_url": "https://github.com/thegreenwebfoundation",
-      "organization_description": "The Green Web Foundation - Let's make the web green",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/8995024?v=4",
-      "location_country": "Netherlands",
-      "form_of_organization": "non-profit",
       "total_listed_projects_in_organization": 2
     },
     {
@@ -4199,7 +4199,7 @@
     {
       "organization_name": "CS GROUP",
       "organization_url": "https://github.com/CS-SI",
-      "organization_description": "https://www.linkedin.com/company/cs-sopra-steria-company",
+      "organization_description": "CS GROUP's contributions to Open Source Software (old, please visit https://github.com/csgroup-oss)",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/6223127?v=4",
       "location_country": "France",
       "form_of_organization": "for-profit",
@@ -6156,15 +6156,6 @@
       "organization_icon_url": "https://avatars.githubusercontent.com/u/11410556?v=4",
       "location_country": "Portugal",
       "form_of_organization": "academia",
-      "total_listed_projects_in_organization": 1
-    },
-    {
-      "organization_name": "Green Web Foundation",
-      "organization_url": "https://github.com/thegreenwebfoundation",
-      "organization_description": "Green Web Foundation - Towards a fossil-free internet",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/8995024?v=4",
-      "location_country": "Netherlands",
-      "form_of_organization": "non-profit",
       "total_listed_projects_in_organization": 1
     },
     {
@@ -8528,7 +8519,7 @@
     {
       "organization_name": "Orcasound",
       "organization_url": "https://github.com/orcasound",
-      "organization_description": "Listen for whales! Open source bioacoustic tools aimed at saving endangered orcas (Southern Resident Killer Whales)",
+      "organization_description": "Listen for whales! Open source bioacoustic tools for saving endangered orcas (Southern Resident Killer Whales)",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/29990731?v=4",
       "location_country": "Canada",
       "form_of_organization": "community",
@@ -9644,7 +9635,7 @@
     {
       "organization_name": "Social Income",
       "organization_url": "https://github.com/socialincome-san",
-      "organization_description": "Fighting global poverty with the help of everyday people.",
+      "organization_description": "Combating global poverty with open-source technology",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/62818972?v=4",
       "location_country": "Global",
       "form_of_organization": "community",
@@ -11489,7 +11480,7 @@
     {
       "organization_name": "evcc-io",
       "organization_url": "https://github.com/evcc-io",
-      "organization_description": "Sonne tanken ☀️🚗",
+      "organization_description": "smart charging | open source energy management",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/81383504?v=4",
       "location_country": "Germany",
       "form_of_organization": "community",
