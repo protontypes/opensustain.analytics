@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:39:41.618668+00:00",
+  "generated_at": "2026-12-30T19:48:13.127554+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
@@ -149,7 +149,7 @@
     "language": [
       {
         "label": "Python",
-        "count": 992
+        "count": 993
       },
       {
         "label": "R",
@@ -157,11 +157,11 @@
       },
       {
         "label": "Jupyter Notebook",
-        "count": 247
+        "count": 248
       },
       {
         "label": "Unknown",
-        "count": 226
+        "count": 225
       },
       {
         "label": "C++",
@@ -169,7 +169,7 @@
       },
       {
         "label": "HTML",
-        "count": 97
+        "count": 96
       },
       {
         "label": "Fortran",
@@ -411,11 +411,11 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7438
+        "count": 7439
       },
       {
         "label": "pypi",
-        "count": 3391
+        "count": 3387
       },
       {
         "label": "Unknown",
@@ -423,11 +423,11 @@
       },
       {
         "label": "docker",
-        "count": 1622
+        "count": 1625
       },
       {
         "label": "npm",
-        "count": 1535
+        "count": 1533
       },
       {
         "label": "maven",
@@ -474,12 +474,12 @@
         "count": 41
       },
       {
-        "label": "cpan",
-        "count": 35
+        "label": "pre-commit",
+        "count": 38
       },
       {
-        "label": "pre-commit",
-        "count": 32
+        "label": "cpan",
+        "count": 35
       },
       {
         "label": "deb",
@@ -518,6 +518,10 @@
         "count": 7
       },
       {
+        "label": "git",
+        "count": 6
+      },
+      {
         "label": "conan",
         "count": 6
       },
@@ -528,10 +532,6 @@
       {
         "label": "deno",
         "count": 4
-      },
-      {
-        "label": "git",
-        "count": 3
       },
       {
         "label": "dvc",
