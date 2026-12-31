@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T19:48:13.127554+00:00",
-  "as_of": "2026-12-30T19:48:13.127511+00:00",
+  "generated_at": "2026-12-31T12:56:41.248141+00:00",
+  "as_of": "2026-12-31T12:56:41.248100+00:00",
   "totals": {
     "projects": 2719,
-    "active_projects": 1923,
+    "active_projects": 1924,
     "organizations": 1366,
-    "contributors": 56925
+    "contributors": 56994
   },
   "medians": {
     "project_age_years": 6.83,
