@@ -1,57 +1,35 @@
 name: Wake Streamlit App
 
+# Visits the app twice a day. Streamlit Community Cloud puts an app to sleep
+# after 12 hours without a visit, and GitHub can start scheduled runs late, so
+# the app may briefly be asleep between runs; the next run wakes it again.
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "23 */12 * * *"
   workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: keep-alive
 
 jobs:
   wake:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
 
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-python@v5
         with:
-          node-version: 20
+          python-version: "3.12"
 
       - name: Install Playwright
         run: |
-          npm init -y
-          npm install playwright
-          npx playwright install --with-deps chromium
+          pip install playwright
+          playwright install --with-deps --only-shell chromium
 
-      - name: Wake app by clicking button
-        run: |
-          cat > wake.js <<'EOF'
-          const { chromium } = require('playwright');
-
-          (async () => {
-            const browser = await chromium.launch({ headless: true });
-            const page = await browser.newPage();
-            page.setDefaultTimeout(90000);
-
-            await page.goto('https://opensustain-analytics.streamlit.app/', {
-              waitUntil: 'domcontentloaded'
-            });
-
-            // Wait a bit for Streamlit to render the wake-up screen
-            await page.waitForTimeout(5000);
-
-            const button = page.getByRole('button', {
-              name: 'Yes, get this app back up!'
-            });
-
-            await button.waitFor({ state: 'visible' });
-            await button.click();
-
-            // Give Streamlit time to process the wake-up
-            await page.waitForTimeout(15000);
-
-            await browser.close();
-          })();
-          EOF
-
-          node wake.js
+      - name: Visit the app and wake it if it is asleep
+        run: python -u scripts/keep_streamlit_awake.py
