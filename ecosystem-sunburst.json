@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:57:45.610167+00:00",
+  "generated_at": "2027-01-01T13:29:33.969643+00:00",
   "default_metric": "total_score_combined",
   "metric_labels": {
     "score": "Ecosyste.ms Score",
@@ -188,7 +188,7 @@
                 "category": "Atmosphere",
                 "sub_category": "Atmospheric Chemistry and Aerosol",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-29T01:28:22+00:00",
+                "latest_commit_activity": "2026-12-31T20:26:09+00:00",
                 "metrics": {
                   "contributors": 47.0,
                   "citations": 159,
@@ -418,17 +418,17 @@
                 "category": "Atmosphere",
                 "sub_category": "Atmospheric Chemistry and Aerosol",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T09:59:14+00:00",
+                "latest_commit_activity": "2027-01-01T11:08:05+00:00",
                 "metrics": {
-                  "contributors": 12.0,
+                  "contributors": 13.0,
                   "citations": 0,
-                  "total_commits": 5902.0,
+                  "total_commits": 6352.0,
                   "total_number_of_dependencies": 1005.0,
                   "stars": 13.0,
                   "score": 17.516415416199656,
-                  "dds": 0.060149101999322,
+                  "dds": 0.056045340050377,
                   "downloads_last_month": 8533,
-                  "total_score_combined": 0.6494789932235421
+                  "total_score_combined": 0.649290429947711
                 }
               },
               {
@@ -487,7 +487,7 @@
                 "category": "Atmosphere",
                 "sub_category": "Atmospheric Chemistry and Aerosol",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-17T19:06:09+00:00",
+                "latest_commit_activity": "2026-12-31T19:06:51+00:00",
                 "metrics": {
                   "contributors": 13.0,
                   "citations": 0,
@@ -746,17 +746,17 @@
                 "category": "Atmosphere",
                 "sub_category": "Atmospheric Composition and Dynamics",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T12:48:37+00:00",
+                "latest_commit_activity": "2027-01-01T10:46:15+00:00",
                 "metrics": {
-                  "contributors": 71.0,
+                  "contributors": 73.0,
                   "citations": 18,
-                  "total_commits": 2795.0,
+                  "total_commits": 2798.0,
                   "total_number_of_dependencies": 20.0,
                   "stars": 83.0,
                   "score": 24.436816372662832,
-                  "dds": 0.585688729874776,
+                  "dds": 0.585775553967119,
                   "downloads_last_month": 29,
-                  "total_score_combined": 1.4658128874722904
+                  "total_score_combined": 1.468001623335796
                 }
               },
               {
@@ -792,7 +792,7 @@
                 "category": "Atmosphere",
                 "sub_category": "Atmospheric Composition and Dynamics",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-25T09:52:41+00:00",
+                "latest_commit_activity": "2027-01-01T10:16:32+00:00",
                 "metrics": {
                   "contributors": 25.0,
                   "citations": 0,
@@ -1068,17 +1068,17 @@
                 "category": "Atmosphere",
                 "sub_category": "Atmospheric Composition and Dynamics",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T06:43:07+00:00",
+                "latest_commit_activity": "2027-01-01T09:51:17+00:00",
                 "metrics": {
                   "contributors": 66.0,
                   "citations": 0,
-                  "total_commits": 4013.0,
+                  "total_commits": 4014.0,
                   "total_number_of_dependencies": 966.0,
-                  "stars": 135.0,
+                  "stars": 136.0,
                   "score": 0.0,
-                  "dds": 0.73162222775978,
+                  "dds": 0.73168908819133,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.8894696319236159
+                  "total_score_combined": 0.8896273559776648
                 }
               },
               {
@@ -1937,11 +1937,11 @@
                   "citations": 0,
                   "total_commits": 218.0,
                   "total_number_of_dependencies": 270.0,
-                  "stars": 325.0,
+                  "stars": 326.0,
                   "score": 14.48293985051859,
                   "dds": 0.825688073394495,
                   "downloads_last_month": 47,
-                  "total_score_combined": 1.413977111613248
+                  "total_score_combined": 1.4140562317968068
                 }
               },
               {
@@ -2000,17 +2000,17 @@
                 "category": "Atmosphere",
                 "sub_category": "Meteorological Observation and Forecast",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T20:17:31+00:00",
+                "latest_commit_activity": "2026-12-31T17:55:20+00:00",
                 "metrics": {
                   "contributors": 97.0,
                   "citations": 0,
-                  "total_commits": 1163.0,
+                  "total_commits": 1164.0,
                   "total_number_of_dependencies": 56.0,
                   "stars": 199.0,
                   "score": 10.37380363296391,
-                  "dds": 0.848667239896818,
+                  "dds": 0.8487972508591061,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.346079591927897
+                  "total_score_combined": 1.3462257914799216
                 }
               },
               {
@@ -2023,17 +2023,17 @@
                 "category": "Atmosphere",
                 "sub_category": "Meteorological Observation and Forecast",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T06:30:35+00:00",
+                "latest_commit_activity": "2027-01-01T06:28:45+00:00",
                 "metrics": {
-                  "contributors": 68.0,
+                  "contributors": 69.0,
                   "citations": 0,
-                  "total_commits": 6511.0,
+                  "total_commits": 6512.0,
                   "total_number_of_dependencies": 25.0,
                   "stars": 123.0,
                   "score": 20.56192606491032,
-                  "dds": 0.521425280294885,
+                  "dds": 0.521498771498771,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.3058792081059143
+                  "total_score_combined": 1.3070022538855637
                 }
               },
               {
@@ -2129,6 +2129,29 @@
                 }
               },
               {
+                "name": "Herbie",
+                "kind": "project",
+                "value": 1,
+                "url": "https://github.com/blaylockbk/Herbie",
+                "homepage": "https://herbie.readthedocs.io/",
+                "description": "A Python package that downloads recent and archived numerical weather prediction model output from different cloud archive sources.",
+                "category": "Atmosphere",
+                "sub_category": "Meteorological Observation and Forecast",
+                "is_active_last_365d": true,
+                "latest_commit_activity": "2027-01-01T06:22:27+00:00",
+                "metrics": {
+                  "contributors": 64.0,
+                  "citations": 77,
+                  "total_commits": 1720.0,
+                  "total_number_of_dependencies": 79.0,
+                  "stars": 808.0,
+                  "score": 23.50241415727896,
+                  "dds": 0.281395348837209,
+                  "downloads_last_month": 172453,
+                  "total_score_combined": 1.1675858112320308
+                }
+              },
+              {
                 "name": "eccodes",
                 "kind": "project",
                 "value": 1,
@@ -2218,29 +2241,6 @@
                   "dds": 0.570652173913043,
                   "downloads_last_month": 279,
                   "total_score_combined": 1.0743543031791942
-                }
-              },
-              {
-                "name": "Herbie",
-                "kind": "project",
-                "value": 1,
-                "url": "https://github.com/blaylockbk/Herbie",
-                "homepage": "https://herbie.readthedocs.io/",
-                "description": "A Python package that downloads recent and archived numerical weather prediction model output from different cloud archive sources.",
-                "category": "Atmosphere",
-                "sub_category": "Meteorological Observation and Forecast",
-                "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T06:46:52+00:00",
-                "metrics": {
-                  "contributors": 51.0,
-                  "citations": 77,
-                  "total_commits": 1612.0,
-                  "total_number_of_dependencies": 79.0,
-                  "stars": 808.0,
-                  "score": 23.50241415727896,
-                  "dds": 0.1532258064516128,
-                  "downloads_last_month": 172453,
-                  "total_score_combined": 1.0161489560454078
                 }
               },
               {
@@ -2782,17 +2782,17 @@
                 "category": "Atmosphere",
                 "sub_category": "Meteorological Observation and Forecast",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T04:48:25+00:00",
+                "latest_commit_activity": "2027-01-01T00:05:19+00:00",
                 "metrics": {
-                  "contributors": 11.0,
+                  "contributors": 12.0,
                   "citations": 0,
-                  "total_commits": 19568.0,
+                  "total_commits": 19578.0,
                   "total_number_of_dependencies": 323.0,
                   "stars": 197.0,
                   "score": 13.362500909575028,
-                  "dds": 0.008534341782502,
+                  "dds": 0.00868321585453,
                   "downloads_last_month": 170,
-                  "total_score_combined": 0.577481699035547
+                  "total_score_combined": 0.5787487682074387
                 }
               },
               {
@@ -5556,17 +5556,17 @@
                 "category": "Biosphere",
                 "sub_category": "Biodiversity Citizen Science",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T06:11:54+00:00",
+                "latest_commit_activity": "2027-01-01T10:29:12+00:00",
                 "metrics": {
                   "contributors": 30.0,
                   "citations": 0,
-                  "total_commits": 6592.0,
+                  "total_commits": 6593.0,
                   "total_number_of_dependencies": 2071.0,
                   "stars": 135.0,
                   "score": 8.83927669058535,
-                  "dds": 0.590564320388349,
+                  "dds": 0.590626421962687,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.9869761102429597
+                  "total_score_combined": 0.9870496202814137
                 }
               },
               {
@@ -5625,17 +5625,17 @@
                 "category": "Biosphere",
                 "sub_category": "Biodiversity Citizen Science",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T07:10:57+00:00",
+                "latest_commit_activity": "2026-12-31T22:45:29+00:00",
                 "metrics": {
                   "contributors": 15.0,
                   "citations": 0,
-                  "total_commits": 1073.0,
+                  "total_commits": 1077.0,
                   "total_number_of_dependencies": 191.0,
                   "stars": 194.0,
                   "score": 18.70614885489904,
-                  "dds": 0.098788443616029,
+                  "dds": 0.098421541318477,
                   "downloads_last_month": 9285,
-                  "total_score_combined": 0.7103762525660103
+                  "total_score_combined": 0.7100116726996843
                 }
               },
               {
@@ -5815,7 +5815,7 @@
                 "category": "Biosphere",
                 "sub_category": "Biodiversity Data Access and Management",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T23:07:33+00:00",
+                "latest_commit_activity": "2026-12-31T22:26:19+00:00",
                 "metrics": {
                   "contributors": 100.0,
                   "citations": 0,
@@ -5930,7 +5930,7 @@
                 "category": "Biosphere",
                 "sub_category": "Biodiversity Data Access and Management",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T22:17:16+00:00",
+                "latest_commit_activity": "2026-12-31T22:29:55+00:00",
                 "metrics": {
                   "contributors": 39.0,
                   "citations": 0,
@@ -5976,7 +5976,7 @@
                 "category": "Biosphere",
                 "sub_category": "Biodiversity Data Access and Management",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T03:57:34+00:00",
+                "latest_commit_activity": "2026-12-31T12:31:16+00:00",
                 "metrics": {
                   "contributors": 38.0,
                   "citations": 0,
@@ -7844,13 +7844,13 @@
                 "metrics": {
                   "contributors": 34.0,
                   "citations": 0,
-                  "total_commits": 9785.0,
+                  "total_commits": 9787.0,
                   "total_number_of_dependencies": 1310.0,
                   "stars": 42.0,
                   "score": 0.0,
-                  "dds": 0.7560551865099641,
+                  "dds": 0.7561050372943701,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.9156876476586433
+                  "total_score_combined": 0.915755081726094
                 }
               },
               {
@@ -7886,7 +7886,7 @@
                 "category": "Biosphere",
                 "sub_category": "Deforestation and Reforestation",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T07:13:14+00:00",
+                "latest_commit_activity": "2026-12-31T19:50:11+00:00",
                 "metrics": {
                   "contributors": 20.0,
                   "citations": 0,
@@ -9054,17 +9054,17 @@
                 "category": "Biosphere",
                 "sub_category": "Forest Observation and Management",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T05:02:02+00:00",
+                "latest_commit_activity": "2027-01-01T04:24:00+00:00",
                 "metrics": {
                   "contributors": 25.0,
                   "citations": 0,
                   "total_commits": 1933.0,
                   "total_number_of_dependencies": 2149.0,
-                  "stars": 121.0,
+                  "stars": 122.0,
                   "score": 8.195609567288775,
                   "dds": 0.73305742369374,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.0809259459249505
+                  "total_score_combined": 1.0810050661085093
                 }
               },
               {
@@ -10515,7 +10515,7 @@
                 "category": "Biosphere",
                 "sub_category": "Marine Life and Fishery",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T18:50:57+00:00",
+                "latest_commit_activity": "2027-01-01T03:03:18+00:00",
                 "metrics": {
                   "contributors": 18.0,
                   "citations": 0,
@@ -12873,7 +12873,7 @@
                 "category": "Biosphere",
                 "sub_category": "Species Distribution Modeling",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-28T22:12:10+00:00",
+                "latest_commit_activity": "2026-12-31T22:13:22+00:00",
                 "metrics": {
                   "contributors": 13.0,
                   "citations": 0,
@@ -13782,17 +13782,17 @@
                 "category": "Biosphere",
                 "sub_category": "Wildfire",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T00:19:05+00:00",
+                "latest_commit_activity": "2026-12-31T19:27:56+00:00",
                 "metrics": {
                   "contributors": 39.0,
                   "citations": 0,
-                  "total_commits": 3537.0,
+                  "total_commits": 3550.0,
                   "total_number_of_dependencies": 10.0,
                   "stars": 200.0,
                   "score": 18.55694899047325,
-                  "dds": 0.6887192536047491,
+                  "dds": 0.686760563380281,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.3793109434885376
+                  "total_score_combined": 1.3773058644647698
                 }
               },
               {
@@ -14508,17 +14508,17 @@
                 "category": "Climate Change",
                 "sub_category": "Climate Data Access and Visualization",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-21T23:15:16+00:00",
+                "latest_commit_activity": "2027-01-01T05:59:00+00:00",
                 "metrics": {
                   "contributors": 30.0,
                   "citations": 0,
                   "total_commits": 1067.0,
                   "total_number_of_dependencies": 42.0,
-                  "stars": 167.0,
+                  "stars": 168.0,
                   "score": 21.432518406668414,
                   "dds": 0.31302717900656,
                   "downloads_last_month": 15376,
-                  "total_score_combined": 1.0361103484162404
+                  "total_score_combined": 1.0361894685997992
                 }
               },
               {
@@ -15687,7 +15687,7 @@
                 "category": "Climate Change",
                 "sub_category": "Climate Data Processing and Analysis",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-22T21:05:02+00:00",
+                "latest_commit_activity": "2027-01-01T11:09:00+00:00",
                 "metrics": {
                   "contributors": 18.0,
                   "citations": 0,
@@ -15756,7 +15756,7 @@
                 "category": "Climate Change",
                 "sub_category": "Climate Data Processing and Analysis",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T20:07:31+00:00",
+                "latest_commit_activity": "2026-12-31T22:33:01+00:00",
                 "metrics": {
                   "contributors": 23.0,
                   "citations": 0,
@@ -16400,7 +16400,7 @@
                 "category": "Climate Change",
                 "sub_category": "Climate Data Processing and Analysis",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-17T04:22:28+00:00",
+                "latest_commit_activity": "2027-01-01T10:35:13+00:00",
                 "metrics": {
                   "contributors": 11.0,
                   "citations": 0,
@@ -17280,17 +17280,17 @@
                 "category": "Climate Change",
                 "sub_category": "Climate Data Standards",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T21:51:59+00:00",
+                "latest_commit_activity": "2026-12-31T16:06:59+00:00",
                 "metrics": {
-                  "contributors": 735.0,
+                  "contributors": 736.0,
                   "citations": 0,
-                  "total_commits": 6357.0,
+                  "total_commits": 6367.0,
                   "total_number_of_dependencies": 212.0,
-                  "stars": 4271.0,
+                  "stars": 4269.0,
                   "score": 33.02069340034502,
-                  "dds": 0.794871794871794,
+                  "dds": 0.7951939689021511,
                   "downloads_last_month": 13015951,
-                  "total_score_combined": 3.99489088018207
+                  "total_score_combined": 3.996185207487906
                 }
               },
               {
@@ -17317,6 +17317,29 @@
                 }
               },
               {
+                "name": "h5netcdf",
+                "kind": "project",
+                "value": 1,
+                "url": "https://github.com/h5netcdf/h5netcdf",
+                "homepage": "https://h5netcdf.org",
+                "description": "A Python interface for the netCDF4 file format that reads and writes local or remote HDF5 files directly via h5py or h5pyd, without relying on the Unidata netCDF library.",
+                "category": "Climate Change",
+                "sub_category": "Climate Data Standards",
+                "is_active_last_365d": true,
+                "latest_commit_activity": "2026-12-31T15:02:37+00:00",
+                "metrics": {
+                  "contributors": 40.0,
+                  "citations": 0,
+                  "total_commits": 328.0,
+                  "total_number_of_dependencies": 9.0,
+                  "stars": 231.0,
+                  "score": 24.804948058095174,
+                  "dds": 0.8018292682926821,
+                  "downloads_last_month": 3523327,
+                  "total_score_combined": 1.94119827097367
+                }
+              },
+              {
                 "name": "netcdf-c",
                 "kind": "project",
                 "value": 1,
@@ -17337,29 +17360,6 @@
                   "dds": 0.758449074074074,
                   "downloads_last_month": 5615,
                   "total_score_combined": 1.9357104587124185
-                }
-              },
-              {
-                "name": "h5netcdf",
-                "kind": "project",
-                "value": 1,
-                "url": "https://github.com/h5netcdf/h5netcdf",
-                "homepage": "https://h5netcdf.org",
-                "description": "A Python interface for the netCDF4 file format that reads and writes local or remote HDF5 files directly via h5py or h5pyd, without relying on the Unidata netCDF library.",
-                "category": "Climate Change",
-                "sub_category": "Climate Data Standards",
-                "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T09:27:04+00:00",
-                "metrics": {
-                  "contributors": 30.0,
-                  "citations": 0,
-                  "total_commits": 325.0,
-                  "total_number_of_dependencies": 9.0,
-                  "stars": 231.0,
-                  "score": 24.804948058095174,
-                  "dds": 0.606153846153846,
-                  "downloads_last_month": 3523327,
-                  "total_score_combined": 1.7213547471104422
                 }
               },
               {
@@ -17445,13 +17445,13 @@
                 "metrics": {
                   "contributors": 62.0,
                   "citations": 0,
-                  "total_commits": 1578.0,
+                  "total_commits": 1582.0,
                   "total_number_of_dependencies": 1199.0,
                   "stars": 719.0,
                   "score": 25.055299539579245,
-                  "dds": 0.5963244613434721,
+                  "dds": 0.595448798988622,
                   "downloads_last_month": 534087,
-                  "total_score_combined": 1.5693786007341561
+                  "total_score_combined": 1.5684694493114437
                 }
               },
               {
@@ -17982,17 +17982,17 @@
                 "category": "Climate Change",
                 "sub_category": "Earth and Climate Modeling",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T00:23:20+00:00",
+                "latest_commit_activity": "2026-12-31T23:59:45+00:00",
                 "metrics": {
                   "contributors": 577.0,
                   "citations": 0,
-                  "total_commits": 57012.0,
+                  "total_commits": 57014.0,
                   "total_number_of_dependencies": 42.0,
                   "stars": 455.0,
                   "score": 23.68534440257444,
-                  "dds": 0.917368273345962,
+                  "dds": 0.9173711719928432,
                   "downloads_last_month": 0,
-                  "total_score_combined": 2.733941526806617
+                  "total_score_combined": 2.733958703786781
                 }
               },
               {
@@ -18034,11 +18034,11 @@
                   "citations": 0,
                   "total_commits": 26640.0,
                   "total_number_of_dependencies": 39.0,
-                  "stars": 212.0,
+                  "stars": 213.0,
                   "score": 25.6256296608871,
                   "dds": 0.75503003003003,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.8756040682893769
+                  "total_score_combined": 1.8756831884729355
                 }
               },
               {
@@ -18350,7 +18350,7 @@
                 "category": "Climate Change",
                 "sub_category": "Earth and Climate Modeling",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-29T14:37:35+00:00",
+                "latest_commit_activity": "2027-01-01T00:04:04+00:00",
                 "metrics": {
                   "contributors": 25.0,
                   "citations": 0,
@@ -18373,7 +18373,7 @@
                 "category": "Climate Change",
                 "sub_category": "Earth and Climate Modeling",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T23:34:34+00:00",
+                "latest_commit_activity": "2026-12-31T23:59:22+00:00",
                 "metrics": {
                   "contributors": 47.0,
                   "citations": 0,
@@ -18801,6 +18801,29 @@
                 }
               },
               {
+                "name": "TSMP",
+                "kind": "project",
+                "value": 1,
+                "url": "https://github.com/hpscterrsys/tsmp",
+                "homepage": "https://www.terrsysmp.org/",
+                "description": "An open source scale-consistent, highly modular, massively parallel regional Earth system model.",
+                "category": "Climate Change",
+                "sub_category": "Earth and Climate Modeling",
+                "is_active_last_365d": true,
+                "latest_commit_activity": "2026-07-29T20:27:41+00:00",
+                "metrics": {
+                  "contributors": 89.0,
+                  "citations": 0,
+                  "total_commits": 1268.0,
+                  "total_number_of_dependencies": 9.0,
+                  "stars": 27.0,
+                  "score": 0.0,
+                  "dds": 0.6600946372239741,
+                  "downloads_last_month": 0,
+                  "total_score_combined": 0.8089041983801988
+                }
+              },
+              {
                 "name": "Pangeo Docker Images",
                 "kind": "project",
                 "value": 1,
@@ -18867,29 +18890,6 @@
                   "dds": 0.6897959183673471,
                   "downloads_last_month": 0,
                   "total_score_combined": 0.7829000953205566
-                }
-              },
-              {
-                "name": "TSMP",
-                "kind": "project",
-                "value": 1,
-                "url": "https://github.com/hpscterrsys/tsmp",
-                "homepage": "https://www.terrsysmp.org/",
-                "description": "An open source scale-consistent, highly modular, massively parallel regional Earth system model.",
-                "category": "Climate Change",
-                "sub_category": "Earth and Climate Modeling",
-                "is_active_last_365d": true,
-                "latest_commit_activity": "2026-07-29T20:27:41+00:00",
-                "metrics": {
-                  "contributors": 84.0,
-                  "citations": 0,
-                  "total_commits": 1268.0,
-                  "total_number_of_dependencies": 9.0,
-                  "stars": 27.0,
-                  "score": 0.0,
-                  "dds": 0.6261829652996841,
-                  "downloads_last_month": 0,
-                  "total_score_combined": 0.7674187699657553
                 }
               },
               {
@@ -20294,7 +20294,7 @@
                 "category": "Climate Change",
                 "sub_category": "Natural Hazard and Storms",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-29T11:59:58+00:00",
+                "latest_commit_activity": "2026-12-31T15:06:58+00:00",
                 "metrics": {
                   "contributors": 44.0,
                   "citations": 0,
@@ -20814,6 +20814,29 @@
                 }
               },
               {
+                "name": "ASGS",
+                "kind": "project",
+                "value": 1,
+                "url": "https://github.com/stormsurgelive/asgs",
+                "homepage": "https://tools.adcirc.live/install",
+                "description": "Provides software infrastructure for automating coastal ocean modelling for real time hurricane decision support.",
+                "category": "Climate Change",
+                "sub_category": "Natural Hazard and Storms",
+                "is_active_last_365d": true,
+                "latest_commit_activity": "2026-12-10T20:24:55+00:00",
+                "metrics": {
+                  "contributors": 32.0,
+                  "citations": 0,
+                  "total_commits": 2729.0,
+                  "total_number_of_dependencies": 107.0,
+                  "stars": 45.0,
+                  "score": 8.774467601446593,
+                  "dds": 0.400879443019421,
+                  "downloads_last_month": 0,
+                  "total_score_combined": 0.7497460438134793
+                }
+              },
+              {
                 "name": "TREC",
                 "kind": "project",
                 "value": 1,
@@ -20834,29 +20857,6 @@
                   "dds": 0.5259875259875261,
                   "downloads_last_month": 0,
                   "total_score_combined": 0.7474223371111586
-                }
-              },
-              {
-                "name": "ASGS",
-                "kind": "project",
-                "value": 1,
-                "url": "https://github.com/stormsurgelive/asgs",
-                "homepage": "https://tools.adcirc.live/install",
-                "description": "Provides software infrastructure for automating coastal ocean modelling for real time hurricane decision support.",
-                "category": "Climate Change",
-                "sub_category": "Natural Hazard and Storms",
-                "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-10T20:24:55+00:00",
-                "metrics": {
-                  "contributors": 29.0,
-                  "citations": 0,
-                  "total_commits": 2729.0,
-                  "total_number_of_dependencies": 107.0,
-                  "stars": 45.0,
-                  "score": 8.774467601446593,
-                  "dds": 0.400879443019421,
-                  "downloads_last_month": 0,
-                  "total_score_combined": 0.7466340106184586
                 }
               },
               {
@@ -21352,7 +21352,7 @@
                 "category": "Climate Change",
                 "sub_category": "Natural Hazard and Storms",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T20:25:42+00:00",
+                "latest_commit_activity": "2026-12-31T18:38:33+00:00",
                 "metrics": {
                   "contributors": 59.0,
                   "citations": 0,
@@ -21664,7 +21664,7 @@
                 "category": "Consumption",
                 "sub_category": "Agriculture and Nutrition",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T09:36:55+00:00",
+                "latest_commit_activity": "2027-01-01T10:00:33+00:00",
                 "metrics": {
                   "contributors": 317.0,
                   "citations": 0,
@@ -21687,17 +21687,17 @@
                 "category": "Consumption",
                 "sub_category": "Agriculture and Nutrition",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T09:25:27+00:00",
+                "latest_commit_activity": "2027-01-01T10:59:32+00:00",
                 "metrics": {
-                  "contributors": 352.0,
+                  "contributors": 354.0,
                   "citations": 0,
-                  "total_commits": 34296.0,
+                  "total_commits": 34300.0,
                   "total_number_of_dependencies": 186.0,
-                  "stars": 1244.0,
+                  "stars": 1245.0,
                   "score": 13.93109918767212,
-                  "dds": 0.442209003965477,
+                  "dds": 0.442274052478134,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.5991054134724842
+                  "total_score_combined": 1.6013569983111122
                 }
               },
               {
@@ -21802,17 +21802,17 @@
                 "category": "Consumption",
                 "sub_category": "Agriculture and Nutrition",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T10:24:30+00:00",
+                "latest_commit_activity": "2027-01-01T07:48:45+00:00",
                 "metrics": {
                   "contributors": 109.0,
                   "citations": 0,
-                  "total_commits": 9854.0,
+                  "total_commits": 9869.0,
                   "total_number_of_dependencies": 1067.0,
-                  "stars": 479.0,
+                  "stars": 480.0,
                   "score": 11.28439241637158,
-                  "dds": 0.594479399228739,
+                  "dds": 0.5941838078832701,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.1973374840214002
+                  "total_score_combined": 1.1972057634918365
                 }
               },
               {
@@ -22032,17 +22032,17 @@
                 "category": "Consumption",
                 "sub_category": "Agriculture and Nutrition",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T07:59:02+00:00",
+                "latest_commit_activity": "2026-12-31T18:01:14+00:00",
                 "metrics": {
                   "contributors": 77.0,
                   "citations": 0,
                   "total_commits": 14729.0,
                   "total_number_of_dependencies": 5394.0,
-                  "stars": 261.0,
+                  "stars": 262.0,
                   "score": 0.0,
                   "dds": 0.7692986625025461,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.0265881232962393
+                  "total_score_combined": 1.0266672434797979
                 }
               },
               {
@@ -22285,7 +22285,7 @@
                 "category": "Consumption",
                 "sub_category": "Agriculture and Nutrition",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T03:16:34+00:00",
+                "latest_commit_activity": "2026-12-31T15:42:18+00:00",
                 "metrics": {
                   "contributors": 29.0,
                   "citations": 0,
@@ -22795,13 +22795,13 @@
                 "metrics": {
                   "contributors": 21.0,
                   "citations": 0,
-                  "total_commits": 6023.0,
+                  "total_commits": 6028.0,
                   "total_number_of_dependencies": 13.0,
                   "stars": 16.0,
                   "score": 0.0,
-                  "dds": 0.4708616968288228,
+                  "dds": 0.4704711347047113,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.5684030993572164
+                  "total_score_combined": 0.5680202314038928
                 }
               },
               {
@@ -23579,17 +23579,17 @@
                 "category": "Consumption",
                 "sub_category": "Buildings and Heating",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T01:59:54+00:00",
+                "latest_commit_activity": "2027-01-01T10:49:17+00:00",
                 "metrics": {
                   "contributors": 50.0,
                   "citations": 0,
-                  "total_commits": 15472.0,
+                  "total_commits": 15478.0,
                   "total_number_of_dependencies": 542.0,
                   "stars": 300.0,
                   "score": 16.065601635994252,
-                  "dds": 0.7432781799379521,
+                  "dds": 0.7430546582245761,
                   "downloads_last_month": 416,
-                  "total_score_combined": 1.4656053388300987
+                  "total_score_combined": 1.4654083063712915
                 }
               },
               {
@@ -23901,7 +23901,7 @@
                 "category": "Consumption",
                 "sub_category": "Buildings and Heating",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T18:12:09+00:00",
+                "latest_commit_activity": "2027-01-01T06:05:05+00:00",
                 "metrics": {
                   "contributors": 66.0,
                   "citations": 0,
@@ -24620,11 +24620,11 @@
                   "citations": 0,
                   "total_commits": 3614.0,
                   "total_number_of_dependencies": 693.0,
-                  "stars": 1651.0,
+                  "stars": 1653.0,
                   "score": 0.0,
                   "dds": 0.3132263420033204,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.5867696340960963
+                  "total_score_combined": 0.5869278744632139
                 }
               },
               {
@@ -25356,17 +25356,17 @@
                 "category": "Consumption",
                 "sub_category": "Computation and Communication",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-27T11:41:14+00:00",
+                "latest_commit_activity": "2026-12-31T17:29:29+00:00",
                 "metrics": {
-                  "contributors": 159.0,
+                  "contributors": 161.0,
                   "citations": 0,
-                  "total_commits": 2714.0,
+                  "total_commits": 2719.0,
                   "total_number_of_dependencies": 412.0,
                   "stars": 1970.0,
                   "score": 26.139425719901816,
-                  "dds": 0.8758290346352241,
+                  "dds": 0.8760573740345711,
                   "downloads_last_month": 126549,
-                  "total_score_combined": 2.077674453808189
+                  "total_score_combined": 2.0800287405056257
                 }
               },
               {
@@ -27873,13 +27873,13 @@
                 "metrics": {
                   "contributors": 127.0,
                   "citations": 0,
-                  "total_commits": 17193.0,
+                  "total_commits": 17196.0,
                   "total_number_of_dependencies": 2236.0,
                   "stars": 610.0,
                   "score": 0.0,
-                  "dds": 0.3863781771651253,
+                  "dds": 0.3863107699464991,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.7135336557130323
+                  "total_score_combined": 0.7134826151636948
                 }
               },
               {
@@ -28720,7 +28720,7 @@
                 "category": "Consumption",
                 "sub_category": "Mobility and Transportation",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-27T16:44:53+00:00",
+                "latest_commit_activity": "2026-12-31T16:43:52+00:00",
                 "metrics": {
                   "contributors": 14.0,
                   "citations": 0,
@@ -28910,17 +28910,17 @@
                 "category": "Consumption",
                 "sub_category": "Production and Industry",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T10:30:57+00:00",
+                "latest_commit_activity": "2026-12-31T19:16:46+00:00",
                 "metrics": {
-                  "contributors": 205.0,
+                  "contributors": 206.0,
                   "citations": 0,
-                  "total_commits": 41023.0,
+                  "total_commits": 41053.0,
                   "total_number_of_dependencies": 1460.0,
-                  "stars": 1543.0,
+                  "stars": 1544.0,
                   "score": 21.956164443211463,
-                  "dds": 0.7810252785023031,
+                  "dds": 0.7807468394514401,
                   "downloads_last_month": 0,
-                  "total_score_combined": 2.1233084924134698
+                  "total_score_combined": 2.1243380331594306
                 }
               },
               {
@@ -28979,7 +28979,7 @@
                 "category": "Consumption",
                 "sub_category": "Production and Industry",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-29T16:17:52+00:00",
+                "latest_commit_activity": "2026-12-31T14:52:05+00:00",
                 "metrics": {
                   "contributors": 45.0,
                   "citations": 0,
@@ -29222,7 +29222,7 @@
                 "category": "Cryosphere",
                 "sub_category": "Glacier and Ice Sheets",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T04:25:07+00:00",
+                "latest_commit_activity": "2026-12-31T21:05:01+00:00",
                 "metrics": {
                   "contributors": 41.0,
                   "citations": 0,
@@ -32072,10 +32072,10 @@
                   "total_commits": 127.0,
                   "total_number_of_dependencies": 22.0,
                   "stars": 32.0,
-                  "score": 8.371010681238156,
+                  "score": 8.435549202375727,
                   "dds": 0.0,
-                  "downloads_last_month": 131,
-                  "total_score_combined": 0.2569436507556427
+                  "downloads_last_month": 140,
+                  "total_score_combined": 0.2588988293710472
                 }
               },
               {
@@ -33671,17 +33671,17 @@
                 "category": "Energy Storage",
                 "sub_category": "Battery",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T13:52:59+00:00",
+                "latest_commit_activity": "2026-12-31T13:20:53+00:00",
                 "metrics": {
                   "contributors": 178.0,
                   "citations": 102,
-                  "total_commits": 12689.0,
+                  "total_commits": 12693.0,
                   "total_number_of_dependencies": 622.0,
-                  "stars": 1775.0,
+                  "stars": 1777.0,
                   "score": 26.184633571115963,
-                  "dds": 0.6979273386397661,
+                  "dds": 0.6980225321043091,
                   "downloads_last_month": 110465,
-                  "total_score_combined": 1.96186033183867
+                  "total_score_combined": 1.9621486149120357
                 }
               },
               {
@@ -33813,13 +33813,13 @@
                 "metrics": {
                   "contributors": 129.0,
                   "citations": 0,
-                  "total_commits": 5364.0,
+                  "total_commits": 5395.0,
                   "total_number_of_dependencies": 19.0,
-                  "stars": 3103.0,
+                  "stars": 3105.0,
                   "score": 0.0,
-                  "dds": 0.528523489932885,
+                  "dds": 0.531047265987025,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.9817634127281673
+                  "total_score_combined": 0.9848412287663428
                 }
               },
               {
@@ -34626,11 +34626,11 @@
                   "citations": 0,
                   "total_commits": 1233.0,
                   "total_number_of_dependencies": 28.0,
-                  "stars": 83.0,
+                  "stars": 84.0,
                   "score": 14.33875870172882,
                   "dds": 0.6934306569343061,
                   "downloads_last_month": 623,
-                  "total_score_combined": 1.2114778056653488
+                  "total_score_combined": 1.2115569258489078
                 }
               },
               {
@@ -34863,17 +34863,17 @@
                 "category": "Energy Systems",
                 "sub_category": "Building Energy Monitoring",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T10:31:42+00:00",
+                "latest_commit_activity": "2026-12-31T12:12:29+00:00",
                 "metrics": {
                   "contributors": 96.0,
                   "citations": 0,
                   "total_commits": 3549.0,
                   "total_number_of_dependencies": 56.0,
-                  "stars": 790.0,
+                  "stars": 791.0,
                   "score": 20.01196185477587,
                   "dds": 0.7097774020850941,
                   "downloads_last_month": 4383,
-                  "total_score_combined": 1.5521457632710631
+                  "total_score_combined": 1.5522248834546222
                 }
               },
               {
@@ -34955,17 +34955,17 @@
                 "category": "Energy Systems",
                 "sub_category": "Building Energy Monitoring",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T10:26:56+00:00",
+                "latest_commit_activity": "2027-01-01T10:17:16+00:00",
                 "metrics": {
                   "contributors": 47.0,
                   "citations": 0,
-                  "total_commits": 2389.0,
+                  "total_commits": 2410.0,
                   "total_number_of_dependencies": 367.0,
                   "stars": 226.0,
                   "score": 17.963389567979114,
-                  "dds": 0.5240686479698611,
+                  "dds": 0.521576763485477,
                   "downloads_last_month": 2792,
-                  "total_score_combined": 1.1875869825091803
+                  "total_score_combined": 1.1850674750015948
                 }
               },
               {
@@ -35001,17 +35001,17 @@
                 "category": "Energy Systems",
                 "sub_category": "Building Energy Monitoring",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T03:59:41+00:00",
+                "latest_commit_activity": "2026-12-31T23:32:39+00:00",
                 "metrics": {
-                  "contributors": 134.0,
+                  "contributors": 135.0,
                   "citations": 0,
-                  "total_commits": 6172.0,
+                  "total_commits": 6174.0,
                   "total_number_of_dependencies": 1565.0,
                   "stars": 1697.0,
                   "score": 0.0,
-                  "dds": 0.513609850939727,
+                  "dds": 0.51360544217687,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.8654297666323396
+                  "total_score_combined": 0.8664764662342772
                 }
               },
               {
@@ -35093,17 +35093,17 @@
                 "category": "Energy Systems",
                 "sub_category": "Building Energy Monitoring",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-29T19:40:26+00:00",
+                "latest_commit_activity": "2026-12-31T16:16:35+00:00",
                 "metrics": {
                   "contributors": 59.0,
                   "citations": 0,
                   "total_commits": 1608.0,
                   "total_number_of_dependencies": 635.0,
-                  "stars": 1075.0,
+                  "stars": 1076.0,
                   "score": 11.132850287245471,
                   "dds": 0.1747512437810945,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.6807355338419838
+                  "total_score_combined": 0.6808146540255426
                 }
               },
               {
@@ -35191,11 +35191,11 @@
                   "citations": 0,
                   "total_commits": 929.0,
                   "total_number_of_dependencies": 28.0,
-                  "stars": 223.0,
+                  "stars": 224.0,
                   "score": 0.0,
                   "dds": 0.514531754574811,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.6102005440584898
+                  "total_score_combined": 0.6102796642420486
                 }
               },
               {
@@ -35398,17 +35398,17 @@
                 "category": "Energy Systems",
                 "sub_category": "Energy Data Accessibility and Integration",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T08:02:26+00:00",
+                "latest_commit_activity": "2027-01-01T10:46:25+00:00",
                 "metrics": {
-                  "contributors": 72.0,
+                  "contributors": 73.0,
                   "citations": 0,
-                  "total_commits": 8172.0,
+                  "total_commits": 8177.0,
                   "total_number_of_dependencies": 84.0,
-                  "stars": 634.0,
+                  "stars": 635.0,
                   "score": 22.642738531667103,
-                  "dds": 0.6352178169358781,
+                  "dds": 0.635440870734988,
                   "downloads_last_month": 941,
-                  "total_score_combined": 1.5470377742231578
+                  "total_score_combined": 1.5484281790534362
                 }
               },
               {
@@ -35496,11 +35496,11 @@
                   "citations": 0,
                   "total_commits": 936.0,
                   "total_number_of_dependencies": 42.0,
-                  "stars": 239.0,
+                  "stars": 240.0,
                   "score": 21.649004892501097,
                   "dds": 0.625,
                   "downloads_last_month": 8692,
-                  "total_score_combined": 1.3860469321904956
+                  "total_score_combined": 1.3861260523740546
                 }
               },
               {
@@ -37877,17 +37877,17 @@
                 "category": "Energy Systems",
                 "sub_category": "Energy System Modeling Frameworks",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T08:13:39+00:00",
+                "latest_commit_activity": "2026-12-31T14:07:55+00:00",
                 "metrics": {
                   "contributors": 70.0,
                   "citations": 0,
-                  "total_commits": 9643.0,
+                  "total_commits": 9662.0,
                   "total_number_of_dependencies": 1500.0,
                   "stars": 55.0,
                   "score": 0.0,
-                  "dds": 0.7833661723530021,
+                  "dds": 0.7837921755330151,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.9822947328340809
+                  "total_score_combined": 0.9828844281094214
                 }
               },
               {
@@ -38199,17 +38199,17 @@
                 "category": "Energy Systems",
                 "sub_category": "Energy System Modeling Frameworks",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-29T17:02:50+00:00",
+                "latest_commit_activity": "2027-01-01T00:33:59+00:00",
                 "metrics": {
                   "contributors": 29.0,
                   "citations": 0,
                   "total_commits": 4422.0,
                   "total_number_of_dependencies": 19.0,
-                  "stars": 410.0,
+                  "stars": 411.0,
                   "score": 19.3580290212658,
                   "dds": 0.1404341926729986,
                   "downloads_last_month": 20019,
-                  "total_score_combined": 0.8306998750244431
+                  "total_score_combined": 0.8307789952080019
                 }
               },
               {
@@ -38684,7 +38684,7 @@
                 "is_active_last_365d": true,
                 "latest_commit_activity": "2026-12-17T15:14:29+00:00",
                 "metrics": {
-                  "contributors": 10.0,
+                  "contributors": 11.0,
                   "citations": 0,
                   "total_commits": 2393.0,
                   "total_number_of_dependencies": 24.0,
@@ -38692,7 +38692,7 @@
                   "score": 13.392558439448525,
                   "dds": 0.1667363142498955,
                   "downloads_last_month": 750,
-                  "total_score_combined": 0.6121070024534334
+                  "total_score_combined": 0.6131443468517737
                 }
               },
               {
@@ -39522,11 +39522,11 @@
                   "citations": 36,
                   "total_commits": 4772.0,
                   "total_number_of_dependencies": 85.0,
-                  "stars": 655.0,
+                  "stars": 656.0,
                   "score": 17.40568372452261,
                   "dds": 0.702011735121542,
                   "downloads_last_month": 339,
-                  "total_score_combined": 1.490527653332791
+                  "total_score_combined": 1.49060677351635
                 }
               },
               {
@@ -39677,17 +39677,17 @@
                 "category": "Energy Systems",
                 "sub_category": "Global and Regional Energy System Models",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T23:18:36+00:00",
+                "latest_commit_activity": "2026-12-31T12:44:41+00:00",
                 "metrics": {
                   "contributors": 104.0,
                   "citations": 5,
-                  "total_commits": 5385.0,
+                  "total_commits": 5387.0,
                   "total_number_of_dependencies": 137.0,
                   "stars": 399.0,
                   "score": 0.0,
-                  "dds": 0.801857010213556,
+                  "dds": 0.801930573603118,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.0346100081381506
+                  "total_score_combined": 1.0347028239353784
                 }
               },
               {
@@ -40862,7 +40862,7 @@
                 "category": "Energy Systems",
                 "sub_category": "Grid Management and Microgrid",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T09:35:38+00:00",
+                "latest_commit_activity": "2027-01-01T04:37:25+00:00",
                 "metrics": {
                   "contributors": 48.0,
                   "citations": 0,
@@ -42008,10 +42008,10 @@
                   "total_commits": 337.0,
                   "total_number_of_dependencies": 153.0,
                   "stars": 12.0,
-                  "score": 9.892527712299785,
+                  "score": 9.917686271935942,
                   "dds": 0.2670623145400593,
-                  "downloads_last_month": 149,
-                  "total_score_combined": 0.5970776363063978
+                  "downloads_last_month": 153,
+                  "total_score_combined": 0.5978398464481735
                 }
               },
               {
@@ -42806,13 +42806,13 @@
                 "metrics": {
                   "contributors": 72.0,
                   "citations": 0,
-                  "total_commits": 16338.0,
+                  "total_commits": 16339.0,
                   "total_number_of_dependencies": 927.0,
                   "stars": 200.0,
                   "score": 12.091065752820542,
-                  "dds": 0.7747582323417791,
+                  "dds": 0.7747720178713501,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.399908029671277
+                  "total_score_combined": 1.3999298227100967
                 }
               },
               {
@@ -42875,13 +42875,13 @@
                 "metrics": {
                   "contributors": 84.0,
                   "citations": 0,
-                  "total_commits": 2135.0,
+                  "total_commits": 2137.0,
                   "total_number_of_dependencies": 62.0,
                   "stars": 252.0,
                   "score": 10.399524358828678,
-                  "dds": 0.8398126463700231,
+                  "dds": 0.839962564342536,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.3349286546510313
+                  "total_score_combined": 1.3351031996120928
                 }
               },
               {
@@ -42894,17 +42894,17 @@
                 "category": "Hydrosphere",
                 "sub_category": "Freshwater and Hydrology",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-22T19:27:40+00:00",
+                "latest_commit_activity": "2027-01-01T07:17:40+00:00",
                 "metrics": {
                   "contributors": 23.0,
                   "citations": 0,
                   "total_commits": 2032.0,
                   "total_number_of_dependencies": 175.0,
                   "stars": 60.0,
-                  "score": 16.622672914315064,
+                  "score": 16.62233124811961,
                   "dds": 0.711122047244094,
-                  "downloads_last_month": 242,
-                  "total_score_combined": 1.3064663174426652
+                  "downloads_last_month": 239,
+                  "total_score_combined": 1.306455739923509
                 }
               },
               {
@@ -42917,7 +42917,7 @@
                 "category": "Hydrosphere",
                 "sub_category": "Freshwater and Hydrology",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-28T14:57:34+00:00",
+                "latest_commit_activity": "2026-12-31T16:51:18+00:00",
                 "metrics": {
                   "contributors": 27.0,
                   "citations": 0,
@@ -45505,7 +45505,7 @@
                 "category": "Hydrosphere",
                 "sub_category": "Ocean Models",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-18T18:46:37+00:00",
+                "latest_commit_activity": "2026-12-31T11:12:20+00:00",
                 "metrics": {
                   "contributors": 38.0,
                   "citations": 0,
@@ -46109,17 +46109,17 @@
                 "category": "Hydrosphere",
                 "sub_category": "Ocean and Hydrology Data Access",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T22:50:23+00:00",
+                "latest_commit_activity": "2026-12-31T21:10:22+00:00",
                 "metrics": {
                   "contributors": 29.0,
                   "citations": 0,
-                  "total_commits": 3407.0,
+                  "total_commits": 3410.0,
                   "total_number_of_dependencies": 787.0,
                   "stars": 53.0,
                   "score": 11.185323768517204,
-                  "dds": 0.5785148224244201,
+                  "dds": 0.578885630498533,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.015187715192039
+                  "total_score_combined": 1.0156057358053776
                 }
               },
               {
@@ -47537,11 +47537,11 @@
                   "citations": 0,
                   "total_commits": 317.0,
                   "total_number_of_dependencies": 24.0,
-                  "stars": 25.0,
+                  "stars": 26.0,
                   "score": 14.481430416269736,
                   "dds": 0.7791798107255521,
                   "downloads_last_month": 1649,
-                  "total_score_combined": 1.3007767025699437
+                  "total_score_combined": 1.3008558227535023
                 }
               },
               {
@@ -49419,7 +49419,7 @@
                 "category": "Natural Resources",
                 "sub_category": "Air Quality",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-06T14:37:50+00:00",
+                "latest_commit_activity": "2027-01-01T02:50:16+00:00",
                 "metrics": {
                   "contributors": 39.0,
                   "citations": 0,
@@ -49856,7 +49856,7 @@
                 "category": "Natural Resources",
                 "sub_category": "Air Quality",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T03:13:11+00:00",
+                "latest_commit_activity": "2027-01-01T03:21:52+00:00",
                 "metrics": {
                   "contributors": 16.0,
                   "citations": 0,
@@ -50673,7 +50673,7 @@
                 "category": "Natural Resources",
                 "sub_category": "Soil and Land",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-18T21:25:09+00:00",
+                "latest_commit_activity": "2026-12-31T19:55:48+00:00",
                 "metrics": {
                   "contributors": 13.0,
                   "citations": 0,
@@ -52289,7 +52289,7 @@
                 "category": "Natural Resources",
                 "sub_category": "Water Supply and Quality",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-15T19:17:58+00:00",
+                "latest_commit_activity": "2027-01-01T05:51:30+00:00",
                 "metrics": {
                   "contributors": 30.0,
                   "citations": 0,
@@ -52456,11 +52456,11 @@
                   "citations": 0,
                   "total_commits": 566.0,
                   "total_number_of_dependencies": 22.0,
-                  "stars": 274.0,
+                  "stars": 275.0,
                   "score": 19.971574226469848,
                   "dds": 0.413427561837455,
                   "downloads_last_month": 45776,
-                  "total_score_combined": 1.1107598195391089
+                  "total_score_combined": 1.1108389397226677
                 }
               },
               {
@@ -54441,17 +54441,17 @@
                 "category": "Renewable Energy",
                 "sub_category": "Bioenergy",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T00:05:39+00:00",
+                "latest_commit_activity": "2026-12-31T21:06:09+00:00",
                 "metrics": {
                   "contributors": 19.0,
                   "citations": 0,
-                  "total_commits": 3912.0,
+                  "total_commits": 3913.0,
                   "total_number_of_dependencies": 1913.0,
                   "stars": 7.0,
                   "score": 0.0,
-                  "dds": 0.826431492842535,
+                  "dds": 0.8264758497316631,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.9313591762848693
+                  "total_score_combined": 0.9314136925939536
                 }
               },
               {
@@ -54942,11 +54942,11 @@
                   "citations": 0,
                   "total_commits": 1502.0,
                   "total_number_of_dependencies": 574.0,
-                  "stars": 2410.0,
+                  "stars": 2411.0,
                   "score": 23.85943671849443,
                   "dds": 0.824900133155792,
                   "downloads_last_month": 119578,
-                  "total_score_combined": 1.8958367871246389
+                  "total_score_combined": 1.8959159073081977
                 }
               },
               {
@@ -56299,17 +56299,17 @@
                 "category": "Renewable Energy",
                 "sub_category": "Photovoltaics and Solar Energy",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T05:34:19+00:00",
+                "latest_commit_activity": "2027-01-01T08:21:19+00:00",
                 "metrics": {
                   "contributors": 6.0,
                   "citations": 0,
-                  "total_commits": 10065.0,
+                  "total_commits": 10071.0,
                   "total_number_of_dependencies": 561.0,
                   "stars": 166.0,
                   "score": 0.0,
-                  "dds": 0.4960755091902633,
+                  "dds": 0.496077847284281,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.6201437242189697
+                  "total_score_combined": 0.6201884497855286
                 }
               },
               {
@@ -56880,11 +56880,11 @@
                   "citations": 0,
                   "total_commits": 495.0,
                   "total_number_of_dependencies": 3.0,
-                  "stars": 966.0,
+                  "stars": 968.0,
                   "score": 0.0,
                   "dds": 0.133333333333333,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.26516324132453295
+                  "total_score_combined": 0.2653214816916506
                 }
               },
               {
@@ -57593,17 +57593,17 @@
                 "category": "Renewable Energy",
                 "sub_category": "Wind Energy",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T02:29:21+00:00",
+                "latest_commit_activity": "2027-01-01T02:16:16+00:00",
                 "metrics": {
                   "contributors": 83.0,
                   "citations": 1,
-                  "total_commits": 6214.0,
+                  "total_commits": 6222.0,
                   "total_number_of_dependencies": 45.0,
                   "stars": 89.0,
                   "score": 0.0,
-                  "dds": 0.6223044737689091,
+                  "dds": 0.62230793956927,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.8019411188223122
+                  "total_score_combined": 0.8020011257724151
                 }
               },
               {
@@ -58418,10 +58418,10 @@
                   "total_commits": 126.0,
                   "total_number_of_dependencies": 5.0,
                   "stars": 1944.0,
-                  "score": 11.285560516081748,
+                  "score": 11.286589322756852,
                   "dds": 0.5317460317460311,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.1071379678255022
+                  "total_score_combined": 1.1071691242480106
                 }
               },
               {
@@ -61028,17 +61028,17 @@
                 "category": "Sustainable Development",
                 "sub_category": "Knowledge Platforms",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T09:48:06+00:00",
+                "latest_commit_activity": "2027-01-01T10:26:32+00:00",
                 "metrics": {
-                  "contributors": 277.0,
+                  "contributors": 281.0,
                   "citations": 0,
-                  "total_commits": 7425.0,
+                  "total_commits": 7453.0,
                   "total_number_of_dependencies": 2312.0,
                   "stars": 1421.0,
                   "score": 0.0,
-                  "dds": 0.778720538720538,
+                  "dds": 0.7795518583120891,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.2845221586297306
+                  "total_score_combined": 1.2897584123774977
                 }
               },
               {
@@ -61724,17 +61724,17 @@
                 "category": "Sustainable Development",
                 "sub_category": "Population and Poverty",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-31T02:09:08+00:00",
+                "latest_commit_activity": "2027-01-01T03:08:09+00:00",
                 "metrics": {
                   "contributors": 67.0,
                   "citations": 0,
                   "total_commits": 2666.0,
                   "total_number_of_dependencies": 2808.0,
                   "stars": 170.0,
-                  "score": 9.898424758193666,
+                  "score": 9.90178610589637,
                   "dds": 0.7741935483870961,
                   "downloads_last_month": 0,
-                  "total_score_combined": 1.2291293400126309
+                  "total_score_combined": 1.2292311352009375
                 }
               },
               {
@@ -61931,17 +61931,17 @@
                 "category": "Sustainable Development",
                 "sub_category": "Population and Poverty",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-30T13:00:51+00:00",
+                "latest_commit_activity": "2026-12-31T13:15:24+00:00",
                 "metrics": {
                   "contributors": 10.0,
                   "citations": 0,
-                  "total_commits": 1028.0,
+                  "total_commits": 1029.0,
                   "total_number_of_dependencies": 269.0,
                   "stars": 135.0,
                   "score": 0.0,
-                  "dds": 0.298638132295719,
+                  "dds": 0.298347910592808,
                   "downloads_last_month": 0,
-                  "total_score_combined": 0.3469107128503468
+                  "total_score_combined": 0.34660709966009906
                 }
               }
             ]
@@ -62915,7 +62915,7 @@
                 "category": "Sustainable Development",
                 "sub_category": "Taxonomy and Ontology",
                 "is_active_last_365d": true,
-                "latest_commit_activity": "2026-12-28T23:03:26+00:00",
+                "latest_commit_activity": "2027-01-01T03:57:18+00:00",
                 "metrics": {
                   "contributors": 12.0,
                   "citations": 0,

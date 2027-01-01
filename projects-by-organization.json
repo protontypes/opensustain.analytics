@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:57:45.610167+00:00",
+  "generated_at": "2027-01-01T13:29:33.969643+00:00",
   "minimum_project_count": 2,
   "default_top_n": 150,
   "organizations": [
@@ -823,7 +823,7 @@
       "organization_description": "This is the home for code that is open",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/916280?v=4",
       "project_count": 20,
-      "total_score": 14.766285745181117,
+      "total_score": 14.766340261490202,
       "projects": [
         {
           "name": "Wildfire Predictive Services",
@@ -851,7 +851,7 @@
           "url": "https://github.com/bcgov/lcfs",
           "category": "Renewable Energy",
           "sub_category": "Bioenergy",
-          "total_score_combined": 0.9313591762848693
+          "total_score_combined": 0.9314136925939536
         },
         {
           "name": "NRPTI",
@@ -1081,14 +1081,14 @@
       "organization_description": "NSF NCAR is sponsored by the U.S. National Science Foundation and managed by the University Corporation for Atmospheric Research.",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/2007542?v=4",
       "project_count": 14,
-      "total_score": 12.567341178022549,
+      "total_score": 12.567515722983607,
       "projects": [
         {
           "name": "WRF-Hydro",
           "url": "https://github.com/NCAR/wrf_hydro_nwm_public",
           "category": "Hydrosphere",
           "sub_category": "Freshwater and Hydrology",
-          "total_score_combined": 1.3349286546510313
+          "total_score_combined": 1.3351031996120928
         },
         {
           "name": "wrf-python",
@@ -1189,7 +1189,7 @@
       "organization_description": "The next generation of climate models. Built in the open.",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/43161188?v=4",
       "project_count": 12,
-      "total_score": 10.606735158909272,
+      "total_score": 10.606892882963322,
       "projects": [
         {
           "name": "Oceananigans.jl",
@@ -1238,7 +1238,7 @@
           "url": "https://github.com/CliMA/ClimaAtmos.jl",
           "category": "Atmosphere",
           "sub_category": "Atmospheric Composition and Dynamics",
-          "total_score_combined": 0.8894696319236159
+          "total_score_combined": 0.8896273559776648
         },
         {
           "name": "ClimaSeaIce.jl",
@@ -1283,14 +1283,14 @@
       "organization_description": "By integrating our diverse scientific expertise, we understand complex natural science phenomena and provide scientific products that lead to solutions.",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/65027635?v=4",
       "project_count": 12,
-      "total_score": 7.9018664659214295,
+      "total_score": 7.901945586104989,
       "projects": [
         {
           "name": "dataretrieval-python",
           "url": "https://github.com/DOI-USGS/dataretrieval-python",
           "category": "Natural Resources",
           "sub_category": "Water Supply and Quality",
-          "total_score_combined": 1.1107598195391089
+          "total_score_combined": 1.1108389397226677
         },
         {
           "name": "hyswap",
@@ -1377,7 +1377,7 @@
       "organization_description": "Python for Power System Analysis",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/32890768?v=4",
       "project_count": 10,
-      "total_score": 10.014116119938956,
+      "total_score": 10.014274360306073,
       "projects": [
         {
           "name": "PyPSA",
@@ -1398,14 +1398,14 @@
           "url": "https://github.com/pypsa/pypsa-eur",
           "category": "Energy Systems",
           "sub_category": "Global and Regional Energy System Models",
-          "total_score_combined": 1.490527653332791
+          "total_score_combined": 1.49060677351635
         },
         {
           "name": "powerplantmatching",
           "url": "https://github.com/PyPSA/powerplantmatching",
           "category": "Energy Systems",
           "sub_category": "Energy Data Accessibility and Integration",
-          "total_score_combined": 1.3860469321904956
+          "total_score_combined": 1.3861260523740546
         },
         {
           "name": "PyPSA-DE",
@@ -2959,14 +2959,14 @@
       "organization_description": "Repositories associated with the E3SM Project",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/7558558?v=4",
       "project_count": 4,
-      "total_score": 4.489419846569573,
+      "total_score": 4.489437023549737,
       "projects": [
         {
           "name": "E3SM",
           "url": "https://github.com/e3sm-project/e3sm",
           "category": "Climate Change",
           "sub_category": "Earth and Climate Modeling",
-          "total_score_combined": 2.733941526806617
+          "total_score_combined": 2.733958703786781
         },
         {
           "name": "E3SM Diagnostics Package",
@@ -3111,7 +3111,7 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/2242291?v=4",
       "project_count": 4,
-      "total_score": 3.7766152674754236,
+      "total_score": 3.777204962750764,
       "projects": [
         {
           "name": "ETSource",
@@ -3125,7 +3125,7 @@
           "url": "https://github.com/quintel/etmodel",
           "category": "Energy Systems",
           "sub_category": "Energy System Modeling Frameworks",
-          "total_score_combined": 0.9822947328340809
+          "total_score_combined": 0.9828844281094214
         },
         {
           "name": "ETLocal",
@@ -3339,7 +3339,7 @@
       "organization_description": "An open source energy system model initiative for our Earth",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/84225086?v=4",
       "project_count": 4,
-      "total_score": 3.4876950094733505,
+      "total_score": 3.487787825270578,
       "projects": [
         {
           "name": "PyPSA-ASEAN",
@@ -3353,7 +3353,7 @@
           "url": "https://github.com/pypsa-meets-earth/pypsa-earth",
           "category": "Energy Systems",
           "sub_category": "Global and Regional Energy System Models",
-          "total_score_combined": 1.0346100081381506
+          "total_score_combined": 1.0347028239353784
         },
         {
           "name": "earth-osm",
@@ -3681,14 +3681,14 @@
       "organization_description": "Los Alamos Advanced Network Science Initiative",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/17053288?v=4",
       "project_count": 4,
-      "total_score": 2.8387237646999495,
+      "total_score": 2.838802884883508,
       "projects": [
         {
           "name": "GasModels.jl",
           "url": "https://github.com/lanl-ansi/GasModels.jl",
           "category": "Energy Storage",
           "sub_category": "Hydrogen",
-          "total_score_combined": 1.2114778056653488
+          "total_score_combined": 1.2115569258489078
         },
         {
           "name": "PowerModels.jl",
@@ -4095,14 +4095,14 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/54071934?v=4",
       "project_count": 3,
-      "total_score": 3.2972859163088066,
+      "total_score": 3.2996402030062435,
       "projects": [
         {
           "name": "CodeCarbon",
           "url": "https://github.com/mlco2/codecarbon",
           "category": "Consumption",
           "sub_category": "Computation and Communication",
-          "total_score_combined": 2.077674453808189
+          "total_score_combined": 2.0800287405056257
         },
         {
           "name": "impact",
@@ -4529,14 +4529,14 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/6512301?v=4",
       "project_count": 3,
-      "total_score": 2.5318531599095517,
+      "total_score": 2.5319205939770026,
       "projects": [
         {
           "name": "Plant-for-the-Planet",
           "url": "https://github.com/Plant-for-the-Planet-org/planet-webapp",
           "category": "Biosphere",
           "sub_category": "Deforestation and Reforestation",
-          "total_score_combined": 0.9156876476586433
+          "total_score_combined": 0.915755081726094
         },
         {
           "name": "Tree Mapper App",
@@ -5366,7 +5366,7 @@
       "organization_description": "Agenzia regionale per la prevenzione, l'ambiente e l'energia dell'Emilia-Romagna",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/13255471?v=4",
       "project_count": 3,
-      "total_score": 1.7579168430416265,
+      "total_score": 1.757533975088303,
       "projects": [
         {
           "name": "agrolib",
@@ -5387,7 +5387,7 @@
           "url": "https://github.com/arpa-simc/criteria1d",
           "category": "Consumption",
           "sub_category": "Agriculture and Nutrition",
-          "total_score_combined": 0.5684030993572164
+          "total_score_combined": 0.5680202314038928
         }
       ]
     },
@@ -5910,14 +5910,14 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/48961907?v=4",
       "project_count": 2,
-      "total_score": 2.805858480496583,
+      "total_score": 2.8061467635699486,
       "projects": [
         {
           "name": "PyBaMM",
           "url": "https://github.com/pybamm-team/pybamm",
           "category": "Energy Storage",
           "sub_category": "Battery",
-          "total_score_combined": 1.96186033183867
+          "total_score_combined": 1.9621486149120357
         },
         {
           "name": "liionpack",
@@ -6078,14 +6078,14 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/16943930?v=4",
       "project_count": 2,
-      "total_score": 2.4172393394954463,
+      "total_score": 2.4173184596790054,
       "projects": [
         {
           "name": "fairchem",
           "url": "https://github.com/facebookresearch/fairchem",
           "category": "Renewable Energy",
           "sub_category": "Hydro Energy",
-          "total_score_combined": 1.8958367871246389
+          "total_score_combined": 1.8959159073081977
         },
         {
           "name": "BOxCrete",
@@ -6558,14 +6558,14 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/43448126?v=4",
       "project_count": 2,
-      "total_score": 2.116803962885701,
+      "total_score": 2.1220402166334678,
       "projects": [
         {
           "name": "ONEARMY",
           "url": "https://github.com/ONEARMY/community-platform",
           "category": "Sustainable Development",
           "sub_category": "Knowledge Platforms",
-          "total_score_combined": 1.2845221586297306
+          "total_score_combined": 1.2897584123774977
         },
         {
           "name": "ONEARMY",
@@ -6678,14 +6678,14 @@
       "organization_description": "",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/3028309?v=4",
       "project_count": 2,
-      "total_score": 2.09395266218777,
+      "total_score": 2.0919475831640026,
       "projects": [
         {
           "name": "WindNinja",
           "url": "https://github.com/firelab/windninja",
           "category": "Biosphere",
           "sub_category": "Wildfire",
-          "total_score_combined": 1.3793109434885376
+          "total_score_combined": 1.3773058644647698
         },
         {
           "name": "NFDRS4",
@@ -6846,14 +6846,14 @@
       "organization_description": "Research group at ETH Zürich with a focus on active and passive systems for the energy supply and climate control of buildings and cities.",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/8478952?v=4",
       "project_count": 2,
-      "total_score": 1.9537148734650178,
+      "total_score": 1.9535178410062106,
       "projects": [
         {
           "name": "City Energy Analyst",
           "url": "https://github.com/architecture-building-systems/CityEnergyAnalyst",
           "category": "Consumption",
           "sub_category": "Buildings and Heating",
-          "total_score_combined": 1.4656053388300987
+          "total_score_combined": 1.4654083063712915
         },
         {
           "name": "RC_BuildingSimulator",
@@ -6962,9 +6962,9 @@
     },
     {
       "organization_name": "Natural Solutions",
-      "organization_url": "https://gitlab.com/natural-solutions",
-      "organization_description": "# NATURAL SOLUTIONS Biodiversity data and software\r\n\r\nMarseille\r\n[https://natural-solutions.world](https://natural-solutions.world)\r\n[@Nat_Solutions](https://twitter.com/Nat_Solutions)",
-      "organization_icon_url": "https://gitlab.com/uploads/-/system/group/avatar/7726340/NS_interne.png?v=1739828241",
+      "organization_url": "https://github.com/naturalsolutions",
+      "organization_description": "Biodiversity data and software",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/2242739?v=4",
       "project_count": 2,
       "total_score": 1.9024222501453334,
       "projects": [
@@ -7542,14 +7542,14 @@
       "organization_description": "iNaturalist is a global online social network of naturalists. This is our code.",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/62292?v=4",
       "project_count": 2,
-      "total_score": 1.6365948140521565,
+      "total_score": 1.6366683240906106,
       "projects": [
         {
           "name": "iNaturalistReactNative",
           "url": "https://github.com/inaturalist/iNaturalistReactNative",
           "category": "Biosphere",
           "sub_category": "Biodiversity Citizen Science",
-          "total_score_combined": 0.9869761102429597
+          "total_score_combined": 0.9870496202814137
         },
         {
           "name": "iNaturalist",
@@ -9102,14 +9102,14 @@
       "organization_description": "Python tools for interacting with iNaturalist",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/105503620?v=4",
       "project_count": 2,
-      "total_score": 1.0422213893784558,
+      "total_score": 1.0418568095121297,
       "projects": [
         {
           "name": "pyinaturalist",
           "url": "https://github.com/pyinat/pyinaturalist",
           "category": "Biosphere",
           "sub_category": "Biodiversity Citizen Science",
-          "total_score_combined": 0.7103762525660103
+          "total_score_combined": 0.7100116726996843
         },
         {
           "name": "Naturtag",
@@ -9798,14 +9798,14 @@
       "organization_description": "Home of Demand Response Analysis Framework (DRAF), it's modules, and showcases.",
       "organization_icon_url": "https://avatars.githubusercontent.com/u/62054152?v=4",
       "project_count": 2,
-      "total_score": 0.2671581604019249,
+      "total_score": 0.2691133390173294,
       "projects": [
         {
           "name": "elmada",
           "url": "https://github.com/drafproject/elmada",
           "category": "Emissions",
           "sub_category": "Carbon Offsets and Trading",
-          "total_score_combined": 0.2569436507556427
+          "total_score_combined": 0.2588988293710472
         },
         {
           "name": "draf",
@@ -10909,7 +10909,7 @@
         "kind": "organization",
         "value": 20,
         "url": "https://github.com/bcgov",
-        "total_score": 14.766285745181117,
+        "total_score": 14.766340261490202,
         "children": [
           {
             "name": "Wildfire Predictive Services",
@@ -10945,7 +10945,7 @@
             "url": "https://github.com/bcgov/lcfs",
             "category": "Renewable Energy",
             "sub_category": "Bioenergy",
-            "total_score_combined": 0.9313591762848693
+            "total_score_combined": 0.9314136925939536
           },
           {
             "name": "NRPTI",
@@ -11233,7 +11233,7 @@
         "kind": "organization",
         "value": 14,
         "url": "https://github.com/NCAR",
-        "total_score": 12.567341178022549,
+        "total_score": 12.567515722983607,
         "children": [
           {
             "name": "WRF-Hydro",
@@ -11242,7 +11242,7 @@
             "url": "https://github.com/NCAR/wrf_hydro_nwm_public",
             "category": "Hydrosphere",
             "sub_category": "Freshwater and Hydrology",
-            "total_score_combined": 1.3349286546510313
+            "total_score_combined": 1.3351031996120928
           },
           {
             "name": "wrf-python",
@@ -11368,7 +11368,7 @@
         "kind": "organization",
         "value": 12,
         "url": "https://github.com/CliMA",
-        "total_score": 10.606735158909272,
+        "total_score": 10.606892882963322,
         "children": [
           {
             "name": "Oceananigans.jl",
@@ -11431,7 +11431,7 @@
             "url": "https://github.com/CliMA/ClimaAtmos.jl",
             "category": "Atmosphere",
             "sub_category": "Atmospheric Composition and Dynamics",
-            "total_score_combined": 0.8894696319236159
+            "total_score_combined": 0.8896273559776648
           },
           {
             "name": "ClimaSeaIce.jl",
@@ -11485,7 +11485,7 @@
         "kind": "organization",
         "value": 12,
         "url": "https://github.com/DOI-USGS",
-        "total_score": 7.9018664659214295,
+        "total_score": 7.901945586104989,
         "children": [
           {
             "name": "dataretrieval-python",
@@ -11494,7 +11494,7 @@
             "url": "https://github.com/DOI-USGS/dataretrieval-python",
             "category": "Natural Resources",
             "sub_category": "Water Supply and Quality",
-            "total_score_combined": 1.1107598195391089
+            "total_score_combined": 1.1108389397226677
           },
           {
             "name": "hyswap",
@@ -11602,7 +11602,7 @@
         "kind": "organization",
         "value": 10,
         "url": "https://github.com/PyPSA",
-        "total_score": 10.014116119938956,
+        "total_score": 10.014274360306073,
         "children": [
           {
             "name": "PyPSA",
@@ -11629,7 +11629,7 @@
             "url": "https://github.com/pypsa/pypsa-eur",
             "category": "Energy Systems",
             "sub_category": "Global and Regional Energy System Models",
-            "total_score_combined": 1.490527653332791
+            "total_score_combined": 1.49060677351635
           },
           {
             "name": "powerplantmatching",
@@ -11638,7 +11638,7 @@
             "url": "https://github.com/PyPSA/powerplantmatching",
             "category": "Energy Systems",
             "sub_category": "Energy Data Accessibility and Integration",
-            "total_score_combined": 1.3860469321904956
+            "total_score_combined": 1.3861260523740546
           },
           {
             "name": "PyPSA-DE",
@@ -13528,7 +13528,7 @@
         "kind": "organization",
         "value": 4,
         "url": "https://github.com/E3SM-Project",
-        "total_score": 4.489419846569573,
+        "total_score": 4.489437023549737,
         "children": [
           {
             "name": "E3SM",
@@ -13537,7 +13537,7 @@
             "url": "https://github.com/e3sm-project/e3sm",
             "category": "Climate Change",
             "sub_category": "Earth and Climate Modeling",
-            "total_score_combined": 2.733941526806617
+            "total_score_combined": 2.733958703786781
           },
           {
             "name": "E3SM Diagnostics Package",
@@ -13708,7 +13708,7 @@
         "kind": "organization",
         "value": 4,
         "url": "https://github.com/quintel",
-        "total_score": 3.7766152674754236,
+        "total_score": 3.777204962750764,
         "children": [
           {
             "name": "ETSource",
@@ -13726,7 +13726,7 @@
             "url": "https://github.com/quintel/etmodel",
             "category": "Energy Systems",
             "sub_category": "Energy System Modeling Frameworks",
-            "total_score_combined": 0.9822947328340809
+            "total_score_combined": 0.9828844281094214
           },
           {
             "name": "ETLocal",
@@ -13978,7 +13978,7 @@
         "kind": "organization",
         "value": 4,
         "url": "https://github.com/pypsa-meets-earth",
-        "total_score": 3.4876950094733505,
+        "total_score": 3.487787825270578,
         "children": [
           {
             "name": "PyPSA-ASEAN",
@@ -13996,7 +13996,7 @@
             "url": "https://github.com/pypsa-meets-earth/pypsa-earth",
             "category": "Energy Systems",
             "sub_category": "Global and Regional Energy System Models",
-            "total_score_combined": 1.0346100081381506
+            "total_score_combined": 1.0347028239353784
           },
           {
             "name": "earth-osm",
@@ -14383,7 +14383,7 @@
         "kind": "organization",
         "value": 4,
         "url": "https://github.com/lanl-ansi",
-        "total_score": 2.8387237646999495,
+        "total_score": 2.838802884883508,
         "children": [
           {
             "name": "GasModels.jl",
@@ -14392,7 +14392,7 @@
             "url": "https://github.com/lanl-ansi/GasModels.jl",
             "category": "Energy Storage",
             "sub_category": "Hydrogen",
-            "total_score_combined": 1.2114778056653488
+            "total_score_combined": 1.2115569258489078
           },
           {
             "name": "PowerModels.jl",
@@ -14869,7 +14869,7 @@
         "kind": "organization",
         "value": 3,
         "url": "https://github.com/mlco2",
-        "total_score": 3.2972859163088066,
+        "total_score": 3.2996402030062435,
         "children": [
           {
             "name": "CodeCarbon",
@@ -14878,7 +14878,7 @@
             "url": "https://github.com/mlco2/codecarbon",
             "category": "Consumption",
             "sub_category": "Computation and Communication",
-            "total_score_combined": 2.077674453808189
+            "total_score_combined": 2.0800287405056257
           },
           {
             "name": "impact",
@@ -15373,7 +15373,7 @@
         "kind": "organization",
         "value": 3,
         "url": "https://github.com/Plant-for-the-Planet-org",
-        "total_score": 2.5318531599095517,
+        "total_score": 2.5319205939770026,
         "children": [
           {
             "name": "Plant-for-the-Planet",
@@ -15382,7 +15382,7 @@
             "url": "https://github.com/Plant-for-the-Planet-org/planet-webapp",
             "category": "Biosphere",
             "sub_category": "Deforestation and Reforestation",
-            "total_score_combined": 0.9156876476586433
+            "total_score_combined": 0.915755081726094
           },
           {
             "name": "Tree Mapper App",
@@ -16345,7 +16345,7 @@
         "kind": "organization",
         "value": 3,
         "url": "https://github.com/ARPA-SIMC",
-        "total_score": 1.7579168430416265,
+        "total_score": 1.757533975088303,
         "children": [
           {
             "name": "agrolib",
@@ -16372,7 +16372,7 @@
             "url": "https://github.com/arpa-simc/criteria1d",
             "category": "Consumption",
             "sub_category": "Agriculture and Nutrition",
-            "total_score_combined": 0.5684030993572164
+            "total_score_combined": 0.5680202314038928
           }
         ]
       },
@@ -16975,7 +16975,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/pybamm-team",
-        "total_score": 2.805858480496583,
+        "total_score": 2.8061467635699486,
         "children": [
           {
             "name": "PyBaMM",
@@ -16984,7 +16984,7 @@
             "url": "https://github.com/pybamm-team/pybamm",
             "category": "Energy Storage",
             "sub_category": "Battery",
-            "total_score_combined": 1.96186033183867
+            "total_score_combined": 1.9621486149120357
           },
           {
             "name": "liionpack",
@@ -17164,7 +17164,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/facebookresearch",
-        "total_score": 2.4172393394954463,
+        "total_score": 2.4173184596790054,
         "children": [
           {
             "name": "fairchem",
@@ -17173,7 +17173,7 @@
             "url": "https://github.com/facebookresearch/fairchem",
             "category": "Renewable Energy",
             "sub_category": "Hydro Energy",
-            "total_score_combined": 1.8958367871246389
+            "total_score_combined": 1.8959159073081977
           },
           {
             "name": "BOxCrete",
@@ -17704,7 +17704,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/ONEARMY",
-        "total_score": 2.116803962885701,
+        "total_score": 2.1220402166334678,
         "children": [
           {
             "name": "ONEARMY",
@@ -17713,7 +17713,7 @@
             "url": "https://github.com/ONEARMY/community-platform",
             "category": "Sustainable Development",
             "sub_category": "Knowledge Platforms",
-            "total_score_combined": 1.2845221586297306
+            "total_score_combined": 1.2897584123774977
           },
           {
             "name": "ONEARMY",
@@ -17839,7 +17839,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/firelab",
-        "total_score": 2.09395266218777,
+        "total_score": 2.0919475831640026,
         "children": [
           {
             "name": "WindNinja",
@@ -17848,7 +17848,7 @@
             "url": "https://github.com/firelab/windninja",
             "category": "Biosphere",
             "sub_category": "Wildfire",
-            "total_score_combined": 1.3793109434885376
+            "total_score_combined": 1.3773058644647698
           },
           {
             "name": "NFDRS4",
@@ -18028,7 +18028,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/architecture-building-systems",
-        "total_score": 1.9537148734650178,
+        "total_score": 1.9535178410062106,
         "children": [
           {
             "name": "City Energy Analyst",
@@ -18037,7 +18037,7 @@
             "url": "https://github.com/architecture-building-systems/CityEnergyAnalyst",
             "category": "Consumption",
             "sub_category": "Buildings and Heating",
-            "total_score_combined": 1.4656053388300987
+            "total_score_combined": 1.4654083063712915
           },
           {
             "name": "RC_BuildingSimulator",
@@ -18162,7 +18162,7 @@
         "name": "Natural Solutions",
         "kind": "organization",
         "value": 2,
-        "url": "https://gitlab.com/natural-solutions",
+        "url": "https://github.com/naturalsolutions",
         "total_score": 1.9024222501453334,
         "children": [
           {
@@ -18811,7 +18811,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/inaturalist",
-        "total_score": 1.6365948140521565,
+        "total_score": 1.6366683240906106,
         "children": [
           {
             "name": "iNaturalistReactNative",
@@ -18820,7 +18820,7 @@
             "url": "https://github.com/inaturalist/iNaturalistReactNative",
             "category": "Biosphere",
             "sub_category": "Biodiversity Citizen Science",
-            "total_score_combined": 0.9869761102429597
+            "total_score_combined": 0.9870496202814137
           },
           {
             "name": "iNaturalist",
@@ -20566,7 +20566,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/pyinat",
-        "total_score": 1.0422213893784558,
+        "total_score": 1.0418568095121297,
         "children": [
           {
             "name": "pyinaturalist",
@@ -20575,7 +20575,7 @@
             "url": "https://github.com/pyinat/pyinaturalist",
             "category": "Biosphere",
             "sub_category": "Biodiversity Citizen Science",
-            "total_score_combined": 0.7103762525660103
+            "total_score_combined": 0.7100116726996843
           },
           {
             "name": "Naturtag",
@@ -21349,7 +21349,7 @@
         "kind": "organization",
         "value": 2,
         "url": "https://github.com/DrafProject",
-        "total_score": 0.2671581604019249,
+        "total_score": 0.2691133390173294,
         "children": [
           {
             "name": "elmada",
@@ -21358,7 +21358,7 @@
             "url": "https://github.com/drafproject/elmada",
             "category": "Emissions",
             "sub_category": "Carbon Offsets and Trading",
-            "total_score_combined": 0.2569436507556427
+            "total_score_combined": 0.2588988293710472
           },
           {
             "name": "draf",

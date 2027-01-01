@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:57:45.610167+00:00",
+  "generated_at": "2027-01-01T13:29:33.969643+00:00",
   "default_top_n": 60,
   "default_category": "All Categories",
   "records": [
@@ -156,7 +156,7 @@
       "form_of_organization": "government agency",
       "listed_project_count": 20,
       "matched_project_count": 20,
-      "total_score": 14.766285745181115,
+      "total_score": 14.7663402614902,
       "category_breakdown": [
         {
           "category": "Biosphere",
@@ -175,7 +175,7 @@
         },
         {
           "category": "Renewable Energy",
-          "total_score": 0.9313591762848693,
+          "total_score": 0.9314136925939536,
           "project_count": 1
         },
         {
@@ -237,7 +237,7 @@
       "form_of_organization": "government agency",
       "listed_project_count": 15,
       "matched_project_count": 14,
-      "total_score": 12.567341178022549,
+      "total_score": 12.567515722983611,
       "category_breakdown": [
         {
           "category": "Atmosphere",
@@ -246,7 +246,7 @@
         },
         {
           "category": "Hydrosphere",
-          "total_score": 4.753463538780807,
+          "total_score": 4.753638083741867,
           "project_count": 5
         },
         {
@@ -270,11 +270,11 @@
       "form_of_organization": "academia",
       "listed_project_count": 12,
       "matched_project_count": 12,
-      "total_score": 10.606735158909274,
+      "total_score": 10.606892882963322,
       "category_breakdown": [
         {
           "category": "Atmosphere",
-          "total_score": 3.479806894498762,
+          "total_score": 3.479964618552811,
           "project_count": 5
         },
         {
@@ -308,11 +308,11 @@
       "form_of_organization": "community",
       "listed_project_count": 10,
       "matched_project_count": 10,
-      "total_score": 10.014116119938958,
+      "total_score": 10.014274360306075,
       "category_breakdown": [
         {
           "category": "Energy Systems",
-          "total_score": 10.014116119938956,
+          "total_score": 10.014274360306075,
           "project_count": 10
         }
       ]
@@ -443,11 +443,11 @@
       "form_of_organization": "government agency",
       "listed_project_count": 13,
       "matched_project_count": 12,
-      "total_score": 7.9018664659214295,
+      "total_score": 7.901945586104988,
       "category_breakdown": [
         {
           "category": "Natural Resources",
-          "total_score": 4.105408827419465,
+          "total_score": 4.105487947603024,
           "project_count": 6
         },
         {
@@ -552,7 +552,7 @@
       "form_of_organization": "government agency",
       "listed_project_count": 7,
       "matched_project_count": 7,
-      "total_score": 7.126836629705404,
+      "total_score": 7.126836629705403,
       "category_breakdown": [
         {
           "category": "Climate Change",
@@ -752,7 +752,7 @@
       "category_breakdown": [
         {
           "category": "Climate Change",
-          "total_score": 4.5519781028600095,
+          "total_score": 4.551978102860009,
           "project_count": 4
         },
         {
@@ -972,11 +972,11 @@
       "form_of_organization": "government agency",
       "listed_project_count": 4,
       "matched_project_count": 4,
-      "total_score": 4.489419846569573,
+      "total_score": 4.489437023549738,
       "category_breakdown": [
         {
           "category": "Climate Change",
-          "total_score": 4.0974682963432105,
+          "total_score": 4.097485473323374,
           "project_count": 3
         },
         {
@@ -1100,11 +1100,11 @@
       "form_of_organization": "community",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 3.99489088018207,
+      "total_score": 3.996185207487906,
       "category_breakdown": [
         {
           "category": "Climate Change",
-          "total_score": 3.99489088018207,
+          "total_score": 3.996185207487906,
           "project_count": 1
         }
       ]
@@ -1169,11 +1169,11 @@
       "form_of_organization": "for-profit",
       "listed_project_count": 4,
       "matched_project_count": 4,
-      "total_score": 3.7766152674754236,
+      "total_score": 3.777204962750764,
       "category_breakdown": [
         {
           "category": "Energy Systems",
-          "total_score": 3.7766152674754236,
+          "total_score": 3.7772049627507642,
           "project_count": 4
         }
       ]
@@ -1233,7 +1233,7 @@
       "form_of_organization": "collaboration",
       "listed_project_count": 4,
       "matched_project_count": 4,
-      "total_score": 3.7630554695212255,
+      "total_score": 3.763055469521225,
       "category_breakdown": [
         {
           "category": "Energy Systems",
@@ -1333,11 +1333,11 @@
       "form_of_organization": "community",
       "listed_project_count": 4,
       "matched_project_count": 4,
-      "total_score": 3.4876950094733514,
+      "total_score": 3.487787825270579,
       "category_breakdown": [
         {
           "category": "Energy Systems",
-          "total_score": 3.487695009473351,
+          "total_score": 3.487787825270579,
           "project_count": 4
         }
       ]
@@ -1520,11 +1520,11 @@
       "form_of_organization": "community",
       "listed_project_count": 3,
       "matched_project_count": 3,
-      "total_score": 3.2972859163088066,
+      "total_score": 3.2996402030062435,
       "category_breakdown": [
         {
           "category": "Consumption",
-          "total_score": 3.2972859163088066,
+          "total_score": 3.2996402030062435,
           "project_count": 3
         }
       ]
@@ -1824,7 +1824,7 @@
       "form_of_organization": "government agency",
       "listed_project_count": 4,
       "matched_project_count": 4,
-      "total_score": 2.8387237646999495,
+      "total_score": 2.838802884883508,
       "category_breakdown": [
         {
           "category": "Energy Systems",
@@ -1833,7 +1833,7 @@
         },
         {
           "category": "Energy Storage",
-          "total_score": 1.2114778056653488,
+          "total_score": 1.2115569258489078,
           "project_count": 1
         },
         {
@@ -1852,11 +1852,11 @@
       "form_of_organization": "community",
       "listed_project_count": 2,
       "matched_project_count": 2,
-      "total_score": 2.805858480496583,
+      "total_score": 2.8061467635699486,
       "category_breakdown": [
         {
           "category": "Energy Storage",
-          "total_score": 2.805858480496583,
+          "total_score": 2.8061467635699486,
           "project_count": 2
         }
       ]
@@ -2239,11 +2239,11 @@
       "form_of_organization": "non-profit",
       "listed_project_count": 3,
       "matched_project_count": 3,
-      "total_score": 2.5318531599095517,
+      "total_score": 2.5319205939770026,
       "category_breakdown": [
         {
           "category": "Biosphere",
-          "total_score": 2.5318531599095517,
+          "total_score": 2.5319205939770026,
           "project_count": 3
         }
       ]
@@ -2372,11 +2372,11 @@
       "form_of_organization": "for-profit",
       "listed_project_count": 2,
       "matched_project_count": 2,
-      "total_score": 2.4172393394954463,
+      "total_score": 2.4173184596790054,
       "category_breakdown": [
         {
           "category": "Renewable Energy",
-          "total_score": 1.8958367871246389,
+          "total_score": 1.8959159073081977,
           "project_count": 1
         },
         {
@@ -3110,11 +3110,11 @@
       "form_of_organization": "non-profit",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 2.1233084924134698,
+      "total_score": 2.1243380331594306,
       "category_breakdown": [
         {
           "category": "Consumption",
-          "total_score": 2.1233084924134698,
+          "total_score": 2.1243380331594306,
           "project_count": 1
         }
       ]
@@ -3128,11 +3128,11 @@
       "form_of_organization": "community",
       "listed_project_count": 2,
       "matched_project_count": 2,
-      "total_score": 2.116803962885701,
+      "total_score": 2.1220402166334678,
       "category_breakdown": [
         {
           "category": "Sustainable Development",
-          "total_score": 1.2845221586297306,
+          "total_score": 1.2897584123774977,
           "project_count": 1
         },
         {
@@ -3246,11 +3246,11 @@
       "form_of_organization": "community",
       "listed_project_count": 2,
       "matched_project_count": 2,
-      "total_score": 2.09395266218777,
+      "total_score": 2.0919475831640026,
       "category_breakdown": [
         {
           "category": "Biosphere",
-          "total_score": 2.09395266218777,
+          "total_score": 2.0919475831640026,
           "project_count": 2
         }
       ]
@@ -3595,11 +3595,11 @@
       "form_of_organization": "academia",
       "listed_project_count": 2,
       "matched_project_count": 2,
-      "total_score": 1.9537148734650178,
+      "total_score": 1.9535178410062106,
       "category_breakdown": [
         {
           "category": "Consumption",
-          "total_score": 1.9537148734650178,
+          "total_score": 1.9535178410062106,
           "project_count": 2
         }
       ]
@@ -3637,6 +3637,24 @@
           "category": "Climate Change",
           "total_score": 1.9437472368708049,
           "project_count": 2
+        }
+      ]
+    },
+    {
+      "organization_name": "h5netcdf",
+      "organization_url": "https://github.com/h5netcdf",
+      "organization_description": "",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/74427192?v=4",
+      "location_country": "Global",
+      "form_of_organization": "community",
+      "listed_project_count": 1,
+      "matched_project_count": 1,
+      "total_score": 1.94119827097367,
+      "category_breakdown": [
+        {
+          "category": "Climate Change",
+          "total_score": 1.94119827097367,
+          "project_count": 1
         }
       ]
     },
@@ -3683,11 +3701,11 @@
     },
     {
       "organization_name": "Natural Solutions",
-      "organization_url": "https://gitlab.com/natural-solutions",
-      "organization_description": "# NATURAL SOLUTIONS Biodiversity data and software\r\n\r\nMarseille\r\n[https://natural-solutions.world](https://natural-solutions.world)\r\n[@Nat_Solutions](https://twitter.com/Nat_Solutions)",
-      "organization_icon_url": "https://gitlab.com/uploads/-/system/group/avatar/7726340/NS_interne.png?v=1739828241",
-      "location_country": "",
-      "form_of_organization": "",
+      "organization_url": "https://github.com/naturalsolutions",
+      "organization_description": "Biodiversity data and software",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/2242739?v=4",
+      "location_country": "Global",
+      "form_of_organization": "for-profit",
       "listed_project_count": 2,
       "matched_project_count": 2,
       "total_score": 1.9024222501453334,
@@ -3767,11 +3785,11 @@
       "form_of_organization": "collaboration",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 1.8756040682893769,
+      "total_score": 1.8756831884729355,
       "category_breakdown": [
         {
           "category": "Climate Change",
-          "total_score": 1.8756040682893769,
+          "total_score": 1.8756831884729355,
           "project_count": 1
         }
       ]
@@ -4075,11 +4093,11 @@
       "form_of_organization": "for-profit",
       "listed_project_count": 3,
       "matched_project_count": 3,
-      "total_score": 1.7579168430416265,
+      "total_score": 1.7575339750883028,
       "category_breakdown": [
         {
           "category": "Consumption",
-          "total_score": 1.7579168430416265,
+          "total_score": 1.757533975088303,
           "project_count": 3
         }
       ]
@@ -4217,24 +4235,6 @@
           "category": "Climate Change",
           "total_score": 1.7216898188622776,
           "project_count": 2
-        }
-      ]
-    },
-    {
-      "organization_name": "h5netcdf",
-      "organization_url": "https://github.com/h5netcdf",
-      "organization_description": "",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/74427192?v=4",
-      "location_country": "Global",
-      "form_of_organization": "community",
-      "listed_project_count": 1,
-      "matched_project_count": 1,
-      "total_score": 1.7213547471104422,
-      "category_breakdown": [
-        {
-          "category": "Climate Change",
-          "total_score": 1.7213547471104422,
-          "project_count": 1
         }
       ]
     },
@@ -4514,11 +4514,11 @@
       "form_of_organization": "collaboration",
       "listed_project_count": 2,
       "matched_project_count": 2,
-      "total_score": 1.6365948140521565,
+      "total_score": 1.6366683240906106,
       "category_breakdown": [
         {
           "category": "Biosphere",
-          "total_score": 1.6365948140521565,
+          "total_score": 1.6366683240906106,
           "project_count": 2
         }
       ]
@@ -4601,6 +4601,24 @@
       ]
     },
     {
+      "organization_name": "Open Food Facts",
+      "organization_url": "https://github.com/openfoodfacts",
+      "organization_description": "Open Food Facts is a collaborative, free and open database of food products from around the world.",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/1937790?v=4",
+      "location_country": "France",
+      "form_of_organization": "non-profit",
+      "listed_project_count": 1,
+      "matched_project_count": 1,
+      "total_score": 1.6013569983111122,
+      "category_breakdown": [
+        {
+          "category": "Consumption",
+          "total_score": 1.6013569983111122,
+          "project_count": 1
+        }
+      ]
+    },
+    {
       "organization_name": "Instituto de Pesquisa Econômica Aplicada (IPEA)",
       "organization_url": "https://github.com/ipea",
       "organization_description": "",
@@ -4637,24 +4655,6 @@
         {
           "category": "Atmosphere",
           "total_score": 1.6006739396038667,
-          "project_count": 1
-        }
-      ]
-    },
-    {
-      "organization_name": "Open Food Facts",
-      "organization_url": "https://github.com/openfoodfacts",
-      "organization_description": "Open Food Facts is a collaborative, free and open database of food products from around the world.",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/1937790?v=4",
-      "location_country": "France",
-      "form_of_organization": "non-profit",
-      "listed_project_count": 1,
-      "matched_project_count": 1,
-      "total_score": 1.5991054134724842,
-      "category_breakdown": [
-        {
-          "category": "Consumption",
-          "total_score": 1.5991054134724842,
           "project_count": 1
         }
       ]
@@ -4837,11 +4837,11 @@
       "form_of_organization": "for-profit",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 1.5693786007341561,
+      "total_score": 1.5684694493114437,
       "category_breakdown": [
         {
           "category": "Climate Change",
-          "total_score": 1.5693786007341561,
+          "total_score": 1.5684694493114437,
           "project_count": 1
         }
       ]
@@ -4973,11 +4973,11 @@
       "form_of_organization": "for-profit",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 1.5470377742231578,
+      "total_score": 1.5484281790534362,
       "category_breakdown": [
         {
           "category": "Energy Systems",
-          "total_score": 1.5470377742231578,
+          "total_score": 1.5484281790534362,
           "project_count": 1
         }
       ]
@@ -5494,6 +5494,24 @@
       ]
     },
     {
+      "organization_name": "Open-MSS",
+      "organization_url": "https://github.com/Open-MSS",
+      "organization_description": "mss.rtfd.io",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/75254179?v=4",
+      "location_country": "Germany",
+      "form_of_organization": "community",
+      "listed_project_count": 1,
+      "matched_project_count": 1,
+      "total_score": 1.468001623335796,
+      "category_breakdown": [
+        {
+          "category": "Atmosphere",
+          "total_score": 1.468001623335796,
+          "project_count": 1
+        }
+      ]
+    },
+    {
       "organization_name": "MODFLOW and Related Programs",
       "organization_url": "https://github.com/MODFLOW-ORG",
       "organization_description": "Organization for MODFLOW development",
@@ -5507,24 +5525,6 @@
         {
           "category": "Natural Resources",
           "total_score": 1.4658540255735428,
-          "project_count": 1
-        }
-      ]
-    },
-    {
-      "organization_name": "Open-MSS",
-      "organization_url": "https://github.com/Open-MSS",
-      "organization_description": "mss.rtfd.io",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/75254179?v=4",
-      "location_country": "Germany",
-      "form_of_organization": "community",
-      "listed_project_count": 1,
-      "matched_project_count": 1,
-      "total_score": 1.4658128874722904,
-      "category_breakdown": [
-        {
-          "category": "Atmosphere",
-          "total_score": 1.4658128874722904,
           "project_count": 1
         }
       ]
@@ -5802,11 +5802,11 @@
       "form_of_organization": "collaboration",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 1.413977111613248,
+      "total_score": 1.4140562317968068,
       "category_breakdown": [
         {
           "category": "Atmosphere",
-          "total_score": 1.413977111613248,
+          "total_score": 1.4140562317968068,
           "project_count": 1
         }
       ]
@@ -5956,11 +5956,11 @@
       "form_of_organization": "academia",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 1.399908029671277,
+      "total_score": 1.3999298227100967,
       "category_breakdown": [
         {
           "category": "Hydrosphere",
-          "total_score": 1.399908029671277,
+          "total_score": 1.3999298227100967,
           "project_count": 1
         }
       ]
@@ -6228,6 +6228,24 @@
       ]
     },
     {
+      "organization_name": "Unified Forecast System (UFS)",
+      "organization_url": "https://github.com/ufs-community",
+      "organization_description": "The Unified Forecast System (UFS) is a community-based, coupled, comprehensive Earth modeling system.",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/49994907?v=4",
+      "location_country": "USA",
+      "form_of_organization": "community",
+      "listed_project_count": 1,
+      "matched_project_count": 1,
+      "total_score": 1.3462257914799216,
+      "category_breakdown": [
+        {
+          "category": "Atmosphere",
+          "total_score": 1.3462257914799216,
+          "project_count": 1
+        }
+      ]
+    },
+    {
       "organization_name": "tobac-project",
       "organization_url": "https://github.com/tobac-project",
       "organization_description": "",
@@ -6241,24 +6259,6 @@
         {
           "category": "Atmosphere",
           "total_score": 1.3461656639833746,
-          "project_count": 1
-        }
-      ]
-    },
-    {
-      "organization_name": "Unified Forecast System (UFS)",
-      "organization_url": "https://github.com/ufs-community",
-      "organization_description": "The Unified Forecast System (UFS) is a community-based, coupled, comprehensive Earth modeling system.",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/49994907?v=4",
-      "location_country": "USA",
-      "form_of_organization": "community",
-      "listed_project_count": 1,
-      "matched_project_count": 1,
-      "total_score": 1.346079591927897,
-      "category_breakdown": [
-        {
-          "category": "Atmosphere",
-          "total_score": 1.346079591927897,
           "project_count": 1
         }
       ]
@@ -6570,24 +6570,6 @@
       ]
     },
     {
-      "organization_name": "hydrologie",
-      "organization_url": "https://github.com/hydrologie",
-      "organization_description": "",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/64544854?v=4",
-      "location_country": "Global",
-      "form_of_organization": "community",
-      "listed_project_count": 1,
-      "matched_project_count": 1,
-      "total_score": 1.3064663174426652,
-      "category_breakdown": [
-        {
-          "category": "Hydrosphere",
-          "total_score": 1.3064663174426652,
-          "project_count": 1
-        }
-      ]
-    },
-    {
       "organization_name": "Developmental Testbed Center",
       "organization_url": "https://github.com/dtcenter",
       "organization_description": "DTC is a distributed facility where the NWP community can test and evaluate new models and techniques for use in research and operations.",
@@ -6596,11 +6578,29 @@
       "form_of_organization": "collaboration",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 1.3058792081059143,
+      "total_score": 1.3070022538855637,
       "category_breakdown": [
         {
           "category": "Atmosphere",
-          "total_score": 1.3058792081059143,
+          "total_score": 1.3070022538855637,
+          "project_count": 1
+        }
+      ]
+    },
+    {
+      "organization_name": "hydrologie",
+      "organization_url": "https://github.com/hydrologie",
+      "organization_description": "",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/64544854?v=4",
+      "location_country": "Global",
+      "form_of_organization": "community",
+      "listed_project_count": 1,
+      "matched_project_count": 1,
+      "total_score": 1.306455739923509,
+      "category_breakdown": [
+        {
+          "category": "Hydrosphere",
+          "total_score": 1.306455739923509,
           "project_count": 1
         }
       ]
@@ -6632,11 +6632,11 @@
       "form_of_organization": "community",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 1.3007767025699437,
+      "total_score": 1.3008558227535023,
       "category_breakdown": [
         {
           "category": "Industrial Ecology",
-          "total_score": 1.3007767025699437,
+          "total_score": 1.3008558227535023,
           "project_count": 1
         }
       ]
@@ -7233,11 +7233,11 @@
       "form_of_organization": "community",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 1.2291293400126309,
+      "total_score": 1.2292311352009375,
       "category_breakdown": [
         {
           "category": "Sustainable Development",
-          "total_score": 1.2291293400126309,
+          "total_score": 1.2292311352009375,
           "project_count": 1
         }
       ]
@@ -7544,11 +7544,11 @@
       "form_of_organization": "community",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 1.1973374840214002,
+      "total_score": 1.1972057634918365,
       "category_breakdown": [
         {
           "category": "Consumption",
-          "total_score": 1.1973374840214002,
+          "total_score": 1.1972057634918365,
           "project_count": 1
         }
       ]
@@ -7644,24 +7644,6 @@
       ]
     },
     {
-      "organization_name": "FlexMeasures",
-      "organization_url": "https://github.com/FlexMeasures",
-      "organization_description": "An enterprise-ready & customizable energy optimization engine, for scheduling and forecasting in real-time operations.",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/75485874?v=4",
-      "location_country": "Global",
-      "form_of_organization": "collaboration",
-      "listed_project_count": 1,
-      "matched_project_count": 1,
-      "total_score": 1.1875869825091803,
-      "category_breakdown": [
-        {
-          "category": "Energy Systems",
-          "total_score": 1.1875869825091803,
-          "project_count": 1
-        }
-      ]
-    },
-    {
       "organization_name": "Aquatic EcoDynamics research group",
       "organization_url": "https://github.com/AquaticEcoDynamics",
       "organization_description": "",
@@ -7676,6 +7658,24 @@
           "category": "Natural Resources",
           "total_score": 1.1860783688247505,
           "project_count": 2
+        }
+      ]
+    },
+    {
+      "organization_name": "FlexMeasures",
+      "organization_url": "https://github.com/FlexMeasures",
+      "organization_description": "An enterprise-ready & customizable energy optimization engine, for scheduling and forecasting in real-time operations.",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/75485874?v=4",
+      "location_country": "Global",
+      "form_of_organization": "collaboration",
+      "listed_project_count": 1,
+      "matched_project_count": 1,
+      "total_score": 1.1850674750015948,
+      "category_breakdown": [
+        {
+          "category": "Energy Systems",
+          "total_score": 1.1850674750015948,
+          "project_count": 1
         }
       ]
     },
@@ -8860,11 +8860,11 @@
       "form_of_organization": "",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 1.1071379678255022,
+      "total_score": 1.1071691242480106,
       "category_breakdown": [
         {
           "category": "Sustainable Development",
-          "total_score": 1.1071379678255022,
+          "total_score": 1.1071691242480106,
           "project_count": 1
         }
       ]
@@ -9202,11 +9202,11 @@
       "form_of_organization": "non-profit",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 1.0809259459249505,
+      "total_score": 1.0810050661085093,
       "category_breakdown": [
         {
           "category": "Biosphere",
-          "total_score": 1.0809259459249505,
+          "total_score": 1.0810050661085093,
           "project_count": 1
         }
       ]
@@ -9762,11 +9762,11 @@
       "form_of_organization": "community",
       "listed_project_count": 2,
       "matched_project_count": 2,
-      "total_score": 1.0422213893784558,
+      "total_score": 1.0418568095121297,
       "category_breakdown": [
         {
           "category": "Biosphere",
-          "total_score": 1.0422213893784558,
+          "total_score": 1.0418568095121297,
           "project_count": 2
         }
       ]
@@ -9875,11 +9875,11 @@
       "form_of_organization": "for-profit",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 1.0361103484162404,
+      "total_score": 1.0361894685997992,
       "category_breakdown": [
         {
           "category": "Climate Change",
-          "total_score": 1.0361103484162404,
+          "total_score": 1.0361894685997992,
           "project_count": 1
         }
       ]
@@ -10037,11 +10037,11 @@
       "form_of_organization": "community",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 1.0265881232962393,
+      "total_score": 1.0266672434797979,
       "category_breakdown": [
         {
           "category": "Consumption",
-          "total_score": 1.0265881232962393,
+          "total_score": 1.0266672434797979,
           "project_count": 1
         }
       ]
@@ -10199,11 +10199,11 @@
       "form_of_organization": "community",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 1.015187715192039,
+      "total_score": 1.0156057358053776,
       "category_breakdown": [
         {
           "category": "Hydrosphere",
-          "total_score": 1.015187715192039,
+          "total_score": 1.0156057358053776,
           "project_count": 1
         }
       ]
@@ -12613,6 +12613,24 @@
       ]
     },
     {
+      "organization_name": "OpenEMS",
+      "organization_url": "https://github.com/OpenEMS",
+      "organization_description": "Open Source Energy Management System",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/20765902?v=4",
+      "location_country": "Germany",
+      "form_of_organization": "non-profit",
+      "listed_project_count": 1,
+      "matched_project_count": 1,
+      "total_score": 0.8664764662342772,
+      "category_breakdown": [
+        {
+          "category": "Energy Systems",
+          "total_score": 0.8664764662342772,
+          "project_count": 1
+        }
+      ]
+    },
+    {
       "organization_name": "WEC-Sim",
       "organization_url": "https://github.com/WEC-Sim",
       "organization_description": "",
@@ -12644,24 +12662,6 @@
         {
           "category": "Natural Resources",
           "total_score": 0.866200885623303,
-          "project_count": 1
-        }
-      ]
-    },
-    {
-      "organization_name": "OpenEMS",
-      "organization_url": "https://github.com/OpenEMS",
-      "organization_description": "Open Source Energy Management System",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/20765902?v=4",
-      "location_country": "Germany",
-      "form_of_organization": "non-profit",
-      "listed_project_count": 1,
-      "matched_project_count": 1,
-      "total_score": 0.8654297666323396,
-      "category_breakdown": [
-        {
-          "category": "Energy Systems",
-          "total_score": 0.8654297666323396,
           "project_count": 1
         }
       ]
@@ -13423,11 +13423,11 @@
       "form_of_organization": "academia",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 0.8306998750244431,
+      "total_score": 0.8307789952080019,
       "category_breakdown": [
         {
           "category": "Energy Systems",
-          "total_score": 0.8306998750244431,
+          "total_score": 0.8307789952080019,
           "project_count": 1
         }
       ]
@@ -13973,6 +13973,24 @@
       ]
     },
     {
+      "organization_name": "Centre for High-Performance Scientific Computing in Terrestrial Systems (HPSC-TerrSys)",
+      "organization_url": "https://github.com/HPSCTerrSys",
+      "organization_description": "",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/58439173?v=4",
+      "location_country": "Germany",
+      "form_of_organization": "academia",
+      "listed_project_count": 1,
+      "matched_project_count": 1,
+      "total_score": 0.8089041983801988,
+      "category_breakdown": [
+        {
+          "category": "Climate Change",
+          "total_score": 0.8089041983801988,
+          "project_count": 1
+        }
+      ]
+    },
+    {
       "organization_name": "openrepair",
       "organization_url": "https://github.com/openrepair",
       "organization_description": "",
@@ -14161,11 +14179,11 @@
       "form_of_organization": "academia",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 0.8019411188223122,
+      "total_score": 0.8020011257724151,
       "category_breakdown": [
         {
           "category": "Renewable Energy",
-          "total_score": 0.8019411188223122,
+          "total_score": 0.8020011257724151,
           "project_count": 1
         }
       ]
@@ -14631,24 +14649,6 @@
       ]
     },
     {
-      "organization_name": "Centre for High-Performance Scientific Computing in Terrestrial Systems (HPSC-TerrSys)",
-      "organization_url": "https://github.com/HPSCTerrSys",
-      "organization_description": "",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/58439173?v=4",
-      "location_country": "Germany",
-      "form_of_organization": "academia",
-      "listed_project_count": 1,
-      "matched_project_count": 1,
-      "total_score": 0.7674187699657553,
-      "category_breakdown": [
-        {
-          "category": "Climate Change",
-          "total_score": 0.7674187699657553,
-          "project_count": 1
-        }
-      ]
-    },
-    {
       "organization_name": "OpenIPSL",
       "organization_url": "https://github.com/OpenIPSL",
       "organization_description": "An team of collaborators developing the OpenIPSL Modelica library for power system simulations and other related oss projects in power system modeling and sim.",
@@ -14942,6 +14942,24 @@
       ]
     },
     {
+      "organization_name": "stormsurge.live",
+      "organization_url": "https://github.com/StormSurgeLive",
+      "organization_description": "Real time model guidance for hurricane decision support",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/78486559?v=4",
+      "location_country": "Global",
+      "form_of_organization": "community",
+      "listed_project_count": 1,
+      "matched_project_count": 1,
+      "total_score": 0.7497460438134793,
+      "category_breakdown": [
+        {
+          "category": "Climate Change",
+          "total_score": 0.7497460438134793,
+          "project_count": 1
+        }
+      ]
+    },
+    {
       "organization_name": "FINEPRINT",
       "organization_url": "https://github.com/fineprint-global",
       "organization_description": "Moving material flow and footprint analysis from the national to the spatially explicit level",
@@ -15099,24 +15117,6 @@
         {
           "category": "Renewable Energy",
           "total_score": 0.7467133510549724,
-          "project_count": 1
-        }
-      ]
-    },
-    {
-      "organization_name": "stormsurge.live",
-      "organization_url": "https://github.com/StormSurgeLive",
-      "organization_description": "Real time model guidance for hurricane decision support",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/78486559?v=4",
-      "location_country": "Global",
-      "form_of_organization": "community",
-      "listed_project_count": 1,
-      "matched_project_count": 1,
-      "total_score": 0.7466340106184586,
-      "category_breakdown": [
-        {
-          "category": "Climate Change",
-          "total_score": 0.7466340106184586,
           "project_count": 1
         }
       ]
@@ -15742,11 +15742,11 @@
       "form_of_organization": "community",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 0.7135336557130323,
+      "total_score": 0.7134826151636948,
       "category_breakdown": [
         {
           "category": "Consumption",
-          "total_score": 0.7135336557130323,
+          "total_score": 0.7134826151636948,
           "project_count": 1
         }
       ]
@@ -16953,11 +16953,11 @@
       "form_of_organization": "community",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 0.6494789932235421,
+      "total_score": 0.649290429947711,
       "category_breakdown": [
         {
           "category": "Atmosphere",
-          "total_score": 0.6494789932235421,
+          "total_score": 0.649290429947711,
           "project_count": 1
         }
       ]
@@ -17493,11 +17493,11 @@
       "form_of_organization": "for-profit",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 0.6201437242189697,
+      "total_score": 0.6201884497855286,
       "category_breakdown": [
         {
           "category": "Renewable Energy",
-          "total_score": 0.6201437242189697,
+          "total_score": 0.6201884497855286,
           "project_count": 1
         }
       ]
@@ -17593,6 +17593,24 @@
       ]
     },
     {
+      "organization_name": "flixOpt toolbox",
+      "organization_url": "https://github.com/flixOpt",
+      "organization_description": "",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/113443676?v=4",
+      "location_country": "",
+      "form_of_organization": "",
+      "listed_project_count": 1,
+      "matched_project_count": 1,
+      "total_score": 0.6131443468517737,
+      "category_breakdown": [
+        {
+          "category": "Energy Systems",
+          "total_score": 0.6131443468517737,
+          "project_count": 1
+        }
+      ]
+    },
+    {
       "organization_name": "ESM-Tools",
       "organization_url": "https://github.com/esm-tools",
       "organization_description": "Simple Infrastructure for Earth System Simulations",
@@ -17624,24 +17642,6 @@
         {
           "category": "Atmosphere",
           "total_score": 0.6125605888565838,
-          "project_count": 1
-        }
-      ]
-    },
-    {
-      "organization_name": "flixOpt toolbox",
-      "organization_url": "https://github.com/flixOpt",
-      "organization_description": "",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/113443676?v=4",
-      "location_country": "",
-      "form_of_organization": "",
-      "listed_project_count": 1,
-      "matched_project_count": 1,
-      "total_score": 0.6121070024534334,
-      "category_breakdown": [
-        {
-          "category": "Energy Systems",
-          "total_score": 0.6121070024534334,
           "project_count": 1
         }
       ]
@@ -17961,11 +17961,11 @@
       "form_of_organization": "",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 0.5970776363063978,
+      "total_score": 0.5978398464481735,
       "category_breakdown": [
         {
           "category": "Energy Systems",
-          "total_score": 0.5970776363063978,
+          "total_score": 0.5978398464481735,
           "project_count": 1
         }
       ]
@@ -22147,11 +22147,11 @@
       "form_of_organization": "community",
       "listed_project_count": 1,
       "matched_project_count": 1,
-      "total_score": 0.3469107128503468,
+      "total_score": 0.34660709966009906,
       "category_breakdown": [
         {
           "category": "Sustainable Development",
-          "total_score": 0.3469107128503468,
+          "total_score": 0.34660709966009906,
           "project_count": 1
         }
       ]
@@ -23273,6 +23273,29 @@
       ]
     },
     {
+      "organization_name": "The Draf Project",
+      "organization_url": "https://github.com/DrafProject",
+      "organization_description": "Home of Demand Response Analysis Framework (DRAF), it's modules, and showcases.",
+      "organization_icon_url": "https://avatars.githubusercontent.com/u/62054152?v=4",
+      "location_country": "",
+      "form_of_organization": "",
+      "listed_project_count": 2,
+      "matched_project_count": 2,
+      "total_score": 0.2691133390173294,
+      "category_breakdown": [
+        {
+          "category": "Emissions",
+          "total_score": 0.2588988293710472,
+          "project_count": 1
+        },
+        {
+          "category": "Energy Systems",
+          "total_score": 0.010214509646282208,
+          "project_count": 1
+        }
+      ]
+    },
+    {
       "organization_name": "OpenLandMap",
       "organization_url": "https://gitlab.com/openlandmap",
       "organization_description": "OpenLandMap are data (global land mass), services and web-apps providing access and interactive visualizations of the TB of high resolution data (1 km, 250 m resolution or better) produced by the OpenGeoHub Foundation and contributing organizations.",
@@ -23286,29 +23309,6 @@
         {
           "category": "Biosphere",
           "total_score": 0.26890313075602634,
-          "project_count": 1
-        }
-      ]
-    },
-    {
-      "organization_name": "The Draf Project",
-      "organization_url": "https://github.com/DrafProject",
-      "organization_description": "Home of Demand Response Analysis Framework (DRAF), it's modules, and showcases.",
-      "organization_icon_url": "https://avatars.githubusercontent.com/u/62054152?v=4",
-      "location_country": "",
-      "form_of_organization": "",
-      "listed_project_count": 2,
-      "matched_project_count": 2,
-      "total_score": 0.2671581604019249,
-      "category_breakdown": [
-        {
-          "category": "Emissions",
-          "total_score": 0.2569436507556427,
-          "project_count": 1
-        },
-        {
-          "category": "Energy Systems",
-          "total_score": 0.010214509646282208,
           "project_count": 1
         }
       ]
