@@ -57,7 +57,9 @@ df_organisations = load_csv(organisations_file)
 
 # Learning resources (OST's education.md) are not projects: the same rule the
 # payload builder applies, so this app and opensustain.tech count alike.
-df = df[~df["sub_category"].isin(LEARNING_RESOURCE_SUB_CATEGORIES)].reset_index(drop=True)
+df = df[~df["sub_category"].isin(LEARNING_RESOURCE_SUB_CATEGORIES)].reset_index(
+    drop=True
+)
 df_organisations = drop_learning_only_organizations(
     df_organisations, learning_resource_urls(projects_file)
 )
