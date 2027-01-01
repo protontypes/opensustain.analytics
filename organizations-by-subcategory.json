@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:56:41.248141+00:00",
+  "generated_at": "2027-01-01T11:46:24.070974+00:00",
   "subcategories": [
     {
       "sub_category": "Energy System Modeling Frameworks",
@@ -1446,6 +1446,12 @@
           "form_of_organization": ""
         },
         {
+          "organization_name": "Timflow Organization",
+          "organization_url": "https://github.com/timflow-org",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
           "organization_name": "U.S. Geological Survey",
           "organization_url": "https://github.com/DOI-USGS",
           "location_country": "USA",
@@ -1540,12 +1546,6 @@
           "organization_url": "https://github.com/tRIBS-Model",
           "location_country": "USA",
           "form_of_organization": "academia"
-        },
-        {
-          "organization_name": "timflow-org",
-          "organization_url": "https://github.com/timflow-org",
-          "location_country": "",
-          "form_of_organization": ""
         }
       ]
     },
@@ -12519,6 +12519,12 @@
             "url": "https://github.com/randlab"
           },
           {
+            "name": "Timflow Organization",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/timflow-org"
+          },
+          {
             "name": "U.S. Geological Survey",
             "kind": "organization",
             "value": 1,
@@ -12613,12 +12619,6 @@
             "kind": "organization",
             "value": 1,
             "url": "https://github.com/tRIBS-Model"
-          },
-          {
-            "name": "timflow-org",
-            "kind": "organization",
-            "value": 1,
-            "url": "https://github.com/timflow-org"
           }
         ]
       },

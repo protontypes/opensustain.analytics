@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T12:56:41.248141+00:00",
+  "generated_at": "2027-01-01T11:46:24.070974+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1924
+      "count": 1923
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 795
+      "count": 796
     }
   ],
   "fields": {
@@ -411,7 +411,7 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7420
+        "count": 7423
       },
       {
         "label": "pypi",
@@ -423,7 +423,7 @@
       },
       {
         "label": "docker",
-        "count": 1634
+        "count": 1638
       },
       {
         "label": "npm",
@@ -443,11 +443,11 @@
       },
       {
         "label": "julia",
-        "count": 355
+        "count": 356
       },
       {
         "label": "conda",
-        "count": 327
+        "count": 328
       },
       {
         "label": "cargo",
@@ -463,7 +463,7 @@
       },
       {
         "label": "rubygems",
-        "count": 113
+        "count": 115
       },
       {
         "label": "go",
@@ -471,7 +471,7 @@
       },
       {
         "label": "pre-commit",
-        "count": 44
+        "count": 59
       },
       {
         "label": "hackage",
@@ -498,6 +498,10 @@
         "count": 15
       },
       {
+        "label": "git",
+        "count": 15
+      },
+      {
         "label": "helm",
         "count": 13
       },
@@ -512,10 +516,6 @@
       {
         "label": "meteor",
         "count": 8
-      },
-      {
-        "label": "git",
-        "count": 7
       },
       {
         "label": "pub",
