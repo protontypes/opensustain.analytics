@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-01T13:29:33.969643+00:00",
+  "generated_at": "2027-01-01T18:33:39.977110+00:00",
   "top_n_default": 30,
   "commit_activity": [
     {
       "label": "Active (Commits in Last 365 Days)",
-      "count": 1923
+      "count": 1924
     },
     {
       "label": "Inactive (No Commits in Last 365 Days)",
-      "count": 796
+      "count": 795
     }
   ],
   "fields": {
@@ -411,11 +411,11 @@
     "ecosystems": [
       {
         "label": "actions",
-        "count": 7423
+        "count": 7429
       },
       {
         "label": "pypi",
-        "count": 3395
+        "count": 3394
       },
       {
         "label": "Unknown",
@@ -423,7 +423,7 @@
       },
       {
         "label": "docker",
-        "count": 1638
+        "count": 1644
       },
       {
         "label": "npm",
@@ -466,12 +466,12 @@
         "count": 115
       },
       {
-        "label": "go",
-        "count": 60
+        "label": "pre-commit",
+        "count": 65
       },
       {
-        "label": "pre-commit",
-        "count": 59
+        "label": "go",
+        "count": 60
       },
       {
         "label": "hackage",
@@ -486,6 +486,10 @@
         "count": 28
       },
       {
+        "label": "git",
+        "count": 22
+      },
+      {
         "label": "nix",
         "count": 22
       },
@@ -498,12 +502,8 @@
         "count": 15
       },
       {
-        "label": "git",
-        "count": 15
-      },
-      {
         "label": "helm",
-        "count": 13
+        "count": 14
       },
       {
         "label": "swiftpm",
