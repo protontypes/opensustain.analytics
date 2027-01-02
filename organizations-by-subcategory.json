@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T18:33:39.977110+00:00",
+  "generated_at": "2027-01-02T12:02:34.368615+00:00",
   "subcategories": [
     {
       "sub_category": "Energy System Modeling Frameworks",
-      "organization_count": 73,
+      "organization_count": 74,
       "organizations": [
         {
           "organization_name": "ACS",
@@ -410,6 +410,12 @@
         {
           "organization_name": "fluxopt",
           "organization_url": "https://github.com/fluxopt",
+          "location_country": "",
+          "form_of_organization": ""
+        },
+        {
+          "organization_name": "manta-plan",
+          "organization_url": "https://github.com/manta-plan",
           "location_country": "",
           "form_of_organization": ""
         },
@@ -1197,7 +1203,7 @@
     },
     {
       "sub_category": "Freshwater and Hydrology",
-      "organization_count": 58,
+      "organization_count": 59,
       "organizations": [
         {
           "organization_name": "Amanzi",
@@ -1402,6 +1408,12 @@
           "organization_url": "https://github.com/inbo",
           "location_country": "Belgium",
           "form_of_organization": "government agency"
+        },
+        {
+          "organization_name": "RivRetrieve",
+          "organization_url": "https://github.com/RivRetrieve",
+          "location_country": "",
+          "form_of_organization": ""
         },
         {
           "organization_name": "SINTEF Digital - Mathematics and Cybernetics",
@@ -11073,7 +11085,7 @@
       {
         "name": "Energy System Modeling Frameworks",
         "kind": "sub_category",
-        "value": 73,
+        "value": 74,
         "children": [
           {
             "name": "ACS",
@@ -11482,6 +11494,12 @@
             "kind": "organization",
             "value": 1,
             "url": "https://github.com/fluxopt"
+          },
+          {
+            "name": "manta-plan",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/manta-plan"
           },
           {
             "name": "mesmo-dev",
@@ -12270,7 +12288,7 @@
       {
         "name": "Freshwater and Hydrology",
         "kind": "sub_category",
-        "value": 58,
+        "value": 59,
         "children": [
           {
             "name": "Amanzi",
@@ -12475,6 +12493,12 @@
             "kind": "organization",
             "value": 1,
             "url": "https://github.com/inbo"
+          },
+          {
+            "name": "RivRetrieve",
+            "kind": "organization",
+            "value": 1,
+            "url": "https://github.com/RivRetrieve"
           },
           {
             "name": "SINTEF Digital - Mathematics and Cybernetics",
